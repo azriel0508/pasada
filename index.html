@@ -369,6 +369,227 @@ P:"Tagalog,Filipino,English,Cebuano|Bisaya|Binisaya,Ilocano|Ilokano,Hiligaynon|I
 S:"Waray|Waray-Waray,Kapampangan|Pampango,Pangasinan|Pangasinense,Chavacano|Chabacano,Maranao,Maguindanao|Maguindanaon,Tausug,Kinaray-a|Karay-a,Ivatan,Spanish,Hokkien|Lan-nang,Aklanon,Surigaonon,Masbatenyo,Ibanag",
 R:"Yakan,Sama|Sinama|Bajau,Ifugao,Kankanaey,Ibaloi,Itawis,Gaddang,Bolinao,Romblomanon,Butuanon,Cuyonon,Tboli|T'boli,Manobo,Subanen|Subanon,Hanunuo,Iraya,Asi,Onhan,Agutaynen,Kalinga,Isnag,Bontoc,Tagbanwa,Palawano,Mamanwa,Higaonon,Blaan|B'laan,Teduray|Tiruray,Kamayo,Inati,Ata Manobo,Sambal,Ayta|Aeta,Ilongot|Bugkalot,Itneg|Tingguian,Molbog,Jama Mapun"},close:{}}
 );
+// Wider answer lists: extra answers, retiers and aliases, merged into PROMPTS.
+(function(){
+const N=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/&/g," and ").replace(/[^a-z0-9]+/g,"");
+const P=id=>PROMPTS.find(p=>p.id===id);
+const entries=p=>{const o=[];for(const t of ["P","S","R","D","K"])for(const e of (p.tiers[t]||"").split(","))if(e.trim())o.push({t,e});return o;};
+const save=(p,list)=>{const tiers={};for(const{t,e}of list)(tiers[t]=tiers[t]||[]).push(e);for(const t in tiers)tiers[t]=tiers[t].join(",");p.tiers=tiers;};
+// move answers (by display name) to another tier
+function move(id,tier,names){const p=P(id);const want=names.split(",").map(N);const l=entries(p);for(const x of l)if(want.includes(N(x.e.split("|")[0])))x.t=tier;save(p,l);}
+function drop(id,names){const p=P(id);const want=names.split(",").map(N);save(p,entries(p).filter(x=>!want.includes(N(x.e.split("|")[0]))));}
+// extra spellings for an existing answer
+function alias(id,display,more){const p=P(id);const l=entries(p);for(const x of l)if(N(x.e.split("|")[0])===N(display))x.e+="|"+more;save(p,l);}
+// new answers; skipped if any spelling already exists
+function add(id,tiers){const p=P(id);const l=entries(p);const seen=new Set();for(const x of l)for(const n of x.e.split("|"))seen.add(N(n));
+  for(const t in tiers)for(const e of tiers[t].split(",")){const ns=e.split("|").map(s=>s.trim()).filter(Boolean);if(!ns.length||ns.some(n=>seen.has(N(n))))continue;ns.forEach(n=>seen.add(N(n)));l.push({t,e:ns.join("|")});}
+  save(p,l);}
+
+// ---- closed lists: rarest real answers become 85 / 100 ----
+move("province","K","Davao Occidental,Dinagat Islands,Maguindanao del Norte");
+move("province","D","Apayao,Biliran,Southern Leyte,Sarangani,Tawi-Tawi,Quirino,Zamboanga Sibugay,Maguindanao del Sur");
+move("city","K","Calaca,El Salvador,Canlaon,Tangub,Bayugan,Sipalay");
+move("city","D","Palayan,Candon,Batac,Trece Martires,Passi,Ligao,Lamitan,Cabadbaran,Tandag,Bislig,Oroquieta,Gingoog,Borongan,Bago,Bais");
+move("region","K","Negros Island Region");
+move("region","D","Caraga,SOCCSKSARGEN");
+alias("region","Caraga","Region 13|Region XIII");
+move("unesco","K","Nagacadan,Hungduan");
+move("unesco","D","Bangaan");
+add("unesco",{D:"Ifugao Rice Terraces of Mayoyao"});
+move("olympian","D","Roel Velasco,Leopoldo Serantes");
+alias("olympian","Hidilyn Diaz","Hidilyn Diaz-Naranjo");
+alias("olympian","Carlos Yulo","Carlos Edriel Yulo");
+
+// ---- open lists ----
+alias("dish","Adobo","Chicken Adobo|Pork Adobo|Adobong Manok|Adobong Baboy");
+alias("dish","Sinigang","Sinigang na Baboy|Sinigang na Hipon|Sinigang na Bangus|Sinigang sa Miso");
+alias("dish","Tinola","Tinolang Manok");
+alias("dish","Lumpia","Lumpiang Sariwa|Lumpiang Gulay");
+alias("dish","Sisig","Pork Sisig");
+alias("dish","Tapa","Beef Tapa");
+add("dish",{
+S:"Pancit Canton|Canton,Pancit Bihon|Bihon,Bagnet,Giniling|Picadillo,Tortang Giniling,Inihaw na Liempo|Liempo|Inihaw na Baboy,Pritong Isda|Fried Fish,Tuyo,Tinapa,Danggit,Lechon Paksiw|Paksiw na Lechon,Ginataang Kalabasa,Adobong Kangkong,Gising-Gising,Chicken Curry,Pork Steak|Pork Bistek,Callos,Lengua|Lengua Estofado,Morcon,Arroz a la Cubana",
+R:"Dinakdakan,Poqui-Poqui|Poque-Poque,Pancit Malabon,Pancit Molo|Molo Soup,Bam-i,Linat-an,Utan Bisaya,Laswa,Sinampalukang Manok|Sinampalukan,Binakol,Pinaupong Manok,Ginataang Langka,Sinuglaw,Tuna Panga|Inihaw na Panga,Sutukil,Bulanglang,Pesa|Pesang Isda,Burong Isda|Buro,Chicken Pastel|Pastel de Pollo,Pancit Cabagan,Warek-Warek,Sinanglaw",
+D:"Betute Tugak|Betute,Kamaru,Tidtad,Abuos,Insarabasab,Ginabot,Tinowa,Inubarang Manok|Inubaran,Piaparan,Beef Rendang|Rendang,Kulma,Pancit Chami|Chami,Pancit Puti,Kilawing Kambing,Watwat",
+K:"Kilayin,Pinais,Pinamalhan,Pindang Damulag,Pospas,Kiniing"});
+
+alias("street","Adidas","Chicken Feet");
+alias("street","Helmet","Chicken Head");
+alias("street","Kwek-Kwek","Quail Eggs|Quail Egg");
+add("street",{
+S:"Hotdog on Stick|Hotdog sa Stick,Ice Candy,Shawarma,Chicken Skin,Lugaw",
+R:"Fish Crackers,Binatog,Bibingka,Kutsinta,Puto Bumbong,Goto",
+D:"Chicken Balls|Chicken Ball,Maruya,Lumpiang Gulay|Vegetable Lumpia,Day-old|Day Old Chick|Day-old Chicks,Puso|Hanging Rice",
+K:"Tuslob Buwa,Bananaque,Balbacua,Isaw ng Baboy|Pork Isaw"});
+
+alias("fruit","Mabolo","Kamagong|Velvet Apple");
+alias("fruit","Bignay","Bugnay");
+add("fruit",{
+S:"Passion Fruit,Lemon",
+R:"Ponkan,Lakatan,Latundan,Señorita|Senorita,Anonas|Custard Apple,Carabao Mango",
+D:"Dayap|Key Lime,Kamansi|Breadnut,Mangga't Pahutan|Pahutan,Salak|Snake Fruit,Sapinit,Biasong",
+K:"Kalumpit,Antipolo|Tipolo,Kabugaw|Kabuyaw,Tabon-Tabon,Alupag,Kalubag"});
+
+add("fastfood",{
+S:"Burger Machine,Krispy Kreme,Auntie Anne's|Auntie Annes,Waffle Time",
+R:"Bigg's|Biggs|Bigg's Diner,Shawarma Shack,Sisig Hooray,Chic-Boy|Chickboy,Siomai King,J.CO|JCO|J.Co Donuts,Famous Belgian Waffles,Lydia's Lechon|Lydias Lechon",
+D:"Orange Brutus,Cindy's|Cindys,Goto Monster,Ineng's|Inengs|Ineng's BBQ,Mang Kanor,Reyes Barbecue|Reyes BBQ",
+K:"Chicken Deli,Jollibee Burger Express,Burger King Philippines 1982,Big Boy"});
+drop("fastfood","Burger King Philippines 1982,Big Boy");
+add("fastfood",{K:"Chicken Deli,Bunwich,Brown's Burgers"});
+drop("fastfood","Bunwich,Brown's Burgers");
+
+add("opm",{
+S:"Side A,Aegis,Andrew E.|Andrew E,Moonstar88,Kyla,Jaya,Lani Misalucha,Christian Bautista,Jed Madela,Darren Espanto,Jona,Ice Seguerra|Aiza Seguerra,Ely Buendia,Chito Miranda,Ebe Dancel,Rob Deniel,Hev Abi,Skusta Clee,Flow G,Shanti Dope,Ex Battalion,Bandang Lapis,Gigi de Lana,Zsa Zsa Padilla,Pops Fernandez,Rey Valera,Jireh Lim,The Juans,Munimuni,Kjwan,Cambio,Rocksteddy",
+R:"Introvoys,True Faith,Neocolours,The Teeth,Afterimage,Alamid,Rizal Underground,Color It Red,Siakol,Blakdyak,Rico J. Puno|Rico J Puno,Ric Segreto,Nonoy Zuñiga|Nonoy Zuniga,Celeste Legaspi,Florante,Mike Hanopol,Victor Wood,Imelda Papin,Claire dela Fuente,Ryan Cayabyab|Mr C,Jim Paredes,Zild,Nobita,Earl Agustin,Fitterkarma,Al James,Kiyo,Ang Bandang Shirley,Clara Benin,Reese Lansangan,Johnoy Danao,Shamrock,Tanya Markova,Gracenote,Pedicab",
+D:"Eddie Peregrina,Didith Reyes,Sylvia La Torre,Diomedes Maturan,Carmen Soriano,Leah Navarro,Boboy Garovillo,Danny Javier,Joey Generoso,Dicta License,Datu's Tribe|Datus Tribe,Repablikan,Death Threat,Salbakuta,Blaster Silonga|Blaster,Bullet Dumas,Sugarcane,Jensen and the Flips,Bobby Gonzales",
+K:"Ruben Tagalog,Atang dela Rama|Atang de la Rama,Katy de la Cruz,Sampaguita Sisters,Coritha,The Dawn of 1986"});
+drop("opm","The Dawn of 1986,Sampaguita Sisters");
+
+add("hero",{
+S:"Marcela Agoncillo,Julian Felipe,Artemio Ricarte|Ricarte,Paciano Rizal",
+R:"Pio del Pilar,Felipe Calderón|Felipe Calderon,José Palma|Jose Palma,Isabelo de los Reyes,José María Panganiban|Jose Maria Panganiban|Jose Ma Panganiban,Pío Valenzuela|Pio Valenzuela,Deodato Arellano,Ladislao Diwa,Vicente Lukban|Lukban,Francisco Makabulos|Makabulos,Manuel Tinio|Tinio,Wenceslao Vinzons|Vinzons,Gregorio Aglipay",
+D:"Edilberto Evangelista,Lorenza Agoncillo,Delfina Herbosa de Natividad,Gregoria Montoya,Magat Salamat,Francisco Maniago,Andrés Malong|Andres Malong,Palaris|Juan dela Cruz Palaris,Bankaw|Bancao,Teodoro Plata,Valentín Díaz|Valentin Diaz,José Dizon|Jose Dizon,Mariano Llanera,Daniel Tirona",
+K:"Agueda Esteban,Gliceria Marella de Villavicencio|Gliceria Villavicencio,Patrocinio Gamboa,Nazaria Lagos,Isidoro Torres,Teodoro Asedillo"});
+
+add("beach",{
+S:"Mactan,Laiya,Nasugbu,Matabungkay,Alona Beach|Alona,White Beach,Nacpan|Nacpan Beach,Subic,Honda Bay,Sugba Lagoon",
+R:"Calatagan,Daku Island|Daku,Naked Island,Sumilon Island|Sumilon,Virgin Island,Tablas,Sibuyan,Gumasa,Great Santa Cruz Island|Pink Beach|Santa Cruz Island,Sabang,Las Cabanas,Banana Island,Puka Beach,Sugar Beach,Sombrero Island,Masasa Beach|Masasa,Liwliwa,Pundaquit,Patar Beach|Patar,Saud Beach|Saud,White Island,Palaui Island|Palaui,Snake Island,Helicopter Island,Dinagat,Mantigue Island|Mantigue",
+D:"Guyam Island|Guyam,Mararison Island|Mararison,Seco Island,Bonbon Beach,Cresta de Gallo,Malcapuya,Bulog Dos,Ditaytayan,Diniwid,Kota Beach,Camara Island,Burot Beach,Mahabang Buhangin,Matukad,Lagen Island|Lagen,Miniloc,Entalula,Gato Island,Carabao Island,Isla Naburot|Naburot,Talikud,Itbayat,Anguib Beach|Anguib,Fuga Island|Fuga",
+K:"Pinagbuyutan,Tapiutan,Apulit Island|Apulit,Turtle Islands,Lusong Island,Pamalican"});
+
+add("jollibee",{
+S:"Rice|Extra Rice|Steamed Rice,Chickenjoy Bucket|Bucket",
+R:"Gravy|Extra Gravy,Cheesy Yumburger|Yumburger with Cheese,Cheesy Classic Jolly Hotdog,Brewed Coffee|Coffee",
+D:"Amazing Aloha|Amazing Aloha Champ,Banana Langka Pie,Tuna Pie Sandwich,Jolly Spaghetti Kids Meal",
+K:"Twister Fries|Jolly Twister Fries,Mango Sundae,Peach Mango Pie a la Mode"});
+drop("jollibee","Tuna Pie Sandwich,Jolly Spaghetti Kids Meal,Twister Fries,Mango Sundae,Peach Mango Pie a la Mode");
+add("jollibee",{D:"Chocolate Sundae Twirl,Bacon Champ",K:"Chickenjoy Fiesta Bucket,Jolly Kiddie Pancake"});
+drop("jollibee","Chocolate Sundae Twirl,Bacon Champ,Chickenjoy Fiesta Bucket,Jolly Kiddie Pancake");
+move("jollibee","D","Ube Pie,Choco Mallow Pie,Garlic Pepper Beef,Mushroom Burger Steak,Macaroni Soup");
+move("jollibee","K","Banana Langka Pie,Amazing Aloha");
+
+alias("slang","Charot","Charaught|Charoot");
+add("slang",{
+S:"Tropa,Barkada,Pikon,Feeling Close|FC,Epal,Plastik,Badtrip|Bad Trip,Bwisit|Buwisit,Hala,Naku|Ay Naku,Pak,Ngets|Gets,Weh,Pa-fall|Pafall,Yosi,Keme",
+R:"Petsa de Peligro,Kupal,Shuta,Kanal,Ngek,Arbor,Dedma|Deadma,Bagets,Syota|Siyota,Paandar,Hokage,Sabaw,Ewan,Lamon,Kosa",
+D:"Lodicakes,Werpaks,Ebarg,Galawang Breezy,Tsikot,Datung,Atik,Tomguts,Parak,Purita,Julalay,Givenchy,Anda,Krung-Krung,Thundercats,Kemerut",
+K:"Jinoko,Junakis,Gurangutan,Chenes,Jembot,Bigalou"});
+drop("slang","Jembot,Bigalou,Chenes");
+add("slang",{K:"Tsugi,Wapakels,Bokal"});
+drop("slang","Tsugi,Bokal");
+
+add("silog",{
+R:"Porkchopsilog|Pork Chop Silog|Chopsilog",
+D:"Bagnetsilog,Tunasilog,Sardinasilog,Pastilsilog",
+K:"Spamdasilog,Bangusisigsilog,Tilapsilog,Galunggongsilog"});
+drop("silog","Spamdasilog,Bangusisigsilog,Galunggongsilog,Pastilsilog,Sardinasilog");
+add("silog",{K:"Tapangsilog,Lechonkawalisilog|Lechon Kawali Silog"});
+drop("silog","Tapangsilog");
+
+drop("snack","Mighty Bond Candy");
+add("snack",{
+S:"Tiger Biscuit|Tiger Energy Biscuit|Tiger Energy,Bread Pan,Pic-A|Pic A,Nagaraya,Cracklings|Oishi Cracklings,Choco Mucho,Goya,Kopiko,Happy Peanuts,Banana Chips,KitKat|Kit Kat,Pringles,Lay's|Lays,Pretz,Halls,Dried Mango",
+R:"Oishi Ridges|Ridges,Ricoa,Nissin Wafer|Nissin Wafers,Magic Creams,Yan Yan|Yanyan,Marie|Marie Biscuits,Otap,Toblerone,Chupa Chups,Milo Cubes,Hopia,Tic Tac",
+D:"Fishda,Kirei,Fibisco,Champoy,Ovaltine Tablets|Ovaltine Candy,Sugus,Serg's|Sergs",
+K:"Kiamoy,Butong-Pakwan|Butong Pakwan|Watermelon Seeds,Chocovim,Hapi Tsokolate"});
+drop("snack","Chocovim,Hapi Tsokolate");
+
+add("teleserye",{
+S:"Voltes V: Legacy|Voltes V Legacy,Prima Donnas,Doble Kara,Ang Sa Iyo ay Akin,La Vida Lena,Dolce Amore,Till I Met You,Ikaw Lang ang Iibigin,The General's Daughter|The Generals Daughter,The Broken Marriage Vow,Widows' War|Widows War,Royal Blood,Ang Panday|Panday,Etheria,Sugo,Atlantika,Majika,Kamandag,Zaido",
+R:"Pusong Ligaw,Huwag Kang Mangamba,Nathaniel,Hawak Kamay,Sana'y Wala Nang Wakas|Sanay Wala Nang Wakas,Kahit Isang Saglit,Tubig at Langis,Pasion de Amor,Kahit Konting Pagtingin,Make It with You,Indio,The Half Sisters,Little Nanay,Inday Will Always Love You,Sahaya,Legal Wives,First Lady,First Yaya,Mga Lihim ni Urduja,Maging Sino Ka Man,Lilet Matias|Lilet Matias Attorney-at-Law,Bagong Umaga,Init sa Magdamag,The Iron Heart,Agua Bendita,Lovers in Paris,Sana Maulit Muli,Sa Puso Ko Iingatan Ka,Ikaw Lamang",
+D:"Kambal Sirena,Joaquin Bordado,Pure Love,Imortal,Ysabella,Sa Piling Mo,Mga Anghel na Walang Langit,Ang Batang Gubat? ,Valiente,Villa Quintana",
+K:"Flordeluna,Gulong ng Palad,Anna Liza|Annaliza,Ula ang Batang Gubat|Ula,Agila,Lovingly Yours Helen"});
+drop("teleserye","Ang Batang Gubat?,Lovingly Yours Helen");
+
+add("boxer",{
+R:"Romero Duno|Duno,Jonas Sultan,Genesis Servania,Kevin Jake Cataraja,Jhack Tepora,Michael Dasmariñas|Michael Dasmarinas,Arthur Villanueva,Randy Petalcorin,Drian Francisco,Denver Cuello,Rey Loreto,Z Gorres|Zeta Gorres,Charly Suarez",
+D:"Ben Villaflor,Rene Barrientos,Frank Cedeño|Frank Cedeno,Tacy Macalos,Rolando Bohol,Eric Chavez,Manny Melchor,Hergie Bacyadan,Irish Magno,Rogen Ladon,Josie Gabuco",
+K:"Small Montana,Speedy Dado,Little Dado,Dado Marino,Pablo Dano,Clever Sencio"});
+move("boxer","D","Roel Velasco,Anthony Villanueva,Leopoldo Serantes,Erbito Salavarria,Bernabe Villacampo");
+
+add("hoops",{
+S:"Caloy Loyzaga|Carlos Loyzaga|Loyzaga,Jalen Green",
+R:"Marlou Aquino,Kerby Raymundo,Rudy Hatfield,Dondon Hontiveros,Enrico Villanueva,Paul Artadi,Rafi Reavis,Beau Belga,Jeff Chan,Gary David,Joe Devance,Jayjay Helterbrand,Matthew Wright,Stanley Pringle,Christian Standhardinger,Raymond Almazan,Robert Bolick,Kevin Alas,Vic Manuel,Jio Jalalon,Jamie Malonzo,RJ Abarrientos,Jeron Teng,Bogs Adornado,Abet Guidaben,Ricardo Brown,Ronnie Magsanoc,Noli Locsin,Pido Jarencio,Peter June Simon,Rey Evangelista,Danny Seigle,Jeffrey Cariaso,Dennis Espino",
+D:"Juami Tiongson,Maverick Ahanmisi,Jeric Teng,SJ Belangel,Jerom Lastimosa,Lauro Mumar,Ed Ocampo|Edgardo Ocampo,Kurt Bachmann,Yoyoy Villamin,Lim Eng Beng,Francis Arnaiz,Arnie Tuadles,Bal David,Dindo Pumaren,Chito Loyzaga,EJ Feihl,Poch Juinio,Vince Hizon,Jack Animam,Rudy Distrito",
+K:"Ambrosio Padilla,Charles Borck,Jacinto Ciria Cruz,Raymond Townsend,Afril Bernardino,Narciso Bernardo"});
+
+alias("commute","Bangka","Outrigger");
+add("commute",{
+S:"Car|Private Car,Walking|Lakad,Ship|Barko,EDSA Carousel|Carousel|Bus Carousel",
+R:"Fastcraft|Fast Craft,Ceres|Ceres Bus,Victory Liner,Owner-Type Jeep|Owner Type Jeep|Owner",
+D:"Kolong-Kolong,Vinta,Paraw,Lantsa|Lancha,Supercat",
+K:"Tranvia|Tranvía,Kangga,Carretela,Tartanilla de Cebu"});
+drop("commute","Tartanilla de Cebu");
+
+add("family",{
+S:"Kamag-anak|Kamaganak,Magulang,Kambal",
+R:"Atsi|Ditsi,Ahia,Tiyuhin,Tiyahin,Angkan",
+D:"Utod,Igsoon,Ig-agaw,Iyo,Ading,Apong,Apu,Bapa,Dara,Kinakapatid,Inaama,Lolo sa Tuhod,Lola sa Tuhod",
+K:"Kabsat,Tugang,Bugto,Uliteg,Ikit,Kasinsin"});
+move("family","S","Panganay");
+move("family","K","Kaapo-apohan,Apo sa Talampakan");
+
+alias("noche","Castañas","Kastanyas");
+add("noche",{
+S:"Food for the Gods",
+R:"Chicken Galantina|Galantina,Turkey,Roast Beef,Brazo de Mercedes,Sans Rival,Salabat,Chicken Relleno|Rellenong Manok,Crispy Pata,Lechon Kawali,Polvoron,Pastillas,Yema,Biko,Wine|Red Wine",
+D:"Bringhe,Lumpiang Ubod,Chopsuey,Puto Maya,Lumpiang Sariwa,Bibingkang Galapong,Tablea",
+K:"Turrones de Casuy|Turrones de Kasuy|Turrones,Tamales,Pastel de Lengua,Bistek de Lengua"});
+drop("noche","Bistek de Lengua");
+
+add("loveteam",{
+R:"Sarah and John Lloyd|Popoy and Basha? ,Richard and Angel|Richard Gutierrez and Angel Locsin,Mark and Jennylyn",
+D:"Amalia and Romeo|Amalia Fuentes and Romeo Vasquez,Maricel and William|Maricel Soriano and William Martinez,Richard and Dawn|Richard Gomez and Dawn Zulueta,Romnick and Sheryl|Romnick Sarmenta and Sheryl Cruz,JanLo|Janella and Marlo,LoiNie|Loisa and Ronnie,Ronaldo and Lorna|Lorna Tolentino and Rudy Fernandez",
+K:"Gloria Romero and Luis Gonzales,Nida Blanca and Nestor de Villa,Rogelio dela Rosa and Carmen Rosales,Susan Roces and Fernando Poe Jr.|Susan and FPJ"});
+drop("loveteam","Sarah and John Lloyd,Ronaldo and Lorna");
+add("loveteam",{R:"Sarah and John Lloyd|Laida and Miggy"});
+move("loveteam","D","Vilma and Edgar,Guy and Pip");
+
+drop("ppop","Atin,PPOPGEN,R Rhythm,Valfre");
+add("ppop",{
+S:"Hashtags",
+R:"BoybandPH|Boyband PH,Gimme 5,Juan Pablo Dream|JPD",
+D:"G-Force,EB Babes,The Company,Sexbomb Dancers",
+K:"Smokey Mountain,Universal Motion Dancers|UMD,Manoeuvres,Kaybee"});
+drop("ppop","Sexbomb Dancers,Kaybee");
+move("ppop","D","Masculados,XLR8,Abztract,Hey Pretty Ladies,Viva Hot Babes");
+
+add("tvshow",{
+S:"Your Face Sounds Familiar|YFSF,I Can See Your Voice,Idol Philippines,Everybody Sing,Rainbow Rumble",
+R:"GMA Supershow,That's Entertainment|Thats Entertainment,Pinoy Dream Academy|PDA,Star Circle Quest,Survivor Philippines,The Amazing Race Philippines|Amazing Race Philippines,1 vs. 100|1 vs 100,Weakest Link|The Weakest Link,The Singing Bee|Singing Bee,Bet ng Bayan",
+D:"Bawal na Game Show,Battle of the Brains,Digital LG Quiz,Penthouse Live,Vilma!|Vilma,Masked Singer Pilipinas,Search for the Star in a Million,Protégé|Protege,Puso o Pera,Hole in the Wall,Salo-Salo Together|SST,Sang Linggo nAPO Sila,Ang Bagong Kampeon",
+K:"Tanghalan ng Kampeon,Kwarta o Kahon|Kuarta o Kahon,Spin-a-Win|Spin a Win,Tawag ng Tanghalan 1950s"});
+drop("tvshow","Tawag ng Tanghalan 1950s");
+
+alias("mythic","Ekek","Ek-Ek");
+add("mythic",{
+S:"Anito,Ibong Adarna|Adarna,Maria Makiling|Mariang Makiling,Malakas at Maganda",
+R:"Amalanhig,Pugot,Agta,Mariang Sinukuan|Maria Sinukuan,Kan-Laon|Kanlaon,Haliya",
+D:"Mangmangkik,Tamawo,Dalakitnon,Abat,Kibaan,Lampong,Tigmamanukan,Laho,Hukloban,Dian Masalanta,Idianale,Lakapati,Kaptan,Magwayen,Sidapa,Maria Cacao",
+K:"Tambanokano,Dumangan,Anitun Tabu,Lalahon,Tambaloslos,Ansisit"});
+
+alias("lang","Asi","Bantoanon");
+alias("lang","Inati","Ati");
+alias("lang","Bikol","Central Bikol");
+add("lang",{
+S:"Philippine Sign Language|Filipino Sign Language|FSL",
+R:"Mandaya,Boholano,Arabic,Cantonese,Mandarin,Rinconada Bikol|Rinconada",
+D:"Yogad,Sorsoganon,Capiznon,Kagayanen,Batak,Iranun,Kalagan,Mansaka,Tagakaulo,Bagobo|Giangan,Tagabawa,Matigsalug,Talaandig,Binukid,Alangan,Tadyawan,Tawbuid|Taubuid,Buhid,Itbayaten|Itbayat",
+K:"Arta,Isinai,Ibatan,Dupaningan Agta,Casiguran Agta,Umiray Dumagat,Ratagnon,Porohanon,Malaynon,Sangil,Kinamiging,Balangao,Karao,Iwak,Keley-i|Kallahan,Malaweg,Manide,Inagta Alabat"});
+
+alias("games","Jack en Poy","Bato-Bato Pik");
+add("games",{
+S:"Luksong Lubid,Ten-Twenty|Ten Twenty,Habulan|Taya-Tayaan|Tag,Saranggola|Kite Flying,Pukpok Palayok|Hampas Palayok|Basagan ng Palayok,Karera ng Sako|Sack Race",
+R:"Bang Sak,Lutu-Lutuan|Luto-Lutuan,Yoyo|Yo-Yo,Hep Hep Hooray,Pabitin,Hilahan|Tug of War,Ice Water,Teacher-Teacheran",
+D:"Pitik-Bulag,Tatsing,Kara Krus|Cara y Cruz"});
+
+add("dessert",{
+S:"Puto Maya,Torta",
+R:"Bibingkang Malagkit,Pili Tart,Puto Calasiao,Puto Biñan|Puto Binan,Kalamay Hati,Bukayo,Bocarillo|Bukarilyo,Pan de Regla|Kalihim",
+D:"Turrones de Casuy|Turrones,Piñato|Pinyato,Mazapan de Pili,Puto Manapla,Tibok-Tibok,Bitso-Bitso,Dulce Gatas",
+K:"Tinagtag,Binallay"});
+})();
 {
 const TIERS={P:{name:"Dilis",en:"Very common",pts:10,cls:"t-p"},S:{name:"Galunggong",en:"Common",pts:30,cls:"t-s"},R:{name:"Lapu-lapu",en:"Rare",pts:60,cls:"t-r"},D:{name:"Butanding",en:"Very rare",pts:85,cls:"t-d"},K:{name:"Perlas",en:"One in a million",pts:100,cls:"t-k"}};
 const CONTACT={email:"",social:"",socialUrl:""};
