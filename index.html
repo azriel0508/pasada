@@ -592,7 +592,7 @@ K:"Tinagtag,Binallay"});
 })();
 {
 const TIERS={P:{name:"Dilis",en:"Very common",pts:10,cls:"t-p"},S:{name:"Galunggong",en:"Common",pts:30,cls:"t-s"},R:{name:"Lapu-lapu",en:"Rare",pts:60,cls:"t-r"},D:{name:"Butanding",en:"Very rare",pts:85,cls:"t-d"},K:{name:"Perlas",en:"One in a million",pts:100,cls:"t-k"}};
-const CONTACT={email:"",social:"",socialUrl:""};
+const CONTACT={email:"fleynnelmido@gmail.com",social:"",socialUrl:""};
 const ORDER=["P","S","R","D","K"],SECS=25,MAXQ=7;
 const BASE_STRIP=["city","province","festival","church","region","of","the"];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -779,7 +779,7 @@ function results(res,practice){
       <h2>Found a bug or have an idea?</h2>
       <p class="muted">Tell us about wrong answers, missing answers, glitches or questions you'd love to see. Every message helps make Pasada better.</p>
       ${CONTACT.email?`<div class="mail"><span>Email us at</span><b>${esc(CONTACT.email)}</b></div>`:`<p class="muted"><b>Email address coming soon.</b></p>`}
-      ${CONTACT.social?`<p class="muted">Follow us: <a href="${esc(CONTACT.socialUrl)}">${esc(CONTACT.social)}</a></p>`:""}
+      ${CONTACT.social?`<p class="muted">Follow us: <a href="${esc(CONTACT.socialUrl)}">${esc(CONTACT.social)}</a></p>`:`<p class="muted">Social media: coming soon.</p>`}
       <div class="row">${CONTACT.email?`<button class="btn blue small" id="cpmail" type="button">Copy email address</button>`:""}<button class="btn ghost small" id="cprep" type="button">Copy a bug report template</button></div>
       <p class="muted" id="fmsg" aria-live="polite"></p>
     </aside>
