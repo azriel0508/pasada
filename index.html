@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-bBADIv1ckC9kxuGr7okRkelKYgDfxg7K1L1v1Dl3sBo=' https://cdn.jsdelivr.net/npm/peerjs@1.5.5/dist/peerjs.min.js https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://0.peerjs.com wss://0.peerjs.com; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-4UPci3cXt62hqCxMMqdyHNfdPqe/noiAIcCSVJOm5zM=' https://cdn.jsdelivr.net/npm/peerjs@1.5.5/dist/peerjs.min.js https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://0.peerjs.com wss://0.peerjs.com; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'self'">
 <meta name="referrer" content="same-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pasada: a daily Filipino trivia game</title>
@@ -1443,6 +1443,17 @@ const PINNED={"2026-12-07":"opm,ppop,family,tvshow,hoops,hero,dish","2026-12-08"
 const dnum=key=>{const [y,m,dd]=key.split("-").map(Number);return Math.floor(Date.UTC(y,m-1,dd)/864e5);};
 const keyOf=n=>new Date(n*864e5).toISOString().slice(0,10);
 const SETS=new Map();
+// Daily mix (Felix, 2026-12-09): 3 easy, 3 medium, 1 hard, shown easy first. Days up to Dec 10 are pinned.
+const DIFF_OLD={province:1,city:1,region:2,volcano:3,olympian:3,unesco:3,games:1,dessert:1,dish:1,street:1,fruit:1,fastfood:1,opm:2,hero:2,beach:1,jollibee:1,slang:1,silog:1,snack:1,teleserye:2,boxer:2,hoops:2,commute:1,family:1,noche:1,loveteam:2,ppop:2,tvshow:2,mythic:2,lang:3};
+const diffOf=p=>p.diff||DIFF_OLD[p.id]||2;const MIX=[3,3,1];
+// LRU within each difficulty; a category can't return within 4 days; if a tier runs short, the gap is filled from the others
+function mixPick(d,last,r){
+  const all=BUILT.map(p=>({p,u:last.get(p.id),r:r(),v:diffOf(p)})).sort((a,b)=>a.u-b.u||a.r-b.r);
+  const ok=all.filter(x=>d-x.u>=4),out=[];
+  [1,2,3].forEach((dv,i)=>out.push(...ok.filter(x=>x.v===dv).slice(0,MIX[i])));
+  for(const x of ok.concat(all)){if(out.length>=MAXQ)break;if(!out.includes(x))out.push(x);}
+  return out.sort((a,b)=>a.v-b.v).map(x=>x.p);
+}
 function todaysSet(key){
   if(SETS.has(key))return SETS.get(key);
   const e=dnum(EPOCH),t=dnum(key);
@@ -1450,7 +1461,7 @@ function todaysSet(key){
   const last=new Map(BUILT.map(p=>[p.id,-1e9]));
   for(let d=e;d<=t;d++){
     const r=seeded(d*7919+12345);const pin=PINNED[keyOf(d)];
-    const pick=pin?pin.split(",").map(id=>BUILT.find(p=>p.id===id)).filter(Boolean):BUILT.map(p=>({p,u:last.get(p.id),r:r()})).sort((a,b)=>a.u-b.u||a.r-b.r).slice(0,MAXQ).map(x=>x.p);
+    const pick=pin?pin.split(",").map(id=>BUILT.find(p=>p.id===id)).filter(Boolean):mixPick(d,last,r);
     pick.forEach(p=>last.set(p.id,d));
     if(d>=t-3)SETS.set(keyOf(d),pick);
   }
