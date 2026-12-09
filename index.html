@@ -388,6 +388,10 @@ body.online{background-color:var(--bg);background-image:radial-gradient(circle a
 #hw .hw-modal .card{max-width:520px;width:100%}
 #hw .hw-modal .card button.btn{padding:0 24px;background:var(--blu);color:#fff;border:3px solid var(--line);text-align:center}
 body.hw-on{overflow:hidden}
+html:has(body.hw-on){overflow:hidden;overscroll-behavior:none}
+body.hw-cover>*:not(#hw){visibility:hidden}
+#hw.home .hw-stage[data-w="390"]>div{height:100%!important}
+#hw{height:100dvh;overscroll-behavior:contain;touch-action:manipulation}
 #hw.home::after{content:"";position:fixed;inset:8px;border:4px solid #C8A043;outline:1.5px solid #2A1D14;outline-offset:2px;box-shadow:inset 0 0 0 3px #F0E2BF,inset 0 0 0 5.5px #B5382A,inset 0 0 0 6.5px #2A1D14;pointer-events:none;z-index:8}
 @media(max-width:760px){#hw.home::after{display:none}}
 
@@ -2142,13 +2146,13 @@ const HWMODES={
 let hwEl=null,hwTimers=[];
 function hwPhone(){return matchMedia("(max-width:760px)").matches;}
 function hwFit(){if(!hwEl)return;const st=hwEl.querySelector(".hw-stage");if(!st)return;const W=+st.dataset.w,H=+st.dataset.h;
-  if(W===390&&!hwEl.classList.contains("anim")){/* phone: fill the width, and let the windshield grow or shrink to the screen height */const k=innerWidth/W,h=Math.max(640,innerHeight/k);st.style.height=h+"px";st.style.transform=`translate(-50%,-50%) scale(${k})`;st.style.top=(h*k>innerHeight?h*k/2:innerHeight/2)+"px";hwEl.style.overflowY=h*k>innerHeight+1?"auto":"hidden";return;}
+  if(W===390&&!hwEl.classList.contains("anim")){/* phone: fill the width, and let the windshield grow or shrink to the screen height */const k=innerWidth/W,h=innerHeight/k;st.style.height=h+"px";st.style.transform=`translate(-50%,-50%) scale(${k})`;return;}
   const k=(hwEl.classList.contains("anim")?Math.max:Math.min)(innerWidth/W,innerHeight/H);st.style.transform=`translate(-50%,-50%) scale(${k})`;}
 function hwClear(){hwTimers.forEach(clearTimeout);hwTimers=[];}
-function hwClose(){hwClear();if(hwEl){hwEl.remove();hwEl=null;}document.body.classList.remove("hw-on");}
+function hwClose(){hwClear();if(hwEl){hwEl.remove();hwEl=null;}document.body.classList.remove("hw-on","hw-cover");}
 function hwOpen(html,w,h,cls){
-  if(!hwEl){hwEl=document.createElement("div");hwEl.id="hw";document.body.appendChild(hwEl);if(!document.getElementById("hwcss")){const st=document.createElement("style");st.id="hwcss";st.textContent=HW.css;document.head.appendChild(st);}addEventListener("resize",hwFit);}
-  hwEl.className=cls||"";hwEl.innerHTML=`<div class="hw-stage" data-w="${w}" data-h="${h}" style="width:${w}px;height:${h}px">${html}</div>`;document.body.classList.add("hw-on");hwFit();return hwEl;}
+  if(!hwEl){hwEl=document.createElement("div");hwEl.id="hw";document.body.appendChild(hwEl);if(!document.getElementById("hwcss")){const st=document.createElement("style");st.id="hwcss";st.textContent=HW.css;document.head.appendChild(st);}addEventListener("resize",hwFit);if(window.visualViewport)visualViewport.addEventListener("resize",hwFit);}
+  hwEl.className=cls||"";hwEl.innerHTML=`<div class="hw-stage" data-w="${w}" data-h="${h}" style="width:${w}px;height:${h}px">${html}</div>`;document.body.classList.add("hw-on","hw-cover");scrollTo(0,0);hwFit();return hwEl;}
 function hwHome(){
   hwClear();const ph=hwPhone();const el=hwOpen(ph?HW.homeM:HW.homeD,ph?390:1280,ph?844:800,"home");
   const done=store.get(SKEY);el.querySelectorAll(".hw-km").forEach(k=>k.textContent=(done?done.score:0)+" KM");
@@ -2181,7 +2185,7 @@ function hwBoard(m){
     const kids=[...root.children];root.classList.add("rb");
     root.insertAdjacentHTML("beforeend",`<div class="hw-puffs" style="position:absolute;inset:0;pointer-events:none;z-index:20">${ph?HW.pfM:HW.pfD}</div>`);
     dailyScreen();
-    hwTimers.push(setTimeout(()=>{kids.forEach(k=>k.style.visibility="hidden");hwEl.classList.add("clear");ride();},3100));
+    hwTimers.push(setTimeout(()=>{kids.forEach(k=>k.style.visibility="hidden");hwEl.classList.add("clear");document.body.classList.remove("hw-cover");ride();},3100));
     hwTimers.push(setTimeout(hwClose,4600));return;}
   if(m==="party"){
     if(reduce){hwClose();return partySetup();}
