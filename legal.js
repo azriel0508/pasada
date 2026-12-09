@@ -3,7 +3,7 @@
 (function () {
   "use strict";
   var URL_LEGAL = "legal.html";
-  var YEAR = "2026", OWNER = "Felix";
+  var YEAR = "2026", OWNER = "Felix Azriel Elmido";
 
   function css() {
     if (document.getElementById("lgcss")) return;
