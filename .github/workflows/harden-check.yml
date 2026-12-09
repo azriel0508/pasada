@@ -1,0 +1,14 @@
+name: Security check
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: CSP hash, self-hosted fonts and script integrity are in place
+        run: python3 tools/harden.py --check index.html
+      - name: No secrets committed
+        run: |
+          if grep -RInE '(api[_-]?key|secret|password|token)["'"'"' ]*[:=]["'"'"' ]*[A-Za-z0-9_\-]{16,}|-----BEGIN [A-Z ]*PRIVATE KEY|ghp_[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}' --exclude-dir=.git --exclude-dir=fonts . ; then echo "Possible secret found"; exit 1; fi
