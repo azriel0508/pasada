@@ -7,7 +7,7 @@
 It is safe to run more than once. It:
   1. swaps the Google Fonts links for the self-hosted fonts/fonts.css (no requests to Google),
   2. adds a Content-Security-Policy and a referrer policy,
-  3. adds legal.js (footer + "About & legal" link on the home screen),
+  3. adds legal.js (footer + "About & legal" link on the home screen) and parapo/hook.js (Para Po! placard),
   4. adds Subresource Integrity to every jsDelivr script the game loads,
   5. adds rel="noopener noreferrer" to the social link,
   6. puts the sha256 of every inline <script> into the CSP (so injected inline code can't run).
@@ -61,6 +61,10 @@ def fix(s, root):
     LEGAL_V = "5"
     s = re.sub(r'<script src="legal\.js(\?v=[^"]*)?" defer></script>\n?', "", s)
     s = s.replace("</head>", '<script src="legal.js?v=' + LEGAL_V + '" defer></script>\n</head>', 1)
+    # 3b. Para Po! minigame placard on the home (parapo/hook.js); bump PARAPO_V after each change
+    PARAPO_V = "1"
+    s = re.sub(r'<script src="parapo/hook\.js(\?v=[^"]*)?" defer></script>\n?', "", s)
+    s = s.replace("</head>", '<script src="parapo/hook.js?v=' + PARAPO_V + '" defer></script>\n</head>', 1)
     # 4. SRI on script loaders: s.src=URL;  or  s.src=CONST;  (CONST="URL" declared elsewhere)
     consts = dict(re.findall(r'\b([A-Z][A-Z0-9_]*)="(https://cdn\.jsdelivr\.net/[^"]+)"', s))
 
