@@ -28,5 +28,4 @@ li{margin:4px 0}
 .rule{height:10px;margin:26px 0;background:repeating-linear-gradient(90deg,var(--red) 0 24px,var(--gold) 24px 48px,var(--blue) 48px 72px)}
 footer{text-align:center;font-style:italic;color:var(--mut);font-size:16px;padding:8px 0 24px}
 @media (max-width:560px){body{font-size:17px}.frame{border-width:6px;outline-offset:-11px;padding:10px}main{padding:18px 0 32px}section{box-shadow:4px 4px 0 rgb(42 29 20/.85)}}
-@media (prefers-color-scheme:dark){html{background:#191510}}
 @media print{.frame{border:0;outline:0}.back,nav.toc{display:none}section{box-shadow:none}}
