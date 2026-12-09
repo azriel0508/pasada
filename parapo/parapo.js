@@ -232,8 +232,10 @@ function run(){
   next();
 }
 
+const MAINT=true; /* Felix 2026-12-09: paused; set false to bring the games back */
 function route(){
   const h=location.hash.slice(1);window.scrollTo(0,0);
+  if(MAINT){clearT();main.innerHTML=`<div class="game" style="padding-top:40px"><div class="reveal"><div class="kick">UNDER MAINTENANCE</div><div class="w">Para Po!</div><p style="line-height:1.5">The minigames are being reworked with new games and a new look. Check back soon.</p></div><a class="btn" style="display:inline-flex;align-items:center;text-decoration:none" href="./">Back to the windshield</a></div>`;return;}
   if(h==="pantig")pantig(false);else if(h==="tanong")tanongMenu();else if(h==="magkano")magkano();else if(h==="sukli")sukli();else hub();
 }
 window.addEventListener("hashchange",route);route();
