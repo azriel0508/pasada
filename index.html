@@ -32,7 +32,7 @@ main{max-width:760px;margin:0 auto;padding:clamp(20px,4vw,44px) 16px 48px}
 h1{font:400 clamp(28px,5vw,42px)/1.08 Bungee,sans-serif;margin:0;text-wrap:balance}
 .lede{margin:0;font-size:17px;max-width:62ch}
 .muted{color:var(--mut);margin:0;font-size:15px}
-.arch{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}.arch li{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--soft);border-radius:12px;padding:10px 14px}.arch li div{display:flex;flex-direction:column;gap:2px}
+.arch{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}.arch li{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--soft);border-radius:12px;padding:10px 14px}.arch li>div:first-child{display:flex;flex-direction:column;gap:2px}.arch .row{flex-wrap:nowrap;gap:8px;margin:0}
 .row{display:flex;gap:12px;flex-wrap:wrap}
 .btn{min-height:52px;padding:0 24px;border-radius:12px;border:3px solid var(--line);font:400 17px Bungee,sans-serif;cursor:pointer;color:var(--ink);background:var(--card)}
 .btn.blue{background:var(--blu);color:#fff;border-color:var(--blu)}
@@ -1060,6 +1060,8 @@ const dayKey=`${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,"0")}-$
 function seeded(seed){return()=>{seed=(seed*1664525+1013904223)%4294967296;return seed/4294967296;};}
 function perm(c){const r=seeded(c*7919+12345);const a=BUILT.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
 const EPOCH="2026-12-07";
+// days already served under the first schedule stay exactly as players saw them
+const PINNED={"2026-12-07":"opm,ppop,family,tvshow,hoops,hero,dish","2026-12-08":"games,loveteam,lang,beach,commute,slang,ppop"};
 const dnum=key=>{const [y,m,dd]=key.split("-").map(Number);return Math.floor(Date.UTC(y,m-1,dd)/864e5);};
 const keyOf=n=>new Date(n*864e5).toISOString().slice(0,10);
 const SETS=new Map();
@@ -1069,8 +1071,8 @@ function todaysSet(key){
   if(t<e){const r=seeded(t*7919+12345);return BUILT.slice().sort((a,b)=>a.id<b.id?-1:1).map(p=>[r(),p]).sort((a,b)=>a[0]-b[0]).slice(0,MAXQ).map(x=>x[1]);}
   const last=new Map(BUILT.map(p=>[p.id,-1e9]));
   for(let d=e;d<=t;d++){
-    const r=seeded(d*7919+12345);
-    const pick=BUILT.map(p=>({p,u:last.get(p.id),r:r()})).sort((a,b)=>a.u-b.u||a.r-b.r).slice(0,MAXQ).map(x=>x.p);
+    const r=seeded(d*7919+12345);const pin=PINNED[keyOf(d)];
+    const pick=pin?pin.split(",").map(id=>BUILT.find(p=>p.id===id)).filter(Boolean):BUILT.map(p=>({p,u:last.get(p.id),r:r()})).sort((a,b)=>a.u-b.u||a.r-b.r).slice(0,MAXQ).map(x=>x.p);
     pick.forEach(p=>last.set(p.id,d));
     if(d>=t-3)SETS.set(keyOf(d),pick);
   }
@@ -1155,12 +1157,12 @@ function archiveScreen(){
   const days=pastDays();
   app.innerHTML=`<section class="card intro enter">
     <h1>Past rides</h1>
-    <p class="lede">Missed a day? Play any earlier day's seven questions. Today's ride is on the main screen, and future days stay locked.</p>
-    <ul class="arch">${days.map(k=>{const r=store.get("pasada-v1-"+k);return `<li><div><b>${esc(niceDate(k))}</b><span class="muted">${r?`${r.score}/700 · ${esc(rankOf(r.score))}`:"Not played yet"}</span></div><button class="btn ${r?"ghost":"blue"} small" type="button" data-k="${k}">${r?"See results":"Play"}</button></li>`;}).join("")}</ul>
+    <p class="lede">Missed a day, or want another go? Play any earlier day as many times as you like, and your best score is kept. Today's ride is on the main screen, and future days stay locked.</p>
+    <ul class="arch">${days.map(k=>{const r=store.get("pasada-v1-"+k);const best=r?Math.max(r.score,r.best||0):0;return `<li><div><b>${esc(niceDate(k))}</b><span class="muted">${r?`Best ${best}/700 · last ${r.score}/700`:"Not played yet"}</span></div><div class="row">${r?`<button class="btn ghost small" type="button" data-k="${k}" data-a="see">Results</button>`:""}<button class="btn blue small" type="button" data-k="${k}" data-a="play">${r?"Play again":"Play"}</button></div></li>`;}).join("")}</ul>
     <div class="row"><button class="btn ghost" id="back" type="button">Back to today</button></div>
   </section>`;
   document.getElementById("back").onclick=startScreen;
-  app.querySelectorAll(".arch button").forEach(b=>b.onclick=()=>{const k=b.dataset.k;if(k>=dayKey||k<EPOCH)return;const r=store.get("pasada-v1-"+k);if(r)results(r,"Past ride");else begin(false,todaysSet(k),false,k);});
+  app.querySelectorAll(".arch button").forEach(b=>b.onclick=()=>{const k=b.dataset.k;if(k>=dayKey||k<EPOCH)return;const r=store.get("pasada-v1-"+k);if(b.dataset.a==="see"&&r)results(r,"Past ride");else begin(false,todaysSet(k),false,k);});
 }
 function dots(){return `<div class="dots" aria-hidden="true">${S.qs.map((_,j)=>{const l=S.log[j];return `<span class="${l?(l.tier?"d-ok":"d-miss"):(j===S.i?"d-now":"")}"></span>`;}).join("")}</div>`;}
 function ask(){
@@ -1205,7 +1207,7 @@ function finish(a,why,typed){
   <div class="row"><button class="btn blue" id="next">${S.i===S.qs.length-1?"See results":"Next question"}</button><button class="btn ghost small" id="seeall" type="button">See all answers</button></div>`;
   document.getElementById("seeall").onclick=()=>openList(p.id,a?a.display:"");
   drive(S.score);const stk=fb.querySelector(".stk");stk.classList.add("pop");if(a){card.classList.add("good");setTimeout(()=>{confetti(stk,{P:10,S:18,R:30,D:45,K:70}[a.tier]);floatText(plate,"+"+pts);},150);}
-  const nx=document.getElementById("next");nx.focus();nx.onclick=()=>{S.i++;if(S.i<S.qs.length)ask();else{const res={day:S.day,score:S.score,log:S.log,n:S.qs.length};if(!S.practice)store.set("pasada-v1-"+S.day,res);results(res,S.practice?(S.test?"Test run":"Practice ride"):(S.day!==dayKey?"Past ride":""));}};
+  const nx=document.getElementById("next");nx.focus();nx.onclick=()=>{S.i++;if(S.i<S.qs.length)ask();else{const prev=store.get("pasada-v1-"+S.day);const res={day:S.day,score:S.score,log:S.log,n:S.qs.length,best:Math.max(S.score,prev?Math.max(prev.score,prev.best||0):0)};if(!S.practice&&!(S.day===dayKey&&prev))store.set("pasada-v1-"+S.day,res);results(res,S.practice?(S.test?"Test run":"Practice ride"):(S.day!==dayKey?"Past ride":""));}};
 }
 function shareText(res){return `Pasada ${shortDate(res.day||dayKey)}: ${res.score}/700\n`+res.log.map(l=>l.tier?{P:"🟫",S:"🟦",R:"🟩",D:"🟨",K:"🟥"}[l.tier]:"⬜").join("")+"\nName the rarest Filipino answers.";}
 function rankOf(s){return s>=450?"Hari ng Kalsada":s>=300?"Route Master":s>=150?"Jeepney Driver":s>=60?"Konduktor":"Pasahero";}
