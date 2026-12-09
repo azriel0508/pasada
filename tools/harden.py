@@ -57,8 +57,10 @@ def fix(s, root):
     s = re.sub(r'<meta name="referrer" content="[^"]*">\n?', "", s)
     s = s.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta http-equiv="Content-Security-Policy" content="@@CSP@@">\n<meta name="referrer" content="same-origin">', 1)
     # 3. legal.js
-    if 'src="legal.js"' not in s:
-        s = s.replace("</head>", '<script src="legal.js" defer></script>\n</head>', 1)
+    # versioned so browsers fetch a new legal.js after each change (bump LEGAL_V)
+    LEGAL_V = "4"
+    s = re.sub(r'<script src="legal\.js(\?v=[^"]*)?" defer></script>\n?', "", s)
+    s = s.replace("</head>", '<script src="legal.js?v=' + LEGAL_V + '" defer></script>\n</head>', 1)
     # 4. SRI on script loaders: s.src=URL;  or  s.src=CONST;  (CONST="URL" declared elsewhere)
     consts = dict(re.findall(r'\b([A-Z][A-Z0-9_]*)="(https://cdn\.jsdelivr\.net/[^"]+)"', s))
 
