@@ -389,7 +389,7 @@ body.online{background-color:var(--bg);background-image:radial-gradient(circle a
 #hw .hw-modal .card button.btn{padding:0 24px;background:var(--blu);color:#fff;border:3px solid var(--line);text-align:center}
 body.hw-on{overflow:hidden}
 html:has(body.hw-on){overflow:hidden;overscroll-behavior:none}
-body.hw-cover>*:not(#hw):not(script){display:none!important}html:has(body.hw-cover),body.hw-cover{background:#F0E2BF;overflow:hidden;height:100%;overscroll-behavior:none}
+body.hw-cover>*:not(#hw):not(script):not(#tlab){display:none!important}html:has(body.hw-cover),body.hw-cover{background:#F0E2BF;overflow:hidden;height:100%;overscroll-behavior:none}
 #hw.home .hw-stage[data-w="390"]>div{height:100%!important}
 #hw{height:auto;min-height:100%;bottom:0;overscroll-behavior:contain;touch-action:manipulation}
 #hw.home::after{content:"";position:fixed;inset:8px;border:4px solid #C8A043;outline:1.5px solid #2A1D14;outline-offset:2px;box-shadow:inset 0 0 0 3px #F0E2BF,inset 0 0 0 5.5px #B5382A,inset 0 0 0 6.5px #2A1D14;pointer-events:none;z-index:8}
@@ -485,7 +485,7 @@ dialog .x{color:#2A1D14}
   .card.play .clock{width:56px;height:56px;font-size:21px}
   .card.play .fb .reveal p{font-size:16px}
 }
-@media(max-width:380px){.legend .stk span{font-size:12.5px;letter-spacing:0}}#hw .hw-press span:empty{display:none}.tleft{display:flex;align-items:center;gap:14px}.homebtn{display:inline-flex;align-items:center;gap:6px;background:#F7EFDB;color:#2A1D14;border:2px solid #C8A043;border-radius:8px;padding:6px 12px;font:700 15px Archivo,system-ui,sans-serif;cursor:pointer;box-shadow:2px 2px 0 #2A1D14}.homebtn:hover{background:#fff}.homebtn:active{transform:translate(1px,1px);box-shadow:1px 1px 0 #2A1D14}.homebtn:focus-visible{outline:3px solid #FCD116;outline-offset:2px}@media(max-width:420px){.homebtn{padding:5px 9px;font-size:13px}.tleft{gap:10px}}@media(min-width:761px){.world .scene .jeep{width:clamp(380px,42vw,760px);margin-left:calc(clamp(380px,42vw,760px)/-2)}}@media(max-width:760px){.world .scene .jeep{width:min(230px,60vw)}}</style>
+@media(max-width:380px){.legend .stk span{font-size:12.5px;letter-spacing:0}}#hw .hw-press span:empty{display:none}.tleft{display:flex;align-items:center;gap:14px}.homebtn{display:inline-flex;align-items:center;gap:6px;background:#F7EFDB;color:#2A1D14;border:2px solid #C8A043;border-radius:8px;padding:6px 12px;font:700 15px Archivo,system-ui,sans-serif;cursor:pointer;box-shadow:2px 2px 0 #2A1D14}.homebtn:hover{background:#fff}.homebtn:active{transform:translate(1px,1px);box-shadow:1px 1px 0 #2A1D14}.homebtn:focus-visible{outline:3px solid #FCD116;outline-offset:2px}@media(max-width:420px){.homebtn{padding:5px 9px;font-size:13px}.tleft{gap:10px}}@media(min-width:761px){.world .scene .jeep{width:clamp(380px,42vw,760px);margin-left:calc(clamp(380px,42vw,760px)/-2)}}@media(max-width:760px){.world .scene .jeep{width:min(230px,60vw)}}#tlab{position:fixed;left:12px;bottom:12px;z-index:200;width:min(360px,calc(100vw - 24px));font-size:14px}#tlab .thead{display:flex;gap:8px;align-items:center;background:#B5382A;color:#F7EFDB;border:2px solid #2A1D14;border-radius:8px;padding:6px 12px;font:700 13px Archivo,system-ui,sans-serif;cursor:pointer;box-shadow:2px 2px 0 #2A1D14}#tlab .tbody{display:none;margin-top:6px;max-height:min(60vh,520px);overflow:auto;background:#F7EFDB;color:#2A1D14;border:2px solid #2A1D14;border-radius:8px;padding:10px 12px;box-shadow:3px 3px 0 #2A1D14}#tlab.open .tbody{display:block}#tlab.open .thead span{display:inline-block;transform:rotate(180deg)}#tlab .lh{font-size:14px;margin:10px 0 4px}#tlab .lede{font-size:12px;margin:0 0 6px}#tlab .btn{font-size:12px;padding:6px 9px;min-height:0}#tlab .row{gap:6px;flex-wrap:wrap}#tlab .catgrid{gap:4px}#tlab .chip{font-size:11px;padding:3px 7px}#tlab .dlist{font-size:12px;margin:4px 0 0 16px}#tlab .kick{display:none}</style>
 </head>
 <body>
 <header class="topbar"><div class="bar0"><div class="tleft"><button type="button" class="homebtn" id="homeb"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M3 10L10 3l7 7M5 8.5V17h4v-5h2v5h4V8.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg><span>Home</span></button><button type="button" class="brandbtn" id="home" aria-label="Pasada home"><div class="brand">PASADA</div></button></div><div class="tright"><div id="today"></div><div class="hkm" id="hkm" aria-live="polite">0 km</div><div class="vsw" id="vsw" hidden><span>View</span><button type="button" data-v="3d" aria-pressed="true">3D</button><button type="button" data-v="2d" aria-pressed="false">2D</button></div></div></div><div class="stripe"></div></header>
@@ -1628,15 +1628,22 @@ function floatText(el,txt){if(reduce)return;const r=el.getBoundingClientRect();c
 function legend(){return `<div class="legend">${ORDER.map(t=>`<div class="stk ${TIERS[t].cls}"><b>${TIERS[t].pts}</b><span>${TIERS[t].name}</span><small>${TIERS[t].en}</small></div>`).join("")}</div>`;}
 
 let TEST=false;const TESTOPT={notimer:false};
+function labBody(){return document.querySelector("#tlab .tbody");}
+function labPanel(open){let p=document.getElementById("tlab");
+  if(!p){p=document.createElement("div");p.id="tlab";p.innerHTML=`<button type="button" class="thead" aria-expanded="false">Test lab <span>▴</span></button><div class="tbody"></div>`;document.body.appendChild(p);
+    p.querySelector(".thead").onclick=()=>{const o=!p.classList.contains("open");if(o&&!labBody().children.length)return testScreen();labPanel(o);};
+    p.addEventListener("click",e=>{if(e.target.closest("#all,#t7,#rnd,#dplay,.chip,#sres,#slist,[data-km]")){labPanel(false);if(typeof hwClose==="function")hwClose();}});}
+  if(open!==undefined){p.classList.toggle("open",!!open);p.querySelector(".thead").setAttribute("aria-expanded",!!open);}
+  return p;}
 function testScreen(){
   const dv=dayKey;
-  app.innerHTML=`<section class="card intro enter">
+  labPanel(true);labBody().innerHTML=`<section>
     <div class="kick" style="color:var(--red)">Test lab</div>
-    <h1>Test every feature</h1>
+    
     <p class="lede">Only for testing. Real players get 7 questions a day. Nothing here changes a player's saved score.</p>
     <label class="tgl"><input type="checkbox" id="nt" ${TESTOPT.notimer?"checked":""}> Turn off the 25-second timer</label>
     <h2 class="lh">Play</h2>
-    <div class="row"><button class="btn blue" id="all">All ${BUILT.length} categories</button><button class="btn ghost" id="today">Today's 7</button><button class="btn ghost" id="rnd">Random 7</button></div>
+    <div class="row"><button class="btn blue" id="all">All ${BUILT.length} categories</button><button class="btn ghost" id="t7">Today's 7</button><button class="btn ghost" id="rnd">Random 7</button></div>
     <h2 class="lh">Play one category</h2>
     <div class="catgrid">${BUILT.map((b,i)=>`<button type="button" class="chip" data-i="${i}">${esc(b.cat)}</button>`).join("")}</div>
     <h2 class="lh">See the 7 questions for any date</h2>
@@ -1646,28 +1653,28 @@ function testScreen(){
     <label class="fld" style="flex:none"><span>Points: <b id="kmv">0</b> (= <b id="kmk">0</b> km)</span><input type="range" id="kmr" min="0" max="700" step="10" value="0"></label>
     <div class="row"><button class="btn ghost small" data-km="0">Start</button><button class="btn ghost small" data-km="60">+1 Lapu-lapu</button><button class="btn ghost small" data-km="350">Halfway</button><button class="btn ghost small" data-km="700">Manila</button></div>
     <h2 class="lh">Screens</h2>
-    <div class="row"><button class="btn ghost" id="sres">Sample results</button><button class="btn ghost" id="slist">Answer lists</button><button class="btn ghost" id="splayer">Player start screen</button><button class="btn ghost" id="sclear">Clear today's saved score</button></div>
+    <div class="row"><button class="btn ghost" id="sres">Sample results</button><button class="btn ghost" id="slist">Answer lists</button><button class="btn ghost" id="splayer">Real home screen</button><button class="btn ghost" id="sclear">Clear today's saved score</button></div>
     <p class="muted" id="lmsg" aria-live="polite"></p>
   </section>`;
   const $=id=>document.getElementById(id);
   $("nt").onchange=e=>TESTOPT.notimer=e.target.checked;
   $("all").onclick=()=>begin(true,BUILT.slice(),true);
-  $("today").onclick=()=>begin(true,todaysSet(dayKey),true);
+  $("t7").onclick=()=>begin(true,todaysSet(dayKey),true);
   $("rnd").onclick=()=>begin(true,randomSet(),true);
-  app.querySelectorAll(".catgrid .chip").forEach(c=>c.onclick=()=>begin(true,[BUILT[+c.dataset.i]],true));
+  labBody().querySelectorAll(".catgrid .chip").forEach(c=>c.onclick=()=>begin(true,[BUILT[+c.dataset.i]],true));
   const showDay=()=>{const v=$("dt").value||dayKey;$("dl7").innerHTML=todaysSet(v).map(p=>`<li>${esc(p.q)}</li>`).join("");};
   $("dt").onchange=showDay;showDay();
   $("dplay").onclick=()=>begin(true,todaysSet($("dt").value||dayKey),true);
   const setKm=v=>{$("kmv").textContent=v;$("kmk").textContent=v;$("kmr").value=v;drive(+v);};
   $("kmr").oninput=e=>setKm(e.target.value);
-  app.querySelectorAll("[data-km]").forEach(b=>b.onclick=()=>(scene.scrollIntoView({behavior:"smooth",block:"center"}),setKm)(b.dataset.km==="60"?Math.min(700,+$("kmr").value+60):b.dataset.km));
+  labBody().querySelectorAll("[data-km]").forEach(b=>b.onclick=()=>(scene.scrollIntoView({behavior:"smooth",block:"center"}),setKm)(b.dataset.km==="60"?Math.min(700,+$("kmr").value+60):b.dataset.km));
   $("sres").onclick=()=>{const qs=todaysSet(dayKey);const tiers=["S","S",null,"P","R","K","D"];const log=qs.map((p,j)=>{const t=tiers[j];const a=t&&p.answers.find(x=>x.tier===t)||(t&&p.answers[0]);return a?{q:p.q,ans:a.display,tier:a.tier,pts:TIERS[a.tier].pts}:{q:p.q,ans:null,tier:null,pts:0};});results({day:dayKey,score:log.reduce((s,l)=>s+l.pts,0),log,n:7},"Sample results");};
   $("slist").onclick=()=>openList(BUILT[0].id,"");
-  $("splayer").onclick=()=>{TEST=false;startScreen();TEST=true;};
+  $("splayer").onclick=()=>{labPanel(false);startScreen();};
   $("sclear").onclick=()=>{try{localStorage.removeItem(SKEY);}catch(e){}$("lmsg").textContent="Today's saved score is cleared on this browser.";};
 }
 function startScreen(stay){
-  if(TEST)return testScreen();
+  if(TEST)labPanel();
   if(!stay)setTimeout(hwHome,0);
   S=null;clearInterval(timer);partyLeave();setRoute(dayKey);drive(0);
   const done=store.get(SKEY);const past=pastDays().length;
