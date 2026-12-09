@@ -1,0 +1,29 @@
+Copyright (c) 2026 Felix (github.com/azriel0508). All rights reserved.
+
+Pasada, including its source code, artwork, illustrations, question wording,
+rarity tiers, selection and arrangement of answer lists, and site text, is the
+original work of the copyright holder.
+
+No licence is granted. You may view this repository and play the game at
+https://azriel0508.github.io/pasada/, and you may share links to it and
+screenshots of your own results. You may NOT copy, modify, re-host, republish,
+rebrand, distribute or sell any part of Pasada, in whole or in part, without
+prior written permission from the copyright holder.
+
+Making a repository public on GitHub lets others view and fork it on GitHub
+under GitHub's Terms of Service; it does not grant any other rights.
+
+Third-party material is not covered by this notice and keeps its own licence:
+
+- Fonts in fonts/ (Bungee, Archivo, IM Fell English, IM Fell English SC,
+  Noto Sans Tagalog: SIL Open Font License 1.1; Yellowtail: Apache License 2.0).
+  See fonts/LICENSES.txt.
+- PeerJS (MIT) and three.js (MIT), loaded from the jsDelivr CDN, are not
+  stored in this repository.
+- Facts in the answer lists (names of provinces, cities, volcanoes and so on)
+  are not owned by anyone. Sources include the Philippine Statistics Authority,
+  PHIVOLCS, UNESCO and Wikipedia (CC BY-SA 4.0).
+- Brand names, people, places and works mentioned in questions belong to their
+  owners and are referenced only as trivia answers.
+
+Permission requests and copyright concerns: fleynnelmido@gmail.com
