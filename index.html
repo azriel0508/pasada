@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-DYGDe/Ll7KK0EVAjZMqO+Emz9L0USEx4UHSXXbqEQNc=' https://cdn.jsdelivr.net/npm/peerjs@1.5.5/dist/peerjs.min.js https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://0.peerjs.com wss://0.peerjs.com; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Hl3l80RzRabR+HR0TlIERX44eczDGDFqDjK4yD3JUrA=' https://cdn.jsdelivr.net/npm/peerjs@1.5.5/dist/peerjs.min.js https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://0.peerjs.com wss://0.peerjs.com; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'self'">
 <meta name="referrer" content="same-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pasada: a daily Filipino trivia game</title>
@@ -1597,9 +1597,19 @@ function randomSet(){const a=BUILT.slice().sort(()=>Math.random()-.5);return a.s
 const store={get(k){try{return JSON.parse(localStorage.getItem(k));}catch(e){return null;}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}};
 
 /* Sound effects: set A "Kulintang", synthesised with Web Audio (original, no audio files). Silent until the first tap; mute is remembered. */
-const SND=(()=>{let AC=null,M=null,on=store.get("pasada-sound")!==false,unlocked=false;
-  const ctx=()=>{if(!unlocked)return null;if(!AC){try{AC=new (window.AudioContext||window.webkitAudioContext)();M=AC.createGain();M.gain.value=.6;M.connect(AC.destination);}catch(e){return null;}}if(AC.state==="suspended")AC.resume();return AC;};
-  const unlock=()=>{unlocked=true;ctx();};addEventListener("pointerdown",unlock,{capture:true,once:true});addEventListener("keydown",unlock,{capture:true,once:true});
+const SND=(()=>{let AC=null,M=null,on=store.get("pasada-sound")!==false,unlocked=false,tag=null;
+  /* Phones: audio may only start inside a real tap (touchend/click, not pointerdown), iOS can leave the context "interrupted",
+     and the iPhone ringer switch silences Web Audio unless the page asks for media playback. */
+  const fix=()=>{if(AC&&AC.state!=="running"&&AC.state!=="closed"){try{const r=AC.resume();if(r&&r.catch)r.catch(()=>{});}catch(e){}}};
+  const ctx=()=>{if(!unlocked)return null;if(!AC){try{AC=new (window.AudioContext||window.webkitAudioContext)();const k=AC.createDynamicsCompressor();k.threshold.value=-16;k.knee.value=10;k.ratio.value=4;M=AC.createGain();M.gain.value=matchMedia("(pointer:coarse)").matches?1.15:.6;M.connect(k);k.connect(AC.destination);}catch(e){return null;}}fix();return AC;};
+  const silentWav=()=>{const n=800,b=new ArrayBuffer(44+n*2),v=new DataView(b),w=(o,t)=>{for(let i=0;i<t.length;i++)v.setUint8(o+i,t.charCodeAt(i));};w(0,"RIFF");v.setUint32(4,36+n*2,true);w(8,"WAVE");w(12,"fmt ");v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,8000,true);v.setUint32(28,16000,true);v.setUint16(32,2,true);v.setUint16(34,16,true);w(36,"data");v.setUint32(40,n*2,true);return URL.createObjectURL(new Blob([b],{type:"audio/wav"}));};
+  const unlock=()=>{if(!on)return;unlocked=true;
+    try{if(navigator.audioSession&&navigator.audioSession.type!=="playback")navigator.audioSession.type="playback";}catch(e){}
+    const c=ctx();if(!c)return;
+    try{const b=c.createBuffer(1,1,22050),s=c.createBufferSource();s.buffer=b;s.connect(c.destination);s.start(0);}catch(e){}
+    if(!navigator.audioSession&&/iP(hone|ad|od)|Macintosh/.test(navigator.userAgent)&&"ontouchend" in document){try{if(!tag){tag=new Audio(silentWav());tag.loop=true;tag.setAttribute("playsinline","");tag.volume=.01;}if(tag.paused){const r=tag.play();if(r&&r.catch)r.catch(()=>{});}}catch(e){}}};
+  ["touchend","click","keydown","mousedown"].forEach(t=>addEventListener(t,()=>{if(!AC||AC.state!=="running"||(tag&&tag.paused))unlock();},{capture:true,passive:true}));
+  document.addEventListener("visibilitychange",()=>{if(!document.hidden)fix();else if(tag)tag.pause();});
   const JEEPSND=(c,M)=>{
   const now=()=>c.currentTime+.02;
   function osc(f,t,d,g,{type="sine",f2=null,lp=null,a=.004,det=0}={}){const o=c.createOscillator(),v=c.createGain();o.type=type;o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+d);o.detune.value=det;v.gain.setValueAtTime(0,t);v.gain.linearRampToValueAtTime(g,t+a);v.gain.exponentialRampToValueAtTime(.0001,t+d);let n=o;if(lp){const fl=c.createBiquadFilter();fl.type="lowpass";fl.frequency.value=lp;o.connect(fl);n=fl;}n.connect(v);v.connect(M);o.start(t);o.stop(t+d+.05);}
@@ -1642,7 +1652,7 @@ const SND=(()=>{let AC=null,M=null,on=store.get("pasada-sound")!==false,unlocked
   };
 };
   let J=null;
-  return{play(k){if(!on)return;const c=ctx();if(!c)return;if(!J)J=JEEPSND(c,M);if(!J[k])return;try{J[k]();}catch(e){}},get on(){return on;},set(v){on=!!v;store.set("pasada-sound",on);if(on){unlocked=true;}}};
+  return{play(k){if(!on)return;const c=ctx();if(!c)return;if(!J)J=JEEPSND(c,M);if(!J[k])return;try{J[k]();}catch(e){}},get on(){return on;},set(v){on=!!v;store.set("pasada-sound",on);if(on)unlock();else if(tag)tag.pause();}};
 })();
 const SKEY="pasada-v1-"+dayKey;
 const app=document.getElementById("app");
