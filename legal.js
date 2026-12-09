@@ -10,8 +10,9 @@
     var st = document.createElement("style");
     st.id = "lgcss";
     st.textContent =
-      ".lgfoot{position:relative;z-index:5;max-width:760px;margin:0 auto 18px;padding:0 16px;text-align:center}" +
-      ".lgfoot div{display:inline-block;background:#FBF5E6;color:#2A1D14;border:1.5px solid #2A1D14;border-radius:8px;padding:6px 14px;font:italic 15px/1.5 'IM Fell English',Georgia,serif;box-shadow:3px 3px 0 rgb(42 29 20/.8)}" +
+      ".lgfoot{position:fixed;z-index:5;left:0;right:0;bottom:24px;padding:0 16px;text-align:center;pointer-events:none}" +
+      ".lgfoot div{pointer-events:auto;display:inline-block;background:rgb(251 245 230/.88);color:#2A1D14;border-radius:6px;padding:2px 10px;font:italic 12px/1.5 'IM Fell English',Georgia,serif}" +
+      "@media(max-width:700px){.lgfoot{position:static;margin:14px 0 10px}}" +
       ".lgfoot a{color:#B5382A;text-underline-offset:3px}" +
       ".lgfoot a:focus-visible,.hw-legal:focus-visible{outline:3px solid #C8A043;outline-offset:2px}" +
       "body.hw-cover .lgfoot{display:none}" +
