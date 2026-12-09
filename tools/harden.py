@@ -58,7 +58,7 @@ def fix(s, root):
     s = s.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta http-equiv="Content-Security-Policy" content="@@CSP@@">\n<meta name="referrer" content="same-origin">', 1)
     # 3. legal.js
     # versioned so browsers fetch a new legal.js after each change (bump LEGAL_V)
-    LEGAL_V = "4"
+    LEGAL_V = "5"
     s = re.sub(r'<script src="legal\.js(\?v=[^"]*)?" defer></script>\n?', "", s)
     s = s.replace("</head>", '<script src="legal.js?v=' + LEGAL_V + '" defer></script>\n</head>', 1)
     # 4. SRI on script loaders: s.src=URL;  or  s.src=CONST;  (CONST="URL" declared elsewhere)
