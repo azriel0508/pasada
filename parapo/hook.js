@@ -10,9 +10,9 @@
     const w=document.createTreeWalker(card,NodeFilter.SHOW_TEXT);let n;
     while((n=w.nextNode())){
       if(n.nodeValue.trim()==="BAYAD")n.nodeValue=n.nodeValue.replace("BAYAD","PARA");
-      if(/Bayad Po! is being rebuilt/.test(n.nodeValue))n.nodeValue="Para Po! minigames are being reworked. Check back soon.";}
+      if(/Bayad Po! is being rebuilt/.test(n.nodeValue))n.nodeValue="New minigames are on the way. Check back soon.";}
     card.querySelectorAll("[style]").forEach(e=>{if(/#E06A5C/i.test(e.getAttribute("style")))e.style.color="#9FD3B0";});
-    const back=document.getElementById("hw-back");
+    fitCard();const back=document.getElementById("hw-back");
     if(back)back.addEventListener("click",()=>{const b=document.querySelector("#hw [data-parapo]");if(b)b.focus();});
   }
   const go=()=>{if(MAINT)maint();else location.href=URL;};
@@ -45,6 +45,31 @@
         d.innerHTML="<b>Para Po!</b><span>Filipino minigames are being reworked. Check back soon.</span><em>Under maintenance</em>";soon.replaceWith(d);}
       else soon.replaceWith(a);}
   }
-  const start=()=>{patch();new MutationObserver(patch).observe(document.body,{childList:true,subtree:true});};
+  /* Keep the rear-door card tidy on every screen: stickers stay inside their frames,
+     and the door text shrinks until it fits its dark panel. */
+  function fitCard(){
+    const card=document.querySelector("#hw .hw-press");if(!card)return;
+    card.querySelectorAll("svg text").forEach(t=>{
+      let r=t.previousElementSibling;while(r&&r.tagName.toLowerCase()!=="rect")r=r.previousElementSibling;
+      if(!r)return;const w=+r.getAttribute("width")-8;if(!(w>0))return;
+      t.removeAttribute("textLength");
+      try{if(t.getComputedTextLength()>w){t.setAttribute("textLength",w);t.setAttribute("lengthAdjust","spacingAndGlyphs");}}catch(e){}
+    });
+    card.querySelectorAll("div").forEach(d=>{
+      const st=d.getAttribute("style")||"";
+      if(!/flex-direction:column/.test(st)||!/justify-content:center/.test(st)||!/height:\d/.test(st))return;
+      d.style.overflow="hidden";d.style.padding="0 4px";d.style.boxSizing="border-box";
+      const spans=[...d.children];spans.forEach(x=>{x.style.fontSize="";x.style.overflowWrap="anywhere";});
+      const base=spans.map(x=>parseFloat(getComputedStyle(x).fontSize));
+      let k=1;
+      while((d.scrollHeight>d.clientHeight+1||spans.some(x=>x.scrollWidth>d.clientWidth+1))&&k>0.5){
+        k-=0.05;spans.forEach((x,i)=>{x.style.fontSize=(base[i]*k).toFixed(1)+"px";});}
+    });
+  }
+  let fitting=false;
+  function fitSoon(){if(fitting)return;fitting=true;requestAnimationFrame(()=>{fitting=false;fitCard();});}
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitSoon);
+  window.addEventListener("resize",fitSoon);
+  const start=()=>{patch();new MutationObserver(()=>{patch();if(document.querySelector("#hw .hw-press:not([data-fit])")){document.querySelector("#hw .hw-press").dataset.fit="1";fitSoon();}}).observe(document.body,{childList:true,subtree:true});};
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start);else start();
 })();
