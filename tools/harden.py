@@ -10,6 +10,7 @@ It is safe to run more than once. It:
   3. adds legal.js (footer + "About & legal" link on the home screen) and parapo/hook.js (Para Po! placard),
   4. adds Subresource Integrity to every jsDelivr script the game loads,
   5. adds rel="noopener noreferrer" to the social link,
+  5b. puts in the Pasada logo icons (favicon, phone home-screen icon, web manifest),
   6. puts the sha256 of every inline <script> into the CSP (so injected inline code can't run).
 
 If the game starts loading a new CDN script, add its URL and sha384 to SRI below,
@@ -24,6 +25,11 @@ SRI = {
     "https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js":
         "sha384-CI3ELBVUz9XQO+97x6nwMDPosPR5XvsxW2ua7N1Xeygeh1IxtgqtCkGfQY9WWdHu",
 }
+ICONS = ('<link rel="icon" href="favicon.ico" sizes="48x48">'
+         '<link rel="icon" href="favicon.svg" type="image/svg+xml">'
+         '<link rel="icon" href="icons/favicon-32.png" type="image/png" sizes="32x32">'
+         '<link rel="apple-touch-icon" href="apple-touch-icon.png">'
+         '<link rel="manifest" href="site.webmanifest">')
 CONNECT = "https://0.peerjs.com wss://0.peerjs.com"  # PeerJS public signalling server (Bayad Po! online)
 
 
@@ -81,6 +87,9 @@ def fix(s, root):
             problems.append(f"CDN script without SRI entry: {url}")
     # 5. social link
     s = s.replace('<a href="${esc(CONTACT.socialUrl)}">', '<a href="${esc(CONTACT.socialUrl)}" rel="noopener noreferrer">')
+    # 5b. logo icons (files: favicon.svg, favicon.ico, icons/, apple-touch-icon.png, site.webmanifest)
+    s = re.sub(r'<link rel="(?:icon|apple-touch-icon|manifest)"[^>]*>\n?', "", s)
+    s = s.replace("</head>", ICONS + "\n</head>", 1)
     # 6. hash inline scripts
     inl = re.findall(r"<script>(.*?)</script>", s, flags=re.S)
     hashes = [base64.b64encode(hashlib.sha256(x.encode("utf-8")).digest()).decode() for x in inl]
