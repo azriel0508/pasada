@@ -37,6 +37,16 @@
     hw.querySelectorAll(".hw-how").forEach(function (how) {
       var line = how.parentNode;
       if (!line || line.querySelector(".hw-legal")) return;
+      if (line.namespaceURI === "http://www.w3.org/2000/svg") {
+        var t = document.createElementNS(line.namespaceURI, "tspan");
+        t.setAttribute("class", "hw-legal");
+        t.setAttribute("style", "cursor:pointer;text-decoration:underline");
+        t.textContent = "About & legal";
+        t.addEventListener("click", function (e) { e.stopPropagation(); location.href = URL_LEGAL; });
+        line.appendChild(document.createTextNode(" \u00b7 "));
+        line.appendChild(t);
+        return;
+      }
       var a = document.createElement("a");
       a.className = "hw-legal";
       a.href = URL_LEGAL;

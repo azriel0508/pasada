@@ -6,7 +6,7 @@
   function maint(){
     /* reuse Bayad Po!'s under-maintenance rear-door card, relabelled for Para Po! */
     if(!window.__hw)return;window.__hw.press("party");
-    const card=document.querySelector("#hw .hw-press");if(!card)return;
+    const card=document.querySelector("#hw .hw-press");if(!card)return;const tt=card.querySelector(".hw-ttl");if(tt)tt.dataset.m="para";
     const w=document.createTreeWalker(card,NodeFilter.SHOW_TEXT);let n;
     while((n=w.nextNode())){
       if(n.nodeValue.trim()==="BAYAD")n.nodeValue=n.nodeValue.replace("BAYAD","PARA");
@@ -21,6 +21,8 @@
         :`<span style="display:flex;flex-direction:column"><span style="font-family:Bungee,sans-serif;font-size:28px;line-height:1;color:#C8A043;text-shadow:2px 2px 0 #2F6B4F">PARA</span><span style="font-family:Yellowtail,cursive;font-size:22px;line-height:1.1;color:#9FD3B0">Po!</span></span><span style="margin-left:auto;font-family:'IM Fell English',serif;font-style:italic;font-size:13px;max-width:120px;text-align:right;color:#F7EFDB">Minigames at the sari-sari stop</span>`)+`</div>`;
   function patch(){
     const hw=document.getElementById("hw");
+    const p2=hw&&hw.querySelector("[data-parapo2]");
+    if(p2&&!p2.dataset.wired){p2.dataset.wired="1";p2.addEventListener("click",go);}
     if(hw&&!hw.querySelector("[data-parapo]")){
       for(const el of hw.querySelectorAll("div")){
         const t=(el.textContent||"").trim();
@@ -70,6 +72,8 @@
   function fitSoon(){if(fitting)return;fitting=true;requestAnimationFrame(()=>{fitting=false;fitCard();});}
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitSoon);
   window.addEventListener("resize",fitSoon);
+  /* new route-sign home: signs are SVG groups, so Enter/Space press them */
+  document.addEventListener("keydown",e=>{const g=e.target.closest&&e.target.closest('#hw g[role="button"]');if(g&&(e.key==="Enter"||e.key===" ")){e.preventDefault();g.dispatchEvent(new MouseEvent("click",{bubbles:true}));}});
   const start=()=>{patch();new MutationObserver(()=>{patch();if(document.querySelector("#hw .hw-press:not([data-fit])")){document.querySelector("#hw .hw-press").dataset.fit="1";fitSoon();}}).observe(document.body,{childList:true,subtree:true});};
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start);else start();
 })();
