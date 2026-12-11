@@ -256,3 +256,7 @@ main{max-width:1220px;margin:0 auto;padding:22px 24px 40px}
 .ppsb button[aria-pressed="true"][data-s]{background:#2B4A94;color:#fff}
 @media(max-width:760px){.ppsb{left:8px;right:8px;bottom:8px;justify-content:center}.ppsb button{font-size:12px;padding:5px 7px}body{padding-bottom:70px}}
 .top .tag{margin-left:auto}.ppmute{margin-left:4px;background:#fff;border:1.5px solid #2A2118;border-radius:4px;font-size:16px;min-width:40px;min-height:36px;cursor:pointer;line-height:1}
+
+/* sunlight hand-off from the jeep door */
+.pp-sun{position:fixed;inset:0;z-index:9999;pointer-events:none;opacity:1;background:radial-gradient(circle at 50% 42%,#FFFDF4 0,#FFF3C8 30%,#F6D98A 70%,#EFC66A 100%);transition:opacity 1s cubic-bezier(.2,0,0,1)}
+.pp-sun.out{opacity:0}
