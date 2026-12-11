@@ -53,6 +53,8 @@
   function openDoor(){
     if(!window.__hw)return void(location.href=URL);
     window.__hw.press("party");
+    /* speed: start downloading the store page and its files while the door card is up, so "Baba na!" opens fast */
+    try{if(!openDoor.pf){openDoor.pf=1;fetch(URL).then(r=>r.text()).then(h=>{for(const m of h.matchAll(/(?:src|href)="(parapo\/[^"]+)"/g))fetch(m[1]).catch(()=>{});}).catch(()=>{});}}catch(e){}
     const card=document.querySelector("#hw .hw-press");if(!card)return void(location.href=URL);
     card.dataset.pp="1";card.style.overflow="hidden";
     const box=card.firstElementChild;box.innerHTML=DOOR;box.style.width="400px";box.style.height="569px";fitDoor(box);
