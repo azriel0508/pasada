@@ -116,10 +116,13 @@ function daySet(k){const n=dayIdx(k),L=PP_TDAYS.length;const q=PP_TDAYS[((n%L)+L
 const LV=["","Easy","Medium","Hard"],TOP={food:"Food",geo:"Places",history:"History",culture:"Culture",pop:"Pop culture",life:"Everyday life",mix:"Pinoy life"};
 const fmt=k=>{const [y,m,d]=k.split("-").map(Number);return new Date(Date.UTC(y,m-1,d)).toLocaleDateString("en-PH",{month:"short",day:"numeric",timeZone:"UTC"});};
 const nice=t=>curly(esc(t)).replace(/&quot;([^&]*)&quot;/g,"“$1”");
-const SFX=LAB; /* sounds: test lab only until Felix picks a set */
-const snd=k=>{if(SFX&&window.PPSND)PPSND.play(k);};
+const SFX=true; /* Felix 2026-12-11: Tindahan (B) is the live set; the lab can still switch A/B/C */
+const snd=k=>{if(SFX&&window.PPSND)PPSND.play(k,LAB?undefined:"B");};
 function sndBar(){ /* lab: pick a sound set + mute, fixed bottom-left */
   if(!SFX||!window.PPSND||document.getElementById("ppsb"))return;
+  if(!LAB){const top=document.querySelector("header.top");if(!top)return;const m=document.createElement("button");m.type="button";m.id="ppsb";m.className="ppmute";
+    const lab=()=>{m.textContent=PPSND.on?"🔊":"🔇";m.setAttribute("aria-label",PPSND.on?"Mute sounds":"Turn sounds on");m.setAttribute("aria-pressed",String(!PPSND.on));};
+    m.addEventListener("click",()=>{PPSND.setOn(!PPSND.on);lab();});lab();top.appendChild(m);return;}
   const d=document.createElement("div");d.id="ppsb";d.className="ppsb";
   const draw=()=>{d.innerHTML=`<span class="ppsl">SOUNDS</span>${PPSND.SETS.map(([k,n])=>`<button type="button" data-s="${k}" aria-pressed="${PPSND.set===k}">${k} ${n}</button>`).join("")}<button type="button" data-m="1" aria-pressed="${!PPSND.on}">${PPSND.on?"🔊":"🔇"}</button>`;
     d.querySelectorAll("[data-s]").forEach(b=>b.addEventListener("click",()=>{PPSND.pick(b.dataset.s);if(!PPSND.on)PPSND.setOn(true);draw();PPSND.play("right");}));

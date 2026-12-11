@@ -7,7 +7,7 @@
 window.PPSND=(()=>{
   const get=k=>{try{return JSON.parse(localStorage.getItem(k));}catch(e){return null;}};
   const put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}};
-  let AC=null,M=null,on=get("pasada-sound")!==false,unlocked=false,tag=null,SET=get("pasada-ppsnd")||"A",B={};
+  let AC=null,M=null,on=get("pasada-sound")!==false,unlocked=false,tag=null,SET=get("pasada-ppsnd")||"B",B={};
   const fix=()=>{if(AC&&AC.state!=="running"&&AC.state!=="closed"){try{const r=AC.resume();if(r&&r.catch)r.catch(()=>{});}catch(e){}}};
   const ctx=()=>{if(!unlocked)return null;if(!AC){try{AC=new (window.AudioContext||window.webkitAudioContext)();const k=AC.createDynamicsCompressor();k.threshold.value=-16;k.knee.value=10;k.ratio.value=4;M=AC.createGain();M.gain.value=matchMedia("(pointer:coarse)").matches?1.15:.6;M.connect(k);k.connect(AC.destination);}catch(e){return null;}}fix();return AC;};
   const silentWav=()=>{const n=800,b=new ArrayBuffer(44+n*2),v=new DataView(b),w=(o,t)=>{for(let i=0;i<t.length;i++)v.setUint8(o+i,t.charCodeAt(i));};w(0,"RIFF");v.setUint32(4,36+n*2,true);w(8,"WAVE");w(12,"fmt ");v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,8000,true);v.setUint32(28,16000,true);v.setUint16(32,2,true);v.setUint16(34,16,true);w(36,"data");v.setUint32(40,n*2,true);let s="";const u=new Uint8Array(b);for(let i=0;i<u.length;i++)s+=String.fromCharCode(u[i]);return "data:audio/wav;base64,"+btoa(s);};
@@ -104,7 +104,7 @@ window.PPSND=(()=>{
     return{A,B:Bs,C};
   }
   return{
-    play(k,set){if(!on)return;const c=ctx();if(!c)return;if(!B.A)B=sets(c,M);const s=B[set||SET]||B.A;if(!s[k])return;try{s[k]();}catch(e){console.warn("ppsnd",k,e);}},
+    play(k,set){on=get("pasada-sound")!==false;if(!on)return;const c=ctx();if(!c)return;if(!B.A)B=sets(c,M);const s=B[set||SET]||B.A;if(!s[k])return;try{s[k]();}catch(e){console.warn("ppsnd",k,e);}},
     get on(){return on;},
     setOn(v){on=!!v;put("pasada-sound",on);if(on)unlock();else if(tag)tag.pause();},
     get set(){return SET;},

@@ -15,7 +15,12 @@
     fitCard();const back=document.getElementById("hw-back");
     if(back)back.addEventListener("click",()=>{const b=document.querySelector("#hw [data-parapo]");if(b)b.focus();});
   }
-  const go=()=>{if(MAINT)maint();else location.href=URL;};
+  /* Tindahan door bell when pressing PARA Po! (sound set B, shares the main mute) */
+  try{const sc=document.createElement("script");sc.src="parapo/snd.js?v=1";sc.defer=true;document.head.appendChild(sc);}catch(e){}
+  let going=false;
+  const go=()=>{if(MAINT)return maint();if(going)return;going=true;let wait=0;
+    try{if(window.PPSND&&PPSND.on){PPSND.play("enter","B");wait=450;}}catch(e){}
+    setTimeout(()=>{location.href=URL;},wait);};
   const plate=(big)=>`<div style="background:#1E1713;border:2px solid #2A1D14;border-radius:6px;padding:${big?"12px 12px":"10px 14px"};display:flex;${big?"flex-direction:column;align-items:center":"align-items:center;gap:10px"};box-shadow:inset 0 0 0 4px #1E1713,inset 0 0 0 5px #C8A043">`+
     (big?`<span style="font-family:Bungee,sans-serif;font-size:28px;line-height:1;color:#C8A043;text-shadow:2px 2px 0 #2F6B4F">PARA</span><span style="font-family:Yellowtail,cursive;font-size:24px;line-height:1.1;color:#9FD3B0">Po!</span><span class="more" style="color:#F7EFDB">Minigames at the sari-sari stop</span>`
         :`<span style="display:flex;flex-direction:column"><span style="font-family:Bungee,sans-serif;font-size:28px;line-height:1;color:#C8A043;text-shadow:2px 2px 0 #2F6B4F">PARA</span><span style="font-family:Yellowtail,cursive;font-size:22px;line-height:1.1;color:#9FD3B0">Po!</span></span><span style="margin-left:auto;font-family:'IM Fell English',serif;font-style:italic;font-size:13px;max-width:120px;text-align:right;color:#F7EFDB">Minigames at the sari-sari stop</span>`)+`</div>`;
