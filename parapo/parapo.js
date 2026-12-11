@@ -49,12 +49,7 @@ function hub(){
   main.innerHTML=`<div class="store"><section class="front" aria-labelledby="pph">
 <div class="sign"><div><h1 id="pph">PARA PO!</h1><span class="sub">Minigames</span></div><span class="open">Sari-sari stop · open daily</span></div><div class="awning"></div>
 <div class="shelf">${OPEN.map(open).join("")}${SOON.map(soon).join("")}</div><div class="counter"></div></section>
-<aside class="side"><div class="box"><div class="kick">TODAY'S 7</div><div class="serif" style="font-size:24px;margin:6px 0 4px">Filipino Trivia</div><div style="font-size:14px;line-height:1.45;color:#4A3D2E">A new set every midnight. Easy questions first, the hard one last.</div><button type="button" class="btn" style="width:100%;margin-top:14px" data-go="tanong">${td?"See today's answers":"Play today's 7"}</button></div>
-<div class="box lista"><h2>Listahan</h2><div style="font-size:13px;color:var(--mute);margin-bottom:10px">Your notebook at this store, saved on this device</div>
-<div class="lrow"><span>Stop streak</span><b>${streak()} ${streak()===1?"day":"days"}</b></div>
-<div class="lrow"><span>Today's trivia</span><b>${td?td.right+" of 7":"Not yet"}</b></div>
-<div class="lrow"><span>Best trivia day</span><b>${S.best.trivia||0} of 7</b></div>
-<div class="lrow"><span>Days played</span><b>${Object.keys(t).length}</b></div></div></aside></div>`;
+<aside class="side"><div class="box"><div class="kick">TODAY'S 7</div><div class="serif" style="font-size:24px;margin:6px 0 4px">Filipino Trivia</div><div style="font-size:14px;line-height:1.45;color:#4A3D2E">A new set every midnight. Easy questions first, the hard one last.</div><button type="button" class="btn" style="width:100%;margin-top:14px" data-go="tanong">${td?"See today's answers":"Play today's 7"}</button></div></aside></div>`;
   main.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>{location.hash=b.dataset.go;}));
 }
 const gameHead=(t,sub)=>`<div class="row" style="width:100%;justify-content:space-between;align-items:center"><button type="button" class="btn alt" data-home>← Store</button><h1>${t}</h1><span style="width:84px"></span></div>${sub?`<div class="clue">${sub}</div>`:""}`;
