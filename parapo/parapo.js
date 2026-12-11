@@ -58,10 +58,10 @@ function hub(){
   <div class="jcard"><div class="jct">FILIPINO TRIVIA</div><p>${esc(GAMES.tanong.d)}</p><div class="chips"><span class="c1">3 easy</span><span class="c2">3 medium</span><span class="c3">1 hard</span></div><button type="button" class="btn" data-go="tanong">${td?`See today's answers · ${td.right} of 7`:"Open the jar"}</button></div></div>
  ${SOON.map((k,i)=>`<div class="jslot"><div class="jarwrap">${jarSVG(false,110)}</div><div class="jtag" style="--r:${[-1.5,1,-1,1.5][i]}deg"><div class="jtn"><b>${GAMES[k].n}</b><span class="soonb">SOON</span></div><p>${esc(curly(GAMES[k].d))}</p></div></div>`).join("")}
 </div></div>`;
-  main.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>{location.hash=b.dataset.go;}));
+  main.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>{snd("jar");location.hash=b.dataset.go;}));
 }
 const gameHead=(t,sub)=>`<div class="row" style="width:100%;justify-content:space-between;align-items:center"><button type="button" class="btn alt" data-home>← Store</button><h1>${t}</h1><span style="width:84px"></span></div>${sub?`<div class="clue">${sub}</div>`:""}`;
-function wireHome(){main.querySelectorAll("[data-home]").forEach(b=>b.addEventListener("click",()=>{location.hash="";}));}
+function wireHome(){main.querySelectorAll("[data-home]").forEach(b=>b.addEventListener("click",()=>{snd("store");location.hash="";}));}
 
 /* ---------- Pantig ---------- */
 const WORDS=shuffle(PP_WORDS,rng(2026));
@@ -116,6 +116,15 @@ function daySet(k){const n=dayIdx(k),L=PP_TDAYS.length;const q=PP_TDAYS[((n%L)+L
 const LV=["","Easy","Medium","Hard"],TOP={food:"Food",geo:"Places",history:"History",culture:"Culture",pop:"Pop culture",life:"Everyday life",mix:"Pinoy life"};
 const fmt=k=>{const [y,m,d]=k.split("-").map(Number);return new Date(Date.UTC(y,m-1,d)).toLocaleDateString("en-PH",{month:"short",day:"numeric",timeZone:"UTC"});};
 const nice=t=>curly(esc(t)).replace(/&quot;([^&]*)&quot;/g,"“$1”");
+const SFX=LAB; /* sounds: test lab only until Felix picks a set */
+const snd=k=>{if(SFX&&window.PPSND)PPSND.play(k);};
+function sndBar(){ /* lab: pick a sound set + mute, fixed bottom-left */
+  if(!SFX||!window.PPSND||document.getElementById("ppsb"))return;
+  const d=document.createElement("div");d.id="ppsb";d.className="ppsb";
+  const draw=()=>{d.innerHTML=`<span class="ppsl">SOUNDS</span>${PPSND.SETS.map(([k,n])=>`<button type="button" data-s="${k}" aria-pressed="${PPSND.set===k}">${k} ${n}</button>`).join("")}<button type="button" data-m="1" aria-pressed="${!PPSND.on}">${PPSND.on?"🔊":"🔇"}</button>`;
+    d.querySelectorAll("[data-s]").forEach(b=>b.addEventListener("click",()=>{PPSND.pick(b.dataset.s);if(!PPSND.on)PPSND.setOn(true);draw();PPSND.play("right");}));
+    d.querySelector("[data-m]").addEventListener("click",()=>{PPSND.setOn(!PPSND.on);draw();});};
+  draw();document.body.appendChild(d);}
 function tanongMenu(){
   clearT();document.title="Filipino Trivia · Para Po!";
   const k=LAB?keyOf(dnum(today)+labOff):today;S.trivia=S.trivia||{};
@@ -165,19 +174,19 @@ function tanong(k){
     wireHome();awnDraw();
     const B=[...main.querySelectorAll(".sign2")];
     const finish=pick=>{clearT();B.forEach(b=>{b.disabled=true;if(b.dataset.o===q[2])b.classList.add("right");else if(b.dataset.o===pick)b.classList.add("wrong");else b.classList.add("dim");});
-      const ok=pick===q[2];if(ok)right++;log[j]={ok,pick};
+      const ok=pick===q[2];if(ok)right++;log[j]={ok,pick};snd(pick===null?"up":ok?"right":"wrong");
       $("#msg").innerHTML=`${ok?"<b>Tama!</b> ":pick===null?"<b>Time's up.</b> The answer is "+esc(q[2])+". ":"<b>Mali.</b> The answer is "+esc(q[2])+". "}${nice(q[6])}`;
-      $("#bul").disabled=true;$("#ut").disabled=true;const nx=$("#nx");nx.hidden=false;nx.focus();nx.addEventListener("click",()=>{pos++;ask();});};
-    B.forEach(b=>b.addEventListener("click",()=>finish(b.dataset.o)));
-    $("#bul").addEventListener("click",()=>{bulong=false;$("#bul").disabled=true;shuffle(B.filter(b=>b.dataset.o!==q[2]),Math.random).slice(0,2).forEach(b=>{b.classList.add("gone");b.disabled=true;});});
-    $("#ut").addEventListener("click",()=>{utang=false;skipped=j;order.splice(pos,1);order.push(j);ask();});
-    timers.push(setInterval(()=>{left-=.25;const bar=$("#bar"),c=$("#clk");if(bar)bar.style.width=Math.max(0,left/15*100)+"%";if(c)c.textContent="0:"+String(Math.max(0,Math.ceil(left))).padStart(2,"0");if(left<=0)finish(null);},250));
+      $("#bul").disabled=true;$("#ut").disabled=true;const nx=$("#nx");nx.hidden=false;nx.focus();nx.addEventListener("click",()=>{if(pos<order.length-1)snd("next");pos++;ask();});};
+    B.forEach(b=>b.addEventListener("click",()=>{snd("tap");finish(b.dataset.o);}));
+    $("#bul").addEventListener("click",()=>{snd("bulong");bulong=false;$("#bul").disabled=true;shuffle(B.filter(b=>b.dataset.o!==q[2]),Math.random).slice(0,2).forEach(b=>{b.classList.add("gone");b.disabled=true;});});
+    $("#ut").addEventListener("click",()=>{snd("utang");utang=false;skipped=j;order.splice(pos,1);order.push(j);ask();});
+    timers.push(setInterval(()=>{left-=.25;const bar=$("#bar"),c=$("#clk");if(bar)bar.style.width=Math.max(0,left/15*100)+"%";if(c){const sec=Math.max(0,Math.ceil(left)),was=c.textContent;c.textContent="0:"+String(sec).padStart(2,"0");if(sec>0&&sec<=5&&was!==c.textContent)snd("tick");}if(left<=0)finish(null);},250));
   }
   function end(){
     clearT();S.trivia=S.trivia||{};
     const L=qs.map((_,n)=>log[n]||{ok:false,pick:null});
     if(!S.trivia[k]||LAB){S.trivia[k]={right,log:L};if(k===today)played();if(right>(S.best.trivia||0))S.best.trivia=right;}
-    save();review(k);
+    save();snd(right===7?"top":right>=4?"mid":"low");review(k);
   }
   ask();
 }
@@ -271,5 +280,5 @@ function route(){
   if(MAINT){clearT();main.innerHTML=`<div class="game" style="padding-top:40px"><div class="reveal"><div class="kick">UNDER MAINTENANCE</div><div class="w">Para Po!</div><p style="line-height:1.5">The minigames are being reworked with new games and a new look. Check back soon.</p></div><a class="btn" style="display:inline-flex;align-items:center;text-decoration:none" href="./">Back to the windshield</a></div>`;return;}
   if(h==="tanong")tanongMenu();else hub(); /* only Filipino Trivia is open for now */
 }
-window.addEventListener("hashchange",route);route();
+window.addEventListener("hashchange",route);route();sndBar();
 })();

@@ -249,3 +249,9 @@ main{max-width:1220px;margin:0 auto;padding:22px 24px 40px}
  .jslot.big .jarbtn{width:40%;flex:none}.jslot.big .jcard{margin-top:0;align-self:flex-end}.jslot.big+.jslot,.jslot.big~.jslot{margin-top:8px}
 }
 @media(max-width:400px){.jstore .js{letter-spacing:1.5px}}
+/* lab sound picker */
+.ppsb{position:fixed;left:12px;bottom:12px;z-index:50;display:flex;flex-wrap:wrap;gap:6px;align-items:center;background:#FBF6EA;border:2px solid #2A2118;border-radius:6px;padding:6px 8px;box-shadow:3px 3px 0 #2A2118;font-family:Archivo,sans-serif;max-width:calc(100vw - 24px);box-sizing:border-box}
+.ppsl{font-family:Bungee,sans-serif;font-size:11px;color:#C8281F}
+.ppsb button{font:700 13px Archivo,sans-serif;border:1.5px solid #2A2118;background:#fff;border-radius:4px;padding:6px 9px;cursor:pointer;min-height:34px}
+.ppsb button[aria-pressed="true"][data-s]{background:#2B4A94;color:#fff}
+@media(max-width:760px){.ppsb{left:8px;right:8px;bottom:8px;justify-content:center}.ppsb button{font-size:12px;padding:5px 7px}body{padding-bottom:70px}}
