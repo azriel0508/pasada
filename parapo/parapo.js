@@ -135,6 +135,13 @@ function wireLab(){
   const draw=()=>{const f=$("#lq").value.toLowerCase();$("#ll").innerHTML=PP_TRIVIA.filter(q=>!f||(q.join(" ").toLowerCase().includes(f))).map(q=>`<div style="border-bottom:1px solid #eee;padding:4px 0"><b>${LV[q[0]]}</b> · ${esc(q[7])} · ${esc(q[9])} · ${nice(q[1])} → <b>${esc(q[2])}</b> <span style="color:var(--mute)">(${esc(q[3])}, ${esc(q[4])}, ${esc(q[5])})</span></div>`).join("");};
   $("#lq").addEventListener("input",draw);draw();
 }
+function awnDraw(){const el=document.querySelector(".awn");if(!el)return;const W=Math.max(200,el.clientWidth),H=44,top=6,body=22;
+  let n=Math.round(W/46);if(n%2===0)n++;const w=W/n,d=Math.min(14,w*.45);let g="";
+  for(let i=0;i<n;i++){const x=i*w,red=i%2===0,f=red?"#C8281F":"#FBF6EA";
+    g+=`<path d="M${x} ${top}H${x+w}V${top+body}Q${x+w/2} ${top+body+d*2} ${x} ${top+body}Z" fill="${f}"${red?"":' stroke="#D9CCB2" stroke-width="1"'}/>`;
+    g+=`<path d="M${x} ${top+body}Q${x+w/2} ${top+body+d*2} ${x+w} ${top+body}" fill="none" stroke="rgba(42,33,24,.18)" stroke-width="1"/>`;}
+  el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${g}<rect x="0" y="${top+body-4}" width="${W}" height="4" fill="rgba(42,33,24,.08)"/><rect x="0" y="0" width="${W}" height="${top+1}" rx="1" fill="#6B4A2E"/></svg>`;}
+addEventListener("resize",()=>awnDraw());
 function tanong(k){
   clearT();
   const qs=daySet(k);const order=qs.map((_,j)=>j);let pos=0,right=0,bulong=true,utang=true,skipped=-1;const log=[];
@@ -155,7 +162,7 @@ function tanong(k){
 <button type="button" class="help" id="ut" ${utang&&pos<qs.length&&pos<qs.length-1?"":"disabled"}><b>Utang</b><span>Skip now, answer at the end</span></button></div>
 <button type="button" class="tvnext" id="nx" hidden>${pos===order.length-1?"See results":"Next question"}</button>
 </div><div class="counter2" aria-hidden="true"></div>`;
-    wireHome();
+    wireHome();awnDraw();
     const B=[...main.querySelectorAll(".sign2")];
     const finish=pick=>{clearT();B.forEach(b=>{b.disabled=true;if(b.dataset.o===q[2])b.classList.add("right");else if(b.dataset.o===pick)b.classList.add("wrong");else b.classList.add("dim");});
       const ok=pick===q[2];if(ok)right++;log[j]={ok,pick};
