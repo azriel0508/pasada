@@ -32,31 +32,29 @@ const MK={3:'<svg class="mk" viewBox="0 0 20 20" aria-hidden="true"><circle cx="
 const MKTXT={3:"right spot",2:"in the word, wrong spot",1:"not in the word"};
 const GAMES={
 pantig:{n:"Pantig",d:"Guess the hidden Filipino word one syllable at a time. English clue included.",t:"3 min · Daily word"},
-tanong:{n:"Tanong",d:"Quick-fire Pinoy trivia. Tap one of four. Easy, Medium and Hard jars.",t:"2 min · 10 questions"},
+tanong:{n:"Filipino Trivia",d:"Seven questions a day on food, places, history, words and pop culture: 3 easy, 3 medium, 1 hard.",t:"2 min · 7 questions a day"},
 magkano:{n:"Magkano?",d:"How much is a jeepney ride now? Guess real Philippine prices on a slider.",t:"2 min · 5 prices"},
-sukli:{n:"Sukli Rush",d:"You're the driver. Hand back the right change before the next \"Bayad po!\".",t:"1 min · Beat your best"}};
+sukli:{n:"Sukli Rush",d:"You're the driver. Hand back the right change before the next \"Bayad po!\".",t:"1 min · Beat your best"},
+sungka:{n:"Sungka",d:"The shell board game. Take on Bata, Kuya or Lola.",t:"Soon"}};
+const OPEN=["tanong"], SOON=["pantig","magkano","sukli","sungka"];
 const ORDER=["pantig","tanong","magkano","sukli"];
 const PICK=ORDER[((DAY%4)+4)%4];
 
-/* ---------- hub ---------- */
+/* ---------- hub: only Filipino Trivia is open, the rest are blurred with readable descriptions ---------- */
 function hub(){
   clearT();document.title="Para Po! · Pasada minigames";
-  const pt=S.pantig[today];
-  const item=k=>`<button type="button" class="item" data-go="${k}">${k===PICK?'<span class="bd">TODAY\'S PICK</span>':""}<span class="ic">${IC[k]}</span><span class="tx"><span class="nm">${GAMES[k].n}</span><span class="ds">${GAMES[k].d}</span></span><span class="tm">${GAMES[k].t}</span></button>`;
+  const t=S.trivia||{},td=t[today];
+  const open=k=>`<button type="button" class="item open" data-go="${k}"><span class="bd">OPEN NOW</span><span class="ic">${IC[k]}</span><span class="tx"><span class="nm">${GAMES[k].n}</span><span class="ds">${GAMES[k].d}</span></span><span class="tm">${td?`Today: ${td.right} of 7 · see your answers`:GAMES[k].t}</span></button>`;
+  const soon=k=>`<div class="item soon" aria-label="${GAMES[k].n}, coming soon"><span class="bd">SOON</span><span class="ic" aria-hidden="true">${IC[k]}</span><span class="tx"><span class="nm">${GAMES[k].n}</span><span class="ds">${esc(GAMES[k].d)}</span></span><span class="tm">Still being stocked</span></div>`;
   main.innerHTML=`<div class="store"><section class="front" aria-labelledby="pph">
 <div class="sign"><div><h1 id="pph">PARA PO!</h1><span class="sub">Minigames</span></div><span class="open">Sari-sari stop · open daily</span></div><div class="awning"></div>
-<div class="shelf">${ORDER.map(item).join("")}
-<button type="button" class="item" disabled aria-describedby="sgm"><span class="bd">UNDER MAINTENANCE</span><span class="ic">${IC.sungka}</span><span class="tx"><span class="nm">Sungka</span><span class="ds" id="sgm">The shell board game is being studied and polished. Back soon.</span></span><span class="tm">Soon</span></button>
-<div class="item" style="border-style:dashed;background:transparent;justify-content:center;align-items:center;text-align:center;color:var(--mute)"><span class="nm" style="font-style:italic;font-size:22px">More on the shelf</span><span class="ds">New games are on their way.</span></div>
-</div><div class="counter"></div></section>
-<aside class="side"><div class="box"><div class="kick">BAGONG DATING · TODAY</div><div class="serif" style="font-size:24px;margin:6px 0 4px">${GAMES[PICK].n}</div><div style="font-size:14px;line-height:1.45;color:#4A3D2E">${GAMES[PICK].d}</div><button type="button" class="btn" style="width:100%;margin-top:14px" data-go="${PICK}">Play today's pick</button></div>
+<div class="shelf">${OPEN.map(open).join("")}${SOON.map(soon).join("")}</div><div class="counter"></div></section>
+<aside class="side"><div class="box"><div class="kick">TODAY'S 7</div><div class="serif" style="font-size:24px;margin:6px 0 4px">Filipino Trivia</div><div style="font-size:14px;line-height:1.45;color:#4A3D2E">A new set every midnight. Easy questions first, the hard one last.</div><button type="button" class="btn" style="width:100%;margin-top:14px" data-go="tanong">${td?"See today's answers":"Play today's 7"}</button></div>
 <div class="box lista"><h2>Listahan</h2><div style="font-size:13px;color:var(--mute);margin-bottom:10px">Your notebook at this store, saved on this device</div>
 <div class="lrow"><span>Stop streak</span><b>${streak()} ${streak()===1?"day":"days"}</b></div>
-<div class="lrow"><span>Games played</span><b>${S.played}</b></div>
-<div class="lrow"><span>Today's Pantig</span><b>${pt&&pt.done?(pt.won?pt.g.length+" of 6":"Missed"):"Not yet"}</b></div>
-<div class="lrow"><span>Best Tanong streak</span><b>${S.best.streak||0}</b></div>
-<div class="lrow"><span>Best Magkano?</span><b>${S.best.magkano||0} / 500</b></div>
-<div class="lrow"><span>Best Sukli Rush</span><b>${S.best.sukli||0} riders</b></div></div></aside></div>`;
+<div class="lrow"><span>Today's trivia</span><b>${td?td.right+" of 7":"Not yet"}</b></div>
+<div class="lrow"><span>Best trivia day</span><b>${S.best.trivia||0} of 7</b></div>
+<div class="lrow"><span>Days played</span><b>${Object.keys(t).length}</b></div></div></aside></div>`;
   main.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>{location.hash=b.dataset.go;}));
 }
 const gameHead=(t,sub)=>`<div class="row" style="width:100%;justify-content:space-between;align-items:center"><button type="button" class="btn alt" data-home>← Store</button><h1>${t}</h1><span style="width:84px"></span></div>${sub?`<div class="clue">${sub}</div>`:""}`;
@@ -105,65 +103,78 @@ ${st.done?`<div class="reveal">${won?`<div class="kick" style="color:var(--green
   draw();
 }
 
-/* ---------- Tanong ---------- */
+/* ---------- Filipino Trivia: 7 a day (3 easy, 3 medium, 1 hard), schedule in trivia.js ---------- */
+const LAB=window.PP_LAB===true;
+let labOff=0;
+const keyOf=n=>{const d=new Date(n*864e5);return d.getUTCFullYear()+"-"+pad(d.getUTCMonth()+1)+"-"+pad(d.getUTCDate());};
+function dayIdx(k){return dnum(k)-dnum(PP_TEPOCH);}
+function daySet(k){const n=dayIdx(k),L=PP_TDAYS.length;const q=PP_TDAYS[((n%L)+L)%L].map(i=>PP_TRIVIA[i]);
+  return [...q.filter(x=>x[0]===1),...q.filter(x=>x[0]===2),...q.filter(x=>x[0]===3)];}
+const LV=["","Easy","Medium","Hard"],TOP={food:"Food",geo:"Places",history:"History",culture:"Culture",pop:"Pop culture",life:"Everyday life",mix:"Pinoy life"};
+const fmt=k=>{const [y,m,d]=k.split("-").map(Number);return new Date(Date.UTC(y,m-1,d)).toLocaleDateString("en-PH",{month:"short",day:"numeric",timeZone:"UTC"});};
+const nice=t=>curly(esc(t)).replace(/&quot;([^&]*)&quot;/g,"“$1”");
 function tanongMenu(){
-  clearT();document.title="Tanong · Para Po!";
-  const done=S.best["daily-"+today];
-  main.innerHTML=`<div class="game">${gameHead("Tanong","Pick a jar. 15 seconds a question.")}
-<div class="pick"><button type="button" class="pickb" data-m="daily"><b>Daily 10</b><span>${done!==undefined?`Today: ${done} points. Play again for fun.`:"The same 10 questions for everyone today."}</span></button>
-<button type="button" class="pickb" data-m="streak"><b>Streak</b><span>Keep going until 3 mistakes. Best: ${S.best.streak||0}</span></button>
-<button type="button" class="pickb" data-m="1"><b>Easy jar</b><span>Everyday Pinoy life</span></button>
-<button type="button" class="pickb" data-m="2"><b>Medium jar</b><span>Food, slang and places</span></button>
-<button type="button" class="pickb" data-m="3"><b>Hard jar</b><span>Geography and history</span></button></div>
-<p class="src" style="text-align:center">Two helpers, once per game: <b>Bulong</b> removes two wrong answers. <b>Utang</b> skips a question now. It comes back at the end worth 2 points, but a miss costs 1.</p></div>`;
-  wireHome();
-  main.querySelectorAll("[data-m]").forEach(b=>b.addEventListener("click",()=>tanong(b.dataset.m)));
+  clearT();document.title="Filipino Trivia · Para Po!";
+  const k=LAB?keyOf(dnum(today)+labOff):today;S.trivia=S.trivia||{};const done=S.trivia[k];
+  if(done&&!LAB)return review(k);
+  main.innerHTML=`<div class="game">${gameHead("Filipino Trivia")}
+<div class="reveal"><div class="kick">TODAY'S 7 · ${esc(fmt(k).toUpperCase())}</div><div class="w" style="font-size:30px">3 easy, 3 medium, 1 hard</div><p style="line-height:1.5;margin:8px 0 0">15 seconds a question. Easy ones first, the hard one last.<br>One helper per game: <b>Bulong</b> removes two wrong answers.</p></div>
+<div class="row"><button type="button" class="btn" id="go">${done?"Play this day again (lab)":"Start"}</button>${done?`<button type="button" class="btn alt" id="rv">See answers</button>`:""}</div>${LAB?labPanel(k):""}</div>`;
+  wireHome();$("#go").addEventListener("click",()=>tanong(k));if(done)$("#rv").addEventListener("click",()=>review(k));if(LAB)wireLab();
 }
-function tanong(mode){
+function labPanel(k){
+  return `<details class="lab" open style="margin-top:18px;border:2px dashed var(--red);border-radius:6px;padding:10px 14px;background:#fff;width:100%;box-sizing:border-box"><summary style="font-weight:800;color:var(--red)">TEST LAB</summary>
+<div class="row" style="flex-wrap:wrap;gap:8px;margin:8px 0"><button type="button" class="btn alt" data-d="-1">← Day before</button><span>Day ${dayIdx(k)+1} of ${PP_TDAYS.length} · ${esc(k)}</span><button type="button" class="btn alt" data-d="1">Day after →</button><button type="button" class="btn alt" id="rs">Forget this day's result</button></div>
+<div style="font-size:13px;color:var(--mute)">Bank: ${PP_TRIVIA.length} questions · ${PP_TDAYS.length} scheduled days from ${esc(PP_TEPOCH)} (then the schedule repeats).</div>
+<ol style="font-size:14px;line-height:1.5;padding-left:20px">${daySet(k).map(q=>`<li><b>${LV[q[0]]}</b> · ${esc(TOP[q[7]]||q[7])} · ${nice(q[1])} <i>(${esc(q[2])})</i> ${q[8]?`<a href="${esc(q[8])}" target="_blank" rel="noopener">source</a>`:""}</li>`).join("")}</ol>
+<details><summary>Browse the whole bank</summary><input id="lq" aria-label="Filter questions" placeholder="Filter by word or topic" style="width:100%;padding:8px;margin:8px 0;font:inherit;box-sizing:border-box"><div id="ll" style="max-height:360px;overflow:auto;font-size:13px"></div></details></details>`;
+}
+function wireLab(){
+  main.querySelectorAll("[data-d]").forEach(b=>b.addEventListener("click",()=>{labOff+=+b.dataset.d;tanongMenu();}));
+  $("#rs").addEventListener("click",()=>{const k=keyOf(dnum(today)+labOff);delete S.trivia[k];save();tanongMenu();});
+  const draw=()=>{const f=$("#lq").value.toLowerCase();$("#ll").innerHTML=PP_TRIVIA.filter(q=>!f||(q.join(" ").toLowerCase().includes(f))).map(q=>`<div style="border-bottom:1px solid #eee;padding:4px 0"><b>${LV[q[0]]}</b> · ${esc(q[7])} · ${esc(q[9])} · ${nice(q[1])} → <b>${esc(q[2])}</b> <span style="color:var(--mute)">(${esc(q[3])}, ${esc(q[4])}, ${esc(q[5])})</span></div>`).join("");};
+  $("#lq").addEventListener("input",draw);draw();
+}
+function tanong(k){
   clearT();
-  let qs;const all=PP_QS.map((q,i)=>({q,i}));
-  if(mode==="daily"){const r=rng(DAY*31+7);const by=l=>shuffle(all.filter(x=>x.q[0]===l),r);qs=[...by(1).slice(0,4),...by(2).slice(0,4),...by(3).slice(0,2)];}
-  else if(mode==="streak"){qs=[1,2,3].flatMap(l=>shuffle(all.filter(x=>x.q[0]===l),Math.random));}
-  else qs=shuffle(all.filter(x=>x.q[0]===+mode),Math.random).slice(0,10);
-  let i=0,pts=0,right=0,miss=0,bulong=true,utang=true,owed=null,inOwed=false;
-  const title=mode==="daily"?"Daily 10":mode==="streak"?"Streak":["","Easy","Medium","Hard"][mode]+" jar";
+  const qs=daySet(k);let i=0,right=0,bulong=true;const log=[];
   function ask(){
-    clearT();
-    let item;
-    if(mode==="streak"&&miss>=3)return end();
-    if(i<qs.length&&!(mode==="streak"&&miss>=3))item=qs[i];
-    else if(owed){item=owed;inOwed=true;owed=null;}
-    else return end();
-    const q=item.q,r=rng(item.i*13+DAY);const opts=shuffle([q[2],q[3],q[4],q[5]],r);
+    clearT();if(i>=qs.length)return end();
+    const q=qs[i],r=rng(dayIdx(k)*97+i);const opts=shuffle([q[2],q[3],q[4],q[5]],r);
     let left=15;
-    main.innerHTML=`<div class="game">${gameHead("Tanong")}<div class="stat"><span>${title}${inOwed?" · <b>Utang, worth 2</b>":""}</span><span>${mode==="streak"?`${right} right · ${3-miss} ${3-miss===1?"life":"lives"} left`:`Question ${Math.min(i+1,qs.length)} of ${qs.length}`} · ${pts} pts</span></div>
+    const dots=qs.map((x,j)=>`<span class="dot ${j<i?(log[j].ok?"ok":"no"):j===i?"now":""} t${x[0]}" title="${LV[x[0]]}"></span>`).join("");
+    main.innerHTML=`<div class="game">${gameHead("Filipino Trivia")}<div class="stat"><span class="dots" role="img" aria-label="Question ${i+1} of 7">${dots}</span><span>${LV[q[0]]} · ${esc(TOP[q[7]]||"")} · ${right} right</span></div>
 <div class="meter" aria-hidden="true"><i id="bar" style="width:100%"></i></div>
-<div class="q"><div class="qt">${curly(esc(q[1])).replace(/&quot;([^&]*)&quot;/g,"\u201c$1\u201d")}</div><div class="opts">${opts.map(o=>`<button type="button" class="opt" data-o="${esc(o)}">${esc(o)}</button>`).join("")}</div><div class="msg" id="msg" aria-live="polite"></div></div>
-<div class="row"><button type="button" class="btn alt" id="bul" ${bulong?"":"disabled"}>Bulong (hint)</button><button type="button" class="btn alt" id="ut" ${utang&&!inOwed&&mode!=="streak"?"":"disabled"}>Utang (pay later)</button><button type="button" class="btn" id="nx" hidden>Next</button></div></div>`;
+<div class="q"><div class="qt">${nice(q[1])}</div><div class="opts">${opts.map(o=>`<button type="button" class="opt" data-o="${esc(o)}">${esc(o)}</button>`).join("")}</div><div class="msg" id="msg" aria-live="polite"></div></div>
+<div class="row"><button type="button" class="btn alt" id="bul" ${bulong?"":"disabled"}>Bulong (hint)</button><button type="button" class="btn" id="nx" hidden>${i===qs.length-1?"See results":"Next"}</button></div></div>`;
     wireHome();
     const B=[...main.querySelectorAll(".opt")];
-    const finish=(pick)=>{clearT();B.forEach(b=>{b.disabled=true;if(b.dataset.o===q[2])b.classList.add("ok");else if(b.dataset.o===pick)b.classList.add("no");});
-      const ok=pick===q[2];
-      if(ok){pts+=inOwed?2:1;right++;}else{if(inOwed)pts-=1;miss++;}
-      $("#msg").innerHTML=`${ok?"<b>Tama!</b> ":pick===null?"<b>Time's up.</b> ":"<b>Mali.</b> "}${esc(q[6]).replace(/&quot;([^&]*)&quot;/g,"\u201c$1\u201d")}`;
-      $("#bul").disabled=true;$("#ut").disabled=true;const nx=$("#nx");nx.hidden=false;nx.focus();
-      nx.addEventListener("click",()=>{if(!inOwed)i++;inOwed=false;ask();});};
+    const finish=pick=>{clearT();B.forEach(b=>{b.disabled=true;if(b.dataset.o===q[2])b.classList.add("ok");else if(b.dataset.o===pick)b.classList.add("no");});
+      const ok=pick===q[2];if(ok)right++;log.push({ok,pick});
+      $("#msg").innerHTML=`${ok?"<b>Tama!</b> ":pick===null?"<b>Time's up.</b> The answer is "+esc(q[2])+". ":"<b>Mali.</b> The answer is "+esc(q[2])+". "}${nice(q[6])}`;
+      $("#bul").disabled=true;const nx=$("#nx");nx.hidden=false;nx.focus();nx.addEventListener("click",()=>{i++;ask();});};
     B.forEach(b=>b.addEventListener("click",()=>finish(b.dataset.o)));
     $("#bul").addEventListener("click",()=>{bulong=false;$("#bul").disabled=true;shuffle(B.filter(b=>b.dataset.o!==q[2]),Math.random).slice(0,2).forEach(b=>{b.classList.add("gone");b.disabled=true;});});
-    $("#ut").addEventListener("click",()=>{utang=false;owed=item;i++;ask();});
     timers.push(setInterval(()=>{left-=.25;const bar=$("#bar");if(bar)bar.style.width=Math.max(0,left/15*100)+"%";if(left<=0)finish(null);},250));
   }
   function end(){
-    clearT();played();
-    let note="";
-    if(mode==="daily"&&S.best["daily-"+today]===undefined){S.best["daily-"+today]=pts;}
-    if(mode==="streak"&&right>(S.best.streak||0)){S.best.streak=right;note="New best streak!";}
-    save();
-    main.innerHTML=`<div class="game">${gameHead("Tanong")}<div class="reveal"><div class="kick">${esc(title.toUpperCase())}</div><div class="big">${mode==="streak"?right:pts}</div><div>${mode==="streak"?"right answers in a row":"points"}${note?` · <b>${note}</b>`:""}</div></div>
-<div class="row"><button type="button" class="btn" id="again">Play again</button><button type="button" class="btn alt" id="menu">Other jars</button></div></div>`;
-    wireHome();$("#again").addEventListener("click",()=>tanong(mode));$("#menu").addEventListener("click",tanongMenu);
+    clearT();S.trivia=S.trivia||{};
+    if(!S.trivia[k]||LAB){S.trivia[k]={right,log};if(k===today)played();if(right>(S.best.trivia||0))S.best.trivia=right;}
+    save();review(k);
   }
   ask();
+}
+function review(k){
+  clearT();const r=S.trivia[k],qs=daySet(k);
+  const sq={1:["🟨","⬜"],2:["🟦","⬜"],3:["🟥","⬜"]};
+  const grid=qs.map((q,j)=>sq[q[0]][r.log[j]&&r.log[j].ok?0:1]);
+  const share=`Filipino Trivia · ${fmt(k)}\n${grid.slice(0,3).join("")} ${grid.slice(3,6).join("")} ${grid[6]}  ${r.right}/7\nazriel0508.github.io/pasada/parapo.html#tanong`;
+  main.innerHTML=`<div class="game">${gameHead("Filipino Trivia")}<div class="reveal"><div class="kick">TODAY'S 7 · ${esc(fmt(k).toUpperCase())}</div><div class="big">${r.right} of 7</div><div>${["Better luck tomorrow.","Keep riding.","Keep riding.","Not bad.","Solid ride.","Sharp!","Almost perfect.","Perfect ride!"][r.right]}</div></div>
+<div class="row"><button type="button" class="btn" id="share">Copy result</button><button type="button" class="btn alt" data-home>Back to the store</button></div><div class="msg" id="msg" aria-live="polite" style="text-align:center"></div>
+<ol class="rev">${qs.map((q,j)=>{const l=r.log[j]||{};return `<li class="${l.ok?"ok":"no"}"><div><b>${LV[q[0]]}</b> · ${nice(q[1])}</div><div>${l.ok?"✓":"✗"} ${esc(q[2])}${!l.ok&&l.pick?` <span style="color:var(--mute)">(you said ${esc(l.pick)})</span>`:""}</div><div class="src">${nice(q[6])}${q[8]?` <a href="${esc(q[8])}" target="_blank" rel="noopener">Source</a>`:""}</div></li>`;}).join("")}</ol>
+<p class="src" style="text-align:center">A new set of 7 arrives at midnight.</p>${LAB?labPanel(k):""}</div>`;
+  wireHome();if(LAB)wireLab();
+  $("#share").addEventListener("click",()=>{(navigator.clipboard?navigator.clipboard.writeText(share):Promise.reject()).then(()=>{$("#msg").textContent="Copied. Paste it in your group chat!";},()=>{$("#msg").textContent=share;});});
 }
 
 /* ---------- Magkano? ---------- */
@@ -232,11 +243,11 @@ function run(){
   next();
 }
 
-const MAINT=true; /* Felix 2026-12-09: paused; set false to bring the games back */
+const MAINT=!LAB; /* Felix 2026-12-09: paused on the live site. The test lab (window.PP_LAB=true) runs it. */
 function route(){
   const h=location.hash.slice(1);window.scrollTo(0,0);
   if(MAINT){clearT();main.innerHTML=`<div class="game" style="padding-top:40px"><div class="reveal"><div class="kick">UNDER MAINTENANCE</div><div class="w">Para Po!</div><p style="line-height:1.5">The minigames are being reworked with new games and a new look. Check back soon.</p></div><a class="btn" style="display:inline-flex;align-items:center;text-decoration:none" href="./">Back to the windshield</a></div>`;return;}
-  if(h==="pantig")pantig(false);else if(h==="tanong")tanongMenu();else if(h==="magkano")magkano();else if(h==="sukli")sukli();else hub();
+  if(h==="tanong")tanongMenu();else hub(); /* only Filipino Trivia is open for now */
 }
 window.addEventListener("hashchange",route);route();
 })();

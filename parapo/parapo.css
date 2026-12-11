@@ -122,3 +122,17 @@ main{max-width:1220px;margin:0 auto;padding:22px 24px 40px}
 }
 @media (min-width:861px){.item .tx{display:contents}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Filipino Trivia focus (Dec 11): blurred "soon" games, progress dots, review list */
+.item.soon{background:#F6F0E2;cursor:default}
+.item.soon .ic{filter:blur(4px) saturate(.7);opacity:.85}
+.item.soon .bd{background:#2B2118;color:#FBF6EA}
+.item.soon .tm{color:var(--mute)}
+.item.open{border:2px solid #2B2118;box-shadow:5px 5px 0 #23407A}
+.dots{display:inline-flex;gap:6px;align-items:center}
+.dot{width:14px;height:14px;border-radius:50%;border:2px solid #2B2118;background:#FBF6EA}
+.dot.t1.now{background:#FCD116}.dot.t2.now{background:#23407A}.dot.t3.now{background:#B8322A}
+.dot.ok{background:#2F6B4F}.dot.no{background:#9B8F7E}
+.rev{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-direction:column;gap:10px;width:100%}
+.rev li{background:#fff;border:1px solid #D8C9A6;border-left:6px solid #2F6B4F;border-radius:4px;padding:10px 12px;font-size:14px;line-height:1.45}
+.rev li.no{border-left-color:#B8322A}
