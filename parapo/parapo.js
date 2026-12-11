@@ -40,16 +40,24 @@ const OPEN=["tanong"], SOON=["pantig","magkano","sukli","sungka"];
 const ORDER=["pantig","tanong","magkano","sukli"];
 const PICK=ORDER[((DAY%4)+4)%4];
 
-/* ---------- hub: only Filipino Trivia is open, the rest are blurred with readable descriptions ---------- */
+/* ---------- hub: candy-jar counter (Felix's pick, Dec 11). Only Filipino Trivia is open. ---------- */
+function jarSVG(active,w){
+  const r=rng(active?7:w);let c="";
+  const cols=active?["#F2CD4A","#F2CD4A","#2B4A94","#2B4A94","#C8281F"]:["#C9A24A","#A8743F","#2F6B4F","#C9B8A0","#C8281F","#2B4A94"];
+  const n=active?30:18;
+  for(let i=0;i<n;i++){const x=26+(i%6)*9.3+((i/6|0)%2?4.5:0),y=124-(i/6|0)*10;c+=`<circle cx="${x.toFixed(1)}" cy="${y}" r="5.4" fill="${cols[Math.floor(r()*cols.length)]}"/>`;}
+  if(!active)c=`<g style="filter:blur(3px)">${c}</g><rect x="15" y="27" width="70" height="105" fill="#F4F1EA" opacity=".55"/>`;
+  return `<svg class="jar" aria-hidden="true" width="${w}" height="${Math.round(w*1.4)}" viewBox="0 0 100 140"><rect x="26" y="8" width="48" height="13" rx="3" fill="${active?"#C8281F":"#9B8F7E"}" stroke="#2A2118" stroke-width="1.5"/><path d="M18 22h64l4 8v100a8 8 0 0 1-8 8H22a8 8 0 0 1-8-8V30z" fill="#EAF2F0" stroke="#2A2118" stroke-width="1.5"/>${c}<path d="M22 36v80" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".7"/></svg>`;
+}
 function hub(){
   clearT();document.title="Para Po! · Pasada minigames";
   const t=S.trivia||{},td=t[today];
-  const open=k=>`<button type="button" class="item open" data-go="${k}"><span class="bd">OPEN NOW</span><span class="ic">${IC[k]}</span><span class="tx"><span class="nm">${GAMES[k].n}</span><span class="ds">${GAMES[k].d}</span></span><span class="tm">${td?`Today: ${td.right} of 7 · see your answers`:GAMES[k].t}</span></button>`;
-  const soon=k=>`<div class="item soon" aria-label="${GAMES[k].n}, coming soon"><span class="bd">SOON</span><span class="ic" aria-hidden="true">${IC[k]}</span><span class="tx"><span class="nm">${GAMES[k].n}</span><span class="ds">${esc(GAMES[k].d)}</span></span><span class="tm">Still being stocked</span></div>`;
-  main.innerHTML=`<div class="store"><section class="front" aria-labelledby="pph">
-<div class="sign"><div><h1 id="pph">PARA PO!</h1><span class="sub">Minigames</span></div><span class="open">Sari-sari stop · open daily</span></div><div class="awning"></div>
-<div class="shelf">${OPEN.map(open).join("")}${SOON.map(soon).join("")}</div><div class="counter"></div></section>
-<aside class="side"><div class="box"><div class="kick">TODAY'S 7</div><div class="serif" style="font-size:24px;margin:6px 0 4px">Filipino Trivia</div><div style="font-size:14px;line-height:1.45;color:#4A3D2E">A new set every midnight. Easy questions first, the hard one last.</div><button type="button" class="btn" style="width:100%;margin-top:14px" data-go="tanong">${td?"See today's answers":"Play today's 7"}</button></div></aside></div>`;
+  main.innerHTML=`<div class="jstore"><div class="jhead"><div><h1 class="jt">PARA PO!</h1><div class="js">SARI-SARI STOP · PICK A JAR</div></div><div class="jnote">Bawal ang utang ngayon. Trivia lang muna.</div></div>
+<div class="jshelf">
+ <div class="jslot big"><button type="button" class="jarbtn" data-go="tanong" aria-label="Open Filipino Trivia">${jarSVG(true,190)}</button>
+  <div class="jcard"><div class="jct">FILIPINO TRIVIA</div><p>${esc(GAMES.tanong.d)}</p><div class="chips"><span class="c1">3 easy</span><span class="c2">3 medium</span><span class="c3">1 hard</span></div><button type="button" class="btn" data-go="tanong">${td?`See today's answers · ${td.right} of 7`:"Open the jar"}</button></div></div>
+ ${SOON.map((k,i)=>`<div class="jslot"><div class="jarwrap">${jarSVG(false,110)}</div><div class="jtag" style="--r:${[-1.5,1,-1,1.5][i]}deg"><div class="jtn"><b>${GAMES[k].n}</b><span class="soonb">SOON</span></div><p>${esc(curly(GAMES[k].d))}</p></div></div>`).join("")}
+</div></div>`;
   main.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>{location.hash=b.dataset.go;}));
 }
 const gameHead=(t,sub)=>`<div class="row" style="width:100%;justify-content:space-between;align-items:center"><button type="button" class="btn alt" data-home>← Store</button><h1>${t}</h1><span style="width:84px"></span></div>${sub?`<div class="clue">${sub}</div>`:""}`;
@@ -113,7 +121,7 @@ function tanongMenu(){
   const k=LAB?keyOf(dnum(today)+labOff):today;S.trivia=S.trivia||{};const done=S.trivia[k];
   if(done&&!LAB)return review(k);
   main.innerHTML=`<div class="game">${gameHead("Filipino Trivia")}
-<div class="reveal"><div class="kick">TODAY'S 7 · ${esc(fmt(k).toUpperCase())}</div><div class="w" style="font-size:30px">3 easy, 3 medium, 1 hard</div><p style="line-height:1.5;margin:8px 0 0">15 seconds a question. Easy ones first, the hard one last.<br>One helper per game: <b>Bulong</b> removes two wrong answers.</p></div>
+<div class="reveal"><div class="kick">TODAY'S 7 · ${esc(fmt(k).toUpperCase())}</div><div class="w" style="font-size:30px">3 easy, 3 medium, 1 hard</div><p style="line-height:1.5;margin:8px 0 0">15 seconds a question. Easy ones first, the hard one last.<br>Two helpers, once each: <b>Bulong</b> removes two wrong answers, <b>Utang</b> lets you answer one question at the end.</p></div>
 <div class="row"><button type="button" class="btn" id="go">${done?"Play this day again (lab)":"Start"}</button>${done?`<button type="button" class="btn alt" id="rv">See answers</button>`:""}</div>${LAB?labPanel(k):""}</div>`;
   wireHome();$("#go").addEventListener("click",()=>tanong(k));if(done)$("#rv").addEventListener("click",()=>review(k));if(LAB)wireLab();
 }
@@ -132,29 +140,39 @@ function wireLab(){
 }
 function tanong(k){
   clearT();
-  const qs=daySet(k);let i=0,right=0,bulong=true;const log=[];
+  const qs=daySet(k);const order=qs.map((_,j)=>j);let pos=0,right=0,bulong=true,utang=true,skipped=-1;const log=[];
   function ask(){
-    clearT();if(i>=qs.length)return end();
-    const q=qs[i],r=rng(dayIdx(k)*97+i);const opts=shuffle([q[2],q[3],q[4],q[5]],r);
+    clearT();if(pos>=order.length)return end();
+    const j=order[pos],q=qs[j],r=rng(dayIdx(k)*97+j);const opts=shuffle([q[2],q[3],q[4],q[5]],r);
+    const owed=j===skipped;
     let left=15;
-    const dots=qs.map((x,j)=>`<span class="dot ${j<i?(log[j].ok?"ok":"no"):j===i?"now":""} t${x[0]}" title="${LV[x[0]]}"></span>`).join("");
-    main.innerHTML=`<div class="game">${gameHead("Filipino Trivia")}<div class="stat"><span class="dots" role="img" aria-label="Question ${i+1} of 7">${dots}</span><span>${LV[q[0]]} · ${esc(TOP[q[7]]||"")} · ${right} right</span></div>
-<div class="meter" aria-hidden="true"><i id="bar" style="width:100%"></i></div>
-<div class="q"><div class="qt">${nice(q[1])}</div><div class="opts">${opts.map(o=>`<button type="button" class="opt" data-o="${esc(o)}">${esc(o)}</button>`).join("")}</div><div class="msg" id="msg" aria-live="polite"></div></div>
-<div class="row"><button type="button" class="btn alt" id="bul" ${bulong?"":"disabled"}>Bulong (hint)</button><button type="button" class="btn" id="nx" hidden>${i===qs.length-1?"See results":"Next"}</button></div></div>`;
+    const cds=qs.map((x,n)=>{const st=log[n]?(log[n].ok?"ok":"no"):n===j?"now":"next";return `<span class="cd t${x[0]} ${st}"></span>`;}).join("");
+    main.innerHTML=`<div class="awn" aria-hidden="true"></div><div class="tv">
+<div class="tvbar"><button type="button" class="lnk" data-home>← Store</button><span class="tvtitle">FILIPINO TRIVIA</span><span style="font-size:14px;font-weight:700">${esc(fmt(k))}</span></div>
+<div class="tvbar"><div class="candies" role="img" aria-label="${Object.keys(log).length} of 7 answered, ${right} right">${cds}</div><span class="tvhint">Each right answer drops a candy in your jar</span></div>
+<div class="qsign"><div class="qmeta"><span>QUESTION ${j+1} OF 7 · ${esc((TOP[q[7]]||"").toUpperCase())}${owed?" · UTANG":""}</span><span class="lvl l${q[0]}">${LV[q[0]]}</span></div><div class="qtext">${nice(q[1])}</div></div>
+<div class="signs">${opts.map((o,n)=>`<button type="button" class="sign2 s${n}" data-o="${esc(o)}"><span class="k">${"ABCD"[n]}</span><span class="v">${esc(o)}</span></button>`).join("")}</div>
+<div class="tvmsg" id="msg" aria-live="polite"></div>
+<div class="tvfoot"><span class="tclock" id="clk">0:15</span><div class="tbar" aria-hidden="true"><i id="bar" style="width:100%"></i></div>
+<button type="button" class="help" id="bul" ${bulong?"":"disabled"}><b>Bulong</b><span>Removes 2 wrong answers</span></button>
+<button type="button" class="help" id="ut" ${utang&&pos<qs.length&&pos<qs.length-1?"":"disabled"}><b>Utang</b><span>Skip now, answer at the end</span></button></div>
+<button type="button" class="tvnext" id="nx" hidden>${pos===order.length-1?"See results":"Next question"}</button>
+</div><div class="counter2" aria-hidden="true"></div>`;
     wireHome();
-    const B=[...main.querySelectorAll(".opt")];
-    const finish=pick=>{clearT();B.forEach(b=>{b.disabled=true;if(b.dataset.o===q[2])b.classList.add("ok");else if(b.dataset.o===pick)b.classList.add("no");});
-      const ok=pick===q[2];if(ok)right++;log.push({ok,pick});
+    const B=[...main.querySelectorAll(".sign2")];
+    const finish=pick=>{clearT();B.forEach(b=>{b.disabled=true;if(b.dataset.o===q[2])b.classList.add("right");else if(b.dataset.o===pick)b.classList.add("wrong");else b.classList.add("dim");});
+      const ok=pick===q[2];if(ok)right++;log[j]={ok,pick};
       $("#msg").innerHTML=`${ok?"<b>Tama!</b> ":pick===null?"<b>Time's up.</b> The answer is "+esc(q[2])+". ":"<b>Mali.</b> The answer is "+esc(q[2])+". "}${nice(q[6])}`;
-      $("#bul").disabled=true;const nx=$("#nx");nx.hidden=false;nx.focus();nx.addEventListener("click",()=>{i++;ask();});};
+      $("#bul").disabled=true;$("#ut").disabled=true;const nx=$("#nx");nx.hidden=false;nx.focus();nx.addEventListener("click",()=>{pos++;ask();});};
     B.forEach(b=>b.addEventListener("click",()=>finish(b.dataset.o)));
     $("#bul").addEventListener("click",()=>{bulong=false;$("#bul").disabled=true;shuffle(B.filter(b=>b.dataset.o!==q[2]),Math.random).slice(0,2).forEach(b=>{b.classList.add("gone");b.disabled=true;});});
-    timers.push(setInterval(()=>{left-=.25;const bar=$("#bar");if(bar)bar.style.width=Math.max(0,left/15*100)+"%";if(left<=0)finish(null);},250));
+    $("#ut").addEventListener("click",()=>{utang=false;skipped=j;order.splice(pos,1);order.push(j);ask();});
+    timers.push(setInterval(()=>{left-=.25;const bar=$("#bar"),c=$("#clk");if(bar)bar.style.width=Math.max(0,left/15*100)+"%";if(c)c.textContent="0:"+String(Math.max(0,Math.ceil(left))).padStart(2,"0");if(left<=0)finish(null);},250));
   }
   function end(){
     clearT();S.trivia=S.trivia||{};
-    if(!S.trivia[k]||LAB){S.trivia[k]={right,log};if(k===today)played();if(right>(S.best.trivia||0))S.best.trivia=right;}
+    const L=qs.map((_,n)=>log[n]||{ok:false,pick:null});
+    if(!S.trivia[k]||LAB){S.trivia[k]={right,log:L};if(k===today)played();if(right>(S.best.trivia||0))S.best.trivia=right;}
     save();review(k);
   }
   ask();
