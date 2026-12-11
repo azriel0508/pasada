@@ -10,6 +10,7 @@ own licence below.
 - Archivo: Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo). SIL Open Font License 1.1.
 - IM Fell English and IM Fell English SC: Copyright (c) 2010, Igino Marini (mail@iginomarini.com). SIL Open Font License 1.1.
 - Noto Sans Tagalog: Copyright 2022 The Noto Project Authors (https://github.com/notofonts/tagalog). SIL Open Font License 1.1.
+- Patrick Hand: Copyright (c) 2010-2012 Patrick Wagesreiter. SIL Open Font License 1.1.
 - Yellowtail: by Astigmatic. Apache License, Version 2.0.
 
 -------------------------------------------------------------------------------

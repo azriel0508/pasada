@@ -2,7 +2,7 @@
 "use strict";
 (function(){
   const URL="parapo.html";
-  const MAINT=true; /* Felix 2026-12-09: Para Po! paused, shown as under maintenance like Bayad Po! */
+  const MAINT=false; /* Felix 2026-12-11: Para Po! live with Filipino Trivia only (other games show as Soon) */
   function maint(){
     /* reuse Bayad Po!'s under-maintenance rear-door card, relabelled for Para Po! */
     if(!window.__hw)return;window.__hw.press("party");
@@ -42,7 +42,7 @@
     if(soon&&!soon.dataset.parapo){
       const a=document.createElement("a");a.href=URL;a.className="mode";a.dataset.parapo="1";
       a.style.cssText="background:#CFE6D6;text-decoration:none;color:inherit";
-      a.innerHTML="<b>Para Po!</b><span>Filipino minigames at the sari-sari stop: Pantig, Tanong, Magkano? and Sukli Rush.</span><em>Minigames</em>";
+      a.innerHTML="<b>Para Po!</b><span>Filipino Trivia at the sari-sari stop: seven new questions every day.</span><em>Minigames</em>";
       if(MAINT){const d=document.createElement("div");d.className="mode m-soon";d.dataset.parapo="1";d.setAttribute("aria-disabled","true");
         d.innerHTML="<b>Para Po!</b><span>Filipino minigames are being reworked. Check back soon.</span><em>Under maintenance</em>";soon.replaceWith(d);}
       else soon.replaceWith(a);}

@@ -265,7 +265,7 @@ function run(){
   next();
 }
 
-const MAINT=!LAB; /* Felix 2026-12-09: paused on the live site. The test lab (window.PP_LAB=true) runs it. */
+const MAINT=false; /* Felix 2026-12-11: live with Filipino Trivia; other games show as Soon */
 function route(){
   const h=location.hash.slice(1);window.scrollTo(0,0);
   if(MAINT){clearT();main.innerHTML=`<div class="game" style="padding-top:40px"><div class="reveal"><div class="kick">UNDER MAINTENANCE</div><div class="w">Para Po!</div><p style="line-height:1.5">The minigames are being reworked with new games and a new look. Check back soon.</p></div><a class="btn" style="display:inline-flex;align-items:center;text-decoration:none" href="./">Back to the windshield</a></div>`;return;}
