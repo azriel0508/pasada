@@ -118,12 +118,9 @@ const fmt=k=>{const [y,m,d]=k.split("-").map(Number);return new Date(Date.UTC(y,
 const nice=t=>curly(esc(t)).replace(/&quot;([^&]*)&quot;/g,"“$1”");
 function tanongMenu(){
   clearT();document.title="Filipino Trivia · Para Po!";
-  const k=LAB?keyOf(dnum(today)+labOff):today;S.trivia=S.trivia||{};const done=S.trivia[k];
-  if(done&&!LAB)return review(k);
-  main.innerHTML=`<div class="game">${gameHead("Filipino Trivia")}
-<div class="reveal"><div class="kick">TODAY'S 7 · ${esc(fmt(k).toUpperCase())}</div><div class="w" style="font-size:30px">3 easy, 3 medium, 1 hard</div><p style="line-height:1.5;margin:8px 0 0">15 seconds a question. Easy ones first, the hard one last.<br>Two helpers, once each: <b>Bulong</b> removes two wrong answers, <b>Utang</b> lets you answer one question at the end.</p></div>
-<div class="row"><button type="button" class="btn" id="go">${done?"Play this day again (lab)":"Start"}</button>${done?`<button type="button" class="btn alt" id="rv">See answers</button>`:""}</div>${LAB?labPanel(k):""}</div>`;
-  wireHome();$("#go").addEventListener("click",()=>tanong(k));if(done)$("#rv").addEventListener("click",()=>review(k));if(LAB)wireLab();
+  const k=LAB?keyOf(dnum(today)+labOff):today;S.trivia=S.trivia||{};
+  if(S.trivia[k])return review(k);
+  tanong(k);
 }
 function labPanel(k){
   return `<details class="lab" open style="margin-top:18px;border:2px dashed var(--red);border-radius:6px;padding:10px 14px;background:#fff;width:100%;box-sizing:border-box"><summary style="font-weight:800;color:var(--red)">TEST LAB</summary>
@@ -183,10 +180,10 @@ function review(k){
   const grid=qs.map((q,j)=>sq[q[0]][r.log[j]&&r.log[j].ok?0:1]);
   const share=`Filipino Trivia · ${fmt(k)}\n${grid.slice(0,3).join("")} ${grid.slice(3,6).join("")} ${grid[6]}  ${r.right}/7\nazriel0508.github.io/pasada/parapo.html#tanong`;
   main.innerHTML=`<div class="game">${gameHead("Filipino Trivia")}<div class="reveal"><div class="kick">TODAY'S 7 · ${esc(fmt(k).toUpperCase())}</div><div class="big">${r.right} of 7</div><div>${["Better luck tomorrow.","Keep riding.","Keep riding.","Not bad.","Solid ride.","Sharp!","Almost perfect.","Perfect ride!"][r.right]}</div></div>
-<div class="row"><button type="button" class="btn" id="share">Copy result</button><button type="button" class="btn alt" data-home>Back to the store</button></div><div class="msg" id="msg" aria-live="polite" style="text-align:center"></div>
+<div class="row"><button type="button" class="btn" id="share">Copy result</button><button type="button" class="btn alt" data-home>Back to the store</button>${LAB?`<button type="button" class="btn alt" id="again">Play again (lab)</button>`:""}</div><div class="msg" id="msg" aria-live="polite" style="text-align:center"></div>
 <ol class="rev">${qs.map((q,j)=>{const l=r.log[j]||{};return `<li class="${l.ok?"ok":"no"}"><div><b>${LV[q[0]]}</b> · ${nice(q[1])}</div><div>${l.ok?"✓":"✗"} ${esc(q[2])}${!l.ok&&l.pick?` <span style="color:var(--mute)">(you said ${esc(l.pick)})</span>`:""}</div><div class="src">${nice(q[6])}${q[8]?` <a href="${esc(q[8])}" target="_blank" rel="noopener">Source</a>`:""}</div></li>`;}).join("")}</ol>
 <p class="src" style="text-align:center">A new set of 7 arrives at midnight.</p>${LAB?labPanel(k):""}</div>`;
-  wireHome();if(LAB)wireLab();
+  wireHome();if(LAB){wireLab();$("#again").addEventListener("click",()=>tanong(k));}
   $("#share").addEventListener("click",()=>{(navigator.clipboard?navigator.clipboard.writeText(share):Promise.reject()).then(()=>{$("#msg").textContent="Copied. Paste it in your group chat!";},()=>{$("#msg").textContent=share;});});
 }
 
