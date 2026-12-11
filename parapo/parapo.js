@@ -186,11 +186,16 @@ function review(k){
   const sq={1:["🟨","⬜"],2:["🟦","⬜"],3:["🟥","⬜"]};
   const grid=qs.map((q,j)=>sq[q[0]][r.log[j]&&r.log[j].ok?0:1]);
   const share=`Filipino Trivia · ${fmt(k)}\n${grid.slice(0,3).join("")} ${grid.slice(3,6).join("")} ${grid[6]}  ${r.right}/7\nazriel0508.github.io/pasada/parapo.html#tanong`;
-  main.innerHTML=`<div class="game">${gameHead("Filipino Trivia")}<div class="reveal"><div class="kick">TODAY'S 7 · ${esc(fmt(k).toUpperCase())}</div><div class="big">${r.right} of 7</div><div>${["Better luck tomorrow.","Keep riding.","Keep riding.","Not bad.","Solid ride.","Sharp!","Almost perfect.","Perfect ride!"][r.right]}</div></div>
-<div class="row"><button type="button" class="btn" id="share">Copy result</button><button type="button" class="btn alt" data-home>Back to the store</button>${LAB?`<button type="button" class="btn alt" id="again">Play again (lab)</button>`:""}</div><div class="msg" id="msg" aria-live="polite" style="text-align:center"></div>
-<ol class="rev">${qs.map((q,j)=>{const l=r.log[j]||{};return `<li class="${l.ok?"ok":"no"}"><div><b>${LV[q[0]]}</b> · ${nice(q[1])}</div><div>${l.ok?"✓":"✗"} ${esc(q[2])}${!l.ok&&l.pick?` <span style="color:var(--mute)">(you said ${esc(l.pick)})</span>`:""}</div><div class="src">${nice(q[6])}${q[8]?` <a href="${esc(q[8])}" target="_blank" rel="noopener">Source</a>`:""}</div></li>`;}).join("")}</ol>
-<p class="src" style="text-align:center">A new set of 7 arrives at midnight.</p>${LAB?labPanel(k):""}</div>`;
-  wireHome();if(LAB){wireLab();$("#again").addEventListener("click",()=>tanong(k));}
+  const cds=qs.map((x,n)=>`<span class="cd t${x[0]} ${r.log[n]&&r.log[n].ok?"ok":"no"}"></span>`).join("");
+  main.innerHTML=`<div class="awn" aria-hidden="true"></div><div class="tv">
+<div class="tvbar"><button type="button" class="lnk" data-home>← Store</button><span class="tvtitle">FILIPINO TRIVIA</span><span style="font-size:14px;font-weight:700">${esc(fmt(k))}</span></div>
+<div class="qsign rsign"><div class="qmeta"><span>TODAY'S 7 · ${esc(fmt(k).toUpperCase())}</span><span class="candies" role="img" aria-label="${r.right} of 7 right">${cds}</span></div>
+<div class="rscore">${r.right} <small>OF</small> 7</div><div class="rline">${["Better luck tomorrow.","Keep at it.","Keep at it.","Not bad.","Solid run.","Sharp!","Almost perfect.","Perfect jar!"][r.right]}</div></div>
+<div class="rbtns"><button type="button" class="tvnext" id="share">Copy result</button><button type="button" class="help" data-home><b>Back to the store</b></button>${LAB?`<button type="button" class="help" id="again"><b>Play again (lab)</b></button>`:""}</div>
+<div class="tvmsg" id="msg" aria-live="polite"></div>
+<ol class="rev2">${qs.map((q,j)=>{const l=r.log[j]||{};return `<li class="${l.ok?"ok":"no"}"><div class="rq"><span class="lvl l${q[0]}">${LV[q[0]]}</span><span class="rmark">${l.ok?"✓ RIGHT":"✗ MISSED"}</span></div><div class="rt">${nice(q[1])}</div><div class="ra">${esc(q[2])}</div>${!l.ok&&l.pick?`<div class="ry">You said <s>${esc(l.pick)}</s></div>`:""}<div class="rx">${nice(q[6])}${q[8]?` <a href="${esc(q[8])}" target="_blank" rel="noopener">Source</a>`:""}</div></li>`;}).join("")}</ol>
+<p class="tvhint" style="text-align:center">A new set of 7 arrives at midnight.</p>${LAB?labPanel(k):""}</div><div class="counter2" aria-hidden="true"></div>`;
+  wireHome();awnDraw();if(LAB){wireLab();$("#again").addEventListener("click",()=>tanong(k));}
   $("#share").addEventListener("click",()=>{(navigator.clipboard?navigator.clipboard.writeText(share):Promise.reject()).then(()=>{$("#msg").textContent="Copied. Paste it in your group chat!";},()=>{$("#msg").textContent=share;});});
 }
 
