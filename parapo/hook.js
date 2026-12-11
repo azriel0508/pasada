@@ -24,6 +24,8 @@
   function leave(box){
     if(going)return;going=true;
     try{if(window.PPSND)PPSND.play("enter","B");}catch(e){}
+    /* speed (Felix 2026-12-11): phones and slow devices go straight into the store, no zoom or sunlight */
+    if(document.documentElement.classList.contains("fast")){location.href=URL;return;}
     const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
     try{sessionStorage.setItem("pp-sun","1");}catch(e){}
     /* the sun lives INSIDE #hw: while the home is open every other body child is display:none */

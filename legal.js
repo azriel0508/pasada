@@ -77,10 +77,15 @@
     place();
     addEventListener("resize", place);
     var app = document.getElementById("app");
-    if (app) new MutationObserver(function () { requestAnimationFrame(place); }).observe(app, { childList: true, subtree: true });
-    if (window.ResizeObserver && app) new ResizeObserver(function () { place(); }).observe(app);
+    /* speed: at most one check per frame, however many DOM changes happen (timer ticks, answers) */
+    var pend = 0;
+    function soon() { if (!pend) pend = requestAnimationFrame(function () { pend = 0; place(); homeLink(); }); }
+    if (app) new MutationObserver(soon).observe(app, { childList: true, subtree: true });
+    if (window.ResizeObserver && app) new ResizeObserver(soon).observe(app);
     homeLink();
-    new MutationObserver(homeLink).observe(document.body, { childList: true, subtree: true });
+    new MutationObserver(soon).observe(document.body, { childList: true });
+    var hw = null;
+    new MutationObserver(function () { var h = document.getElementById("hw"); if (h && h !== hw) { hw = h; new MutationObserver(soon).observe(h, { childList: true, subtree: true }); soon(); } }).observe(document.body, { childList: true });
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
   else start();
