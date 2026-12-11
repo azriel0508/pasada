@@ -14,7 +14,7 @@
       ".lgfoot div{pointer-events:auto;display:inline-block;background:rgb(251 245 230/.88);color:#2A1D14;border-radius:6px;padding:2px 10px;font:italic 12px/1.5 'IM Fell English',Georgia,serif}" +
       "@media(max-width:700px){.lgfoot{position:static;margin:14px 0 10px}}" +
       /* when the page scrolls, the strip sits at the end of the page instead of floating over the cards */
-      ".lgfoot.lgflow{position:relative;bottom:auto;margin:-104px 0 0;padding-bottom:40px}" +
+      ".lgfoot.lgflow{position:relative;bottom:auto;margin:-104px auto 0;max-width:none;padding-bottom:40px}" +
       ".lgfoot a{color:#B5382A;text-underline-offset:3px}" +
       ".lgfoot a:focus-visible,.hw-legal:focus-visible{outline:3px solid #C8A043;outline-offset:2px}" +
       "body.hw-cover .lgfoot{display:none}" +
