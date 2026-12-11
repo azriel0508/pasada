@@ -40,7 +40,7 @@ def csp(hashes):
             "style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; "
             "media-src 'self' data: blob:; "
             f"connect-src 'self' {CONNECT}; "
-            "object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'self'")
+            "object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; worker-src 'self'; manifest-src 'self'")
 
 
 def fix(s, root):
