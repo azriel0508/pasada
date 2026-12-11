@@ -31,11 +31,11 @@ const MK={3:'<svg class="mk" viewBox="0 0 20 20" aria-hidden="true"><circle cx="
 1:'<svg class="mk" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="#9A8A70" stroke-width="1.5" stroke-dasharray="3 3"/></svg>'};
 const MKTXT={3:"right spot",2:"in the word, wrong spot",1:"not in the word"};
 const GAMES={
-pantig:{n:"Pantig",d:"Guess the hidden Filipino word one syllable at a time. English clue included.",t:"3 min · Daily word"},
-tanong:{n:"Filipino Trivia",d:"Seven questions a day on food, places, history, words and pop culture: 3 easy, 3 medium, 1 hard.",t:"2 min · 7 questions a day"},
-magkano:{n:"Magkano?",d:"How much is a jeepney ride now? Guess real Philippine prices on a slider.",t:"2 min · 5 prices"},
-sukli:{n:"Sukli Rush",d:"You're the driver. Hand back the right change before the next \"Bayad po!\".",t:"1 min · Beat your best"},
-sungka:{n:"Sungka",d:"The shell board game. Take on Bata, Kuya or Lola.",t:"Soon"}};
+pantig:{n:"Pantig",d:"We hide a Filipino word. You guess it one syllable at a time, with an English clue to help.",t:"3 min · Daily word"},
+tanong:{n:"Filipino Trivia",d:"Seven quick questions about the Philippines, new every day. The first few are easy. The last one is a real test.",t:"2 min · 7 questions a day"},
+magkano:{n:"Magkano?",d:"How much is a jeepney ride these days? Or a new passport? Guess real prices and see how close you get.",t:"2 min · 5 prices"},
+sukli:{n:"Sukli Rush",d:"You're driving the jeep and the fares keep coming. Hand back the right change before the next \"Bayad po!\"",t:"1 min · Beat your best"},
+sungka:{n:"Sungka",d:"The shell game your lola probably always won. Play against Bata, Kuya, or Lola herself.",t:"Soon"}};
 const OPEN=["tanong"], SOON=["pantig","magkano","sukli","sungka"];
 const ORDER=["pantig","tanong","magkano","sukli"];
 const PICK=ORDER[((DAY%4)+4)%4];
