@@ -255,3 +255,4 @@ main{max-width:1220px;margin:0 auto;padding:22px 24px 40px}
 .ppsb button{font:700 13px Archivo,sans-serif;border:1.5px solid #2A2118;background:#fff;border-radius:4px;padding:6px 9px;cursor:pointer;min-height:34px}
 .ppsb button[aria-pressed="true"][data-s]{background:#2B4A94;color:#fff}
 @media(max-width:760px){.ppsb{left:8px;right:8px;bottom:8px;justify-content:center}.ppsb button{font-size:12px;padding:5px 7px}body{padding-bottom:70px}}
+.top .tag{margin-left:auto}.ppmute{margin-left:4px;background:#fff;border:1.5px solid #2A2118;border-radius:4px;font-size:16px;min-width:40px;min-height:36px;cursor:pointer;line-height:1}
