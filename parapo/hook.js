@@ -32,16 +32,18 @@
     const cx=r.left+r.width/2,cy=r.top+r.height*.47;
     const sun=document.createElement("div");sun.className="pp-sun";sun.style.setProperty("--x",cx+"px");sun.style.setProperty("--y",cy+"px");
     sun.innerHTML='<i class="pp-rays"></i><i class="pp-disc"></i>';host.appendChild(sun);
-    const dur=reduce?700:1250;
-    box.querySelectorAll("#hw-go,#hw-back,.pp-sign").forEach(e=>{e.style.transition="opacity .2s";e.style.opacity="0";});
-    if(!reduce&&box.animate){const sc=+box.dataset.sc||1;
-      box.animate([{transform:`scale(${sc})`},{transform:`scale(${sc*1.12})`,offset:.25},{transform:`scale(${sc*5.5})`}],{duration:1100,easing:"cubic-bezier(.5,0,.8,.3)",fill:"forwards"});}
+    /* one timeline: 0-1.1 s walk toward the store (no sun), 0.85-1.55 s the sunlight builds from the doorway
+       and swallows the screen, then the store page fades in out of the same light */
+    const ZOOM=1500,SUN0=reduce?0:850,SUN=reduce?650:700,dur=SUN0+SUN+80;
+    box.querySelectorAll("#hw-go,#hw-back,.pp-sign").forEach(e=>{e.style.transition="opacity .18s";e.style.opacity="0";});
+    if(!reduce&&box.animate){const sc=+box.dataset.sc||1;box.style.transformOrigin="50% 45%";
+      box.animate([{transform:`scale(${sc})`,easing:"cubic-bezier(.45,0,.55,1)"},{transform:`scale(${sc*2.6})`,offset:.62,easing:"cubic-bezier(.5,0,1,1)"},{transform:`scale(${sc*7})`}],{duration:ZOOM,fill:"forwards"});}
     if(sun.animate){
-      sun.animate([{opacity:0},{opacity:1,offset:.35},{opacity:1}],{duration:dur,easing:"ease-out",fill:"forwards"});
+      sun.animate([{opacity:0},{opacity:.55,offset:.45},{opacity:1}],{duration:SUN,delay:SUN0,easing:"ease-in",fill:"both"});
       if(!reduce){
-        sun.querySelector(".pp-disc").animate([{transform:"translate(-50%,-50%) scale(.15)"},{transform:"translate(-50%,-50%) scale(1)",offset:.45},{transform:"translate(-50%,-50%) scale(9)"}],{duration:dur,easing:"cubic-bezier(.4,0,.6,1)",fill:"forwards"});
-        sun.querySelector(".pp-rays").animate([{transform:"translate(-50%,-50%) rotate(0deg) scale(.4)",opacity:0},{opacity:.9,offset:.3},{transform:"translate(-50%,-50%) rotate(25deg) scale(2.4)",opacity:.5}],{duration:dur,easing:"ease-out",fill:"forwards"});}
-    }else sun.style.opacity="1";
+        sun.querySelector(".pp-disc").animate([{transform:"translate(-50%,-50%) scale(.25)"},{transform:"translate(-50%,-50%) scale(1.2)",offset:.5},{transform:"translate(-50%,-50%) scale(8)"}],{duration:SUN,delay:SUN0,easing:"cubic-bezier(.5,0,.7,1)",fill:"both"});
+        sun.querySelector(".pp-rays").animate([{transform:"translate(-50%,-50%) rotate(0deg) scale(.5)",opacity:0},{opacity:.8,offset:.45},{transform:"translate(-50%,-50%) rotate(18deg) scale(2.2)",opacity:.4}],{duration:SUN,delay:SUN0,easing:"ease-out",fill:"both"});}
+    }else{sun.style.transition=`opacity ${SUN}ms ease-in ${SUN0}ms`;requestAnimationFrame(()=>sun.style.opacity="1");}
     setTimeout(()=>{location.href=URL;},dur+60);
   }
   /* coming back with the browser's Back button: put the home back as it was */
