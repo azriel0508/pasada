@@ -284,9 +284,7 @@ function route(){
   if(h==="tanong")tanongMenu();else hub(); /* only Filipino Trivia is open for now */
 }
 window.addEventListener("hashchange",route);route();sndBar();
-/* arriving from the jeep door: the sunlight fades and the store appears */
-(()=>{let f=null;try{f=sessionStorage.getItem("pp-sun");sessionStorage.removeItem("pp-sun");}catch(e){}if(!f)return;
-  if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;
-  const d=document.createElement("div");d.className="pp-sun";document.body.appendChild(d);
-  requestAnimationFrame(()=>requestAnimationFrame(()=>d.classList.add("out")));setTimeout(()=>d.remove(),1300);})();
+/* arriving from the jeep door: the sunlight (painted before load by sun.js) fades and the store appears */
+(()=>{try{sessionStorage.removeItem("pp-sun");}catch(e){}const H=document.documentElement;if(!H.classList.contains("pp-sunin"))return;
+  requestAnimationFrame(()=>requestAnimationFrame(()=>H.classList.add("pp-sunout")));setTimeout(()=>H.classList.remove("pp-sunin","pp-sunout"),1500);})();
 })();
