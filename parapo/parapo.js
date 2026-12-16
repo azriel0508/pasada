@@ -100,7 +100,7 @@ ${st.done?`<div class="reveal">${won?`<div class="kick" style="color:var(--green
       if(m.every(x=>x===3)){st.done=true;st.won=true;}else if(st.g.length>=6){st.done=true;st.won=false;}
       if(st.done)played();if(!practice)save();draw();});
     on("again",()=>pantig(true));
-    on("share",()=>{const t=`Pantig ${today} ${st.won?st.g.length:"X"}/6\n`+st.g.map(g=>score(g).map(x=>x===3?"●":x===2?"◐":"○").join("")).join("\n")+"\nazriel0508.github.io/pasada/parapo.html";
+    on("share",()=>{const t=`Pantig ${today} ${st.won?st.g.length:"X"}/6\n`+st.g.map(g=>score(g).map(x=>x===3?"●":x===2?"◐":"○").join("")).join("\n")+"\npasada.z28.web.core.windows.net/parapo.html";
       (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{$("#msg").textContent="Copied. Paste it in your group chat!";},()=>{$("#msg").textContent=t;});});
   }
   draw();
@@ -197,7 +197,7 @@ function review(k){
   clearT();const r=S.trivia[k],qs=daySet(k);
   const sq={1:["🟨","⬜"],2:["🟦","⬜"],3:["🟥","⬜"]};
   const grid=qs.map((q,j)=>sq[q[0]][r.log[j]&&r.log[j].ok?0:1]);
-  const share=`Filipino Trivia · ${fmt(k)}\n${grid.slice(0,3).join("")} ${grid.slice(3,6).join("")} ${grid[6]}  ${r.right}/7\nazriel0508.github.io/pasada/parapo.html#tanong`;
+  const share=`Filipino Trivia · ${fmt(k)}\n${grid.slice(0,3).join("")} ${grid.slice(3,6).join("")} ${grid[6]}  ${r.right}/7\npasada.z28.web.core.windows.net/parapo.html#tanong`;
   const cds=qs.map((x,n)=>`<span class="cd t${x[0]} ${r.log[n]&&r.log[n].ok?"ok":"no"}"></span>`).join("");
   main.innerHTML=`<div class="awn" aria-hidden="true"></div><div class="tv">
 <div class="tvbar"><button type="button" class="lnk" data-home>← Store</button><span class="tvtitle">FILIPINO TRIVIA</span><span style="font-size:14px;font-weight:700">${esc(fmt(k))}</span></div>

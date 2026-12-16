@@ -2,7 +2,7 @@
    Uses GoatCounter (goatcounter.com): no cookies, nothing saved on the player's device, no personal data kept.
    - count.js is GoatCounter's own script (ISC licence), served from this site, so the CSP stays script-src 'self'.
    - It waits until the page has finished loading, so the game is never slowed down.
-   - Paths are counted without the ?query, so /pasada/?ref=tiktok counts as /pasada/ and
+   - Paths are counted without the ?query, so /?ref=tiktok counts as / and
      GoatCounter shows "tiktok" as where the visitor came from (it reads ?ref= and ?utm_source=).
    To change the GoatCounter site, edit ENDPOINT here AND the goatcounter host in the CSPs
    (tools/harden.py, legal.html, parapo.html). */
