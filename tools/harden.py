@@ -7,7 +7,8 @@
 It is safe to run more than once. It:
   1. swaps the Google Fonts links for the self-hosted fonts/fonts.css (no requests to Google),
   2. adds a Content-Security-Policy and a referrer policy,
-  3. adds legal.js (footer + "About & legal" link on the home screen) and parapo/hook.js (Para Po! placard),
+  3. adds legal.js (footer + "About & legal" link on the home screen), parapo/hook.js (Para Po! placard)
+     and stats/stats.js (GoatCounter visit counter),
   4. adds Subresource Integrity to every jsDelivr script the game loads,
   5. adds rel="noopener noreferrer" to the social link,
   5b. puts in the Pasada logo icons (favicon, phone home-screen icon, web manifest),
@@ -31,15 +32,16 @@ ICONS = ('<link rel="icon" href="favicon.ico" sizes="48x48">'
          '<link rel="apple-touch-icon" href="apple-touch-icon.png">'
          '<link rel="manifest" href="site.webmanifest">')
 CONNECT = "https://0.peerjs.com wss://0.peerjs.com"  # PeerJS public signalling server (Bayad Po! online)
+STATS = "https://pasiklabs.goatcounter.com"  # GoatCounter visit counter (stats/stats.js); keep in step with ENDPOINT there
 
 
 def csp(hashes):
     scripts = " ".join(["'self'"] + [f"'sha256-{h}'" for h in hashes] + sorted(SRI))
     return ("default-src 'self'; "
             f"script-src {scripts}; "
-            "style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; "
+            f"style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: {STATS}; "
             "media-src 'self' data: blob:; "
-            f"connect-src 'self' {CONNECT}; "
+            f"connect-src 'self' {CONNECT} {STATS}; "
             "object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; worker-src 'self'; manifest-src 'self'")
 
 
@@ -71,6 +73,10 @@ def fix(s, root):
     PARAPO_V = "11"
     s = re.sub(r'<script src="parapo/hook\.js(\?v=[^"]*)?" defer></script>\n?', "", s)
     s = s.replace("</head>", '<script src="parapo/hook.js?v=' + PARAPO_V + '" defer></script>\n</head>', 1)
+    # 3c. visit counter (stats/stats.js loads the self-hosted GoatCounter count.js after the page loads)
+    STATS_V = "1"
+    s = re.sub(r'<script src="stats/stats\.js(\?v=[^"]*)?" defer></script>\n?', "", s)
+    s = s.replace("</head>", '<script src="stats/stats.js?v=' + STATS_V + '" defer></script>\n</head>', 1)
     # 4. SRI on script loaders: s.src=URL;  or  s.src=CONST;  (CONST="URL" declared elsewhere)
     consts = dict(re.findall(r'\b([A-Z][A-Z0-9_]*)="(https://cdn\.jsdelivr\.net/[^"]+)"', s))
 
