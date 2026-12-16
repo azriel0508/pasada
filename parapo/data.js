@@ -1,4 +1,4 @@
-/* Para Po! minigame content. (c) 2026 Pasada. All rights reserved. */
+/* Para Po! minigame content. (c) 2026 PasikLabs. All rights reserved. */
 "use strict";
 /* Pantig: 3-syllable Filipino words, split by syllable, with an English clue and meaning. */
 const PP_WORDS=[
