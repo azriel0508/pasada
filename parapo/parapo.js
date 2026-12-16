@@ -1,4 +1,4 @@
-/* Para Po! minigame stop. (c) 2026 PasikLabs. All rights reserved. */
+/* Para Po! minigame stop. (c) 2026 Pasada. All rights reserved. */
 "use strict";
 (function(){
 const $=s=>document.querySelector(s), main=$("#pp");
@@ -40,7 +40,7 @@ const OPEN=["tanong"], SOON=["pantig","magkano","sukli","sungka"];
 const ORDER=["pantig","tanong","magkano","sukli"];
 const PICK=ORDER[((DAY%4)+4)%4];
 
-/* ---------- hub: candy-jar counter (PasikLabs's pick, Dec 11). Only Filipino Trivia is open. ---------- */
+/* ---------- hub: candy-jar counter (Dec 11). Only Filipino Trivia is open. ---------- */
 function jarSVG(active,w){
   const r=rng(active?7:w);let c="";
   const cols=active?["#F2CD4A","#F2CD4A","#2B4A94","#2B4A94","#C8281F"]:["#C9A24A","#A8743F","#2F6B4F","#C9B8A0","#C8281F","#2B4A94"];
@@ -116,7 +116,7 @@ function daySet(k){const n=dayIdx(k),L=PP_TDAYS.length;const q=PP_TDAYS[((n%L)+L
 const LV=["","Easy","Medium","Hard"],TOP={food:"Food",geo:"Places",history:"History",culture:"Culture",pop:"Pop culture",life:"Everyday life",mix:"Pinoy life"};
 const fmt=k=>{const [y,m,d]=k.split("-").map(Number);return new Date(Date.UTC(y,m-1,d)).toLocaleDateString("en-PH",{month:"short",day:"numeric",timeZone:"UTC"});};
 const nice=t=>curly(esc(t)).replace(/&quot;([^&]*)&quot;/g,"“$1”");
-const SFX=true; /* PasikLabs 2026-12-11: Tindahan (B) is the live set; the lab can still switch A/B/C */
+const SFX=true; /* 2026-12-11: Tindahan (B) is the live set; the lab can still switch A/B/C */
 const snd=k=>{if(SFX&&window.PPSND)PPSND.play(k,LAB?undefined:"B");};
 function sndBar(){ /* lab: pick a sound set + mute, fixed bottom-left */
   if(!SFX||!window.PPSND||document.getElementById("ppsb"))return;
@@ -277,7 +277,7 @@ function run(){
   next();
 }
 
-const MAINT=false; /* PasikLabs 2026-12-11: live with Filipino Trivia; other games show as Soon */
+const MAINT=false; /* 2026-12-11: live with Filipino Trivia; other games show as Soon */
 function route(){
   const h=location.hash.slice(1);window.scrollTo(0,0);
   if(MAINT){clearT();main.innerHTML=`<div class="game" style="padding-top:40px"><div class="reveal"><div class="kick">UNDER MAINTENANCE</div><div class="w">Para Po!</div><p style="line-height:1.5">The minigames are being reworked with new games and a new look. Check back soon.</p></div><a class="btn" style="display:inline-flex;align-items:center;text-decoration:none" href="./">Back to the windshield</a></div>`;return;}
