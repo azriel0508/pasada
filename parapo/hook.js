@@ -1,4 +1,4 @@
-/* Adds the Para Po! minigame placard to Pasada's home. (c) 2026 Pasada */
+/* Adds the Para Po! minigame placard to Pasada's home. (c) 2026 PasikLabs */
 "use strict";
 (function(){
   const URL="parapo.html";
