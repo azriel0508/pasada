@@ -13,3 +13,7 @@ About, privacy, terms and credits: https://azriel0508.github.io/pasada/legal.htm
 ## Deploying
 
 `index.html` is a build output. After copying a new build in, run `python3 tools/harden.py index.html` before committing. It self-hosts the fonts, adds the Content-Security-Policy (with the hash of the inline script), the footer/legal script and script integrity hashes. `python3 tools/harden.py --check index.html` must pass.
+
+## Visit counter
+
+`stats/stats.js` counts page views with [GoatCounter](https://www.goatcounter.com/) (no cookies). It loads the self-hosted `stats/count.js` (GoatCounter's script, ISC licence) after the page has loaded. Share links with `?ref=tiktok`, `?ref=ig` and so on to see which app sent visitors. The GoatCounter site address is in `stats/stats.js` (ENDPOINT) and in the CSPs of `tools/harden.py` (STATS), `legal.html` and `parapo.html`: change all four together.
