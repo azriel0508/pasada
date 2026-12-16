@@ -1,4 +1,4 @@
-/* Pasada service worker: faster repeat visits and a fallback on bad wifi. (c) 2026 PasikLabs
+/* Pasada service worker: faster repeat visits and a fallback on bad wifi. (c) 2026 Pasada
    - Pages (HTML): always asked from the network first, so a new deploy shows up right away.
      If the network fails, or takes longer than WAIT ms and we have a saved copy, the saved copy is shown
      (the download keeps going in the background and replaces the saved copy for next time).
@@ -6,7 +6,7 @@
    - Nothing is downloaded ahead of time, so the first visit costs no extra data.
    Bump V to throw every saved copy away. */
 "use strict";
-const V = "pasada-v1", WAIT = 4000;
+const V = "pasada-v2", WAIT = 4000;
 
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", e => e.waitUntil((async () => {

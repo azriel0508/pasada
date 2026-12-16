@@ -2,7 +2,7 @@
    Same phone rules as the main game: start only inside a real tap, resume "interrupted"
    contexts, ask iOS for media playback so the ringer switch does not mute it.
    Shares the main game's mute setting (localStorage "pasada-sound").
-   (c) 2026 PasikLabs */
+   (c) 2026 Pasada */
 "use strict";
 window.PPSND=(()=>{
   const get=k=>{try{return JSON.parse(localStorage.getItem(k));}catch(e){return null;}};
