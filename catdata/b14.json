@@ -1,0 +1,963 @@
+[
+ {
+  "id": "town_cebu",
+  "diff": 2,
+  "g": "places",
+  "cat": "Town or City in Cebu",
+  "q": "Name a town or city in Cebu province",
+  "hint": "Any municipality or city on Cebu island or its islands, including Cebu City, Mandaue and Lapu-Lapu.",
+  "strip": [],
+  "tiers": {
+   "P": [
+    "Cebu City",
+    "Mandaue",
+    "Lapu-Lapu|Opon",
+    "Talisay",
+    "Toledo",
+    "Carcar"
+   ],
+   "S": [
+    "Danao",
+    "Naga",
+    "Bogo",
+    "Argao",
+    "Oslob",
+    "Moalboal",
+    "Minglanilla",
+    "Consolacion",
+    "Liloan",
+    "Bantayan",
+    "Badian",
+    "Santander",
+    "Barili"
+   ],
+   "R": [
+    "Alcoy",
+    "Sibonga",
+    "Dalaguete",
+    "Balamban",
+    "Medellin",
+    "Daanbantayan",
+    "Compostela",
+    "Cordova",
+    "Carmen",
+    "Sogod",
+    "Ronda",
+    "Samboan",
+    "Madridejos",
+    "Santa Fe|Sta. Fe"
+   ],
+   "D": [
+    "Alcantara",
+    "Alegria",
+    "Aloguinsan",
+    "Asturias",
+    "Boljoon",
+    "Borbon",
+    "Catmon",
+    "Dumanjug",
+    "Malabuyoc",
+    "Pilar",
+    "Pinamungajan",
+    "San Fernando",
+    "San Francisco",
+    "San Remigio",
+    "Tabogon",
+    "Tuburan"
+   ],
+   "K": [
+    "Tudela",
+    "Poro",
+    "Tabuelan",
+    "Ginatilan"
+   ]
+  },
+  "close": {},
+  "src": [
+   "https://en.wikipedia.org/wiki/Cebu"
+  ]
+ },
+ {
+  "id": "town_bohol",
+  "diff": 2,
+  "g": "places",
+  "cat": "Town or City in Bohol",
+  "q": "Name a town or city in Bohol",
+  "hint": "Any municipality or the city of Tagbilaran in Bohol province.",
+  "strip": [],
+  "tiers": {
+   "P": [
+    "Tagbilaran",
+    "Panglao",
+    "Loboc",
+    "Carmen",
+    "Anda",
+    "Dauis"
+   ],
+   "S": [
+    "Baclayon",
+    "Jagna",
+    "Tubigon",
+    "Talibon",
+    "Ubay",
+    "Loay",
+    "Alburquerque",
+    "Corella",
+    "Sagbayan",
+    "Bilar",
+    "Candijay",
+    "Loon",
+    "Maribojoc"
+   ],
+   "R": [
+    "Sikatuna",
+    "Alicia",
+    "Antequera",
+    "Balilihan",
+    "Batuan",
+    "Calape",
+    "Clarin",
+    "Dimiao",
+    "Duero",
+    "Getafe",
+    "Inabanga",
+    "Mabini",
+    "Pilar",
+    "Sevilla",
+    "Trinidad"
+   ],
+   "D": [
+    "Buenavista",
+    "Cortes",
+    "Danao",
+    "Guindulman",
+    "President Carlos P. Garcia|CPG|Carlos P. Garcia|Pres. Carlos P. Garcia",
+    "San Isidro",
+    "San Miguel",
+    "Sierra Bullones",
+    "Valencia"
+   ],
+   "K": [
+    "Bien Unido",
+    "Lila",
+    "Dagohoy",
+    "Garcia Hernandez",
+    "Catigbian"
+   ]
+  },
+  "close": {},
+  "src": [
+   "https://en.wikipedia.org/wiki/Bohol"
+  ]
+ },
+ {
+  "id": "town_pangasinan",
+  "diff": 2,
+  "g": "places",
+  "cat": "Town or City in Pangasinan",
+  "q": "Name a town or city in Pangasinan",
+  "hint": "Any municipality or city in Pangasinan province.",
+  "strip": [],
+  "tiers": {
+   "P": [
+    "Dagupan",
+    "Alaminos",
+    "Lingayen",
+    "Urdaneta",
+    "San Carlos",
+    "Bolinao",
+    "Manaoag"
+   ],
+   "S": [
+    "Calasiao",
+    "Binmaley",
+    "Mangaldan",
+    "Bayambang",
+    "Agno",
+    "Anda",
+    "Sual",
+    "Rosales",
+    "Malasiqui",
+    "San Fabian",
+    "Mapandan",
+    "Santa Barbara|Sta. Barbara",
+    "Tayug"
+   ],
+   "R": [
+    "Dasol",
+    "Infanta",
+    "Bani",
+    "Burgos",
+    "Labrador",
+    "Mabini",
+    "Pozorrubio",
+    "Binalonan",
+    "Asingan",
+    "Villasis",
+    "Umingan",
+    "Mangatarem",
+    "Bugallon",
+    "Basista",
+    "Bautista",
+    "Aguilar"
+   ],
+   "D": [
+    "Alcala",
+    "Balungao",
+    "San Jacinto",
+    "San Manuel",
+    "San Nicolas",
+    "Santa Maria|Sta. Maria"
+   ],
+   "K": [
+    "Laoac",
+    "Natividad",
+    "Urbiztondo",
+    "Sison",
+    "San Quintin",
+    "Santo Tomas|Sto. Tomas"
+   ]
+  },
+  "close": {},
+  "src": [
+   "https://en.wikipedia.org/wiki/Pangasinan"
+  ]
+ },
+ {
+  "id": "town_iloilo_negros_occ",
+  "diff": 2,
+  "g": "places",
+  "cat": "Town in Iloilo or Negros Occ",
+  "q": "Name a town or city in Iloilo or Negros Occidental",
+  "hint": "Any municipality or city in Iloilo province or Negros Occidental.",
+  "strip": [],
+  "tiers": {
+   "P": [
+    "Iloilo City",
+    "Bacolod",
+    "Silay",
+    "Talisay",
+    "Bago",
+    "Miagao"
+   ],
+   "S": [
+    "Cadiz",
+    "Sagay",
+    "Kabankalan",
+    "San Carlos",
+    "Victorias",
+    "Passi",
+    "Oton",
+    "Pavia",
+    "Estancia",
+    "Guimbal",
+    "Escalante",
+    "Himamaylan",
+    "Sipalay",
+    "La Carlota",
+    "Dumangas"
+   ],
+   "R": [
+    "Carles",
+    "Tigbauan",
+    "Cabatuan",
+    "Calinog",
+    "Lambunao",
+    "Janiuay",
+    "Pototan",
+    "Barotac Nuevo",
+    "Sara",
+    "Ajuy",
+    "Leon",
+    "Igbaras",
+    "Concepcion",
+    "Manapla",
+    "Murcia",
+    "Hinigaran",
+    "Binalbagan",
+    "La Castellana",
+    "Pontevedra",
+    "Isabela",
+    "Cauayan",
+    "Valladolid"
+   ],
+   "D": [
+    "Alimodian",
+    "Anilao",
+    "Badiangan",
+    "Balasan",
+    "Banate",
+    "Barotac Viejo",
+    "Dueñas",
+    "Leganes",
+    "Lemery",
+    "Maasin",
+    "Mina",
+    "New Lucena",
+    "San Dionisio",
+    "San Enrique",
+    "San Joaquin",
+    "San Miguel",
+    "San Rafael",
+    "Santa Barbara|Sta. Barbara",
+    "Tubungan",
+    "Zarraga",
+    "Calatrava",
+    "Enrique B. Magalona|EB Magalona|Saravia",
+    "Ilog"
+   ],
+   "K": [
+    "Toboso",
+    "Candoni",
+    "Dingle",
+    "Bingawan",
+    "Batad",
+    "Moises Padilla",
+    "Pulupandan",
+    "Hinoba-an",
+    "Don Salvador Benedicto|DSB"
+   ]
+  },
+  "close": {},
+  "src": [
+   "https://en.wikipedia.org/wiki/Iloilo",
+   "https://en.wikipedia.org/wiki/Negros_Occidental"
+  ]
+ },
+ {
+  "id": "town_cavite_batangas",
+  "diff": 2,
+  "g": "places",
+  "cat": "Town or City in Cavite/Batangas",
+  "q": "Name a town or city in Cavite or Batangas",
+  "hint": "Any municipality or city in Cavite or Batangas province.",
+  "strip": [],
+  "tiers": {
+   "P": [
+    "Tagaytay",
+    "Dasmariñas|Dasma",
+    "Imus",
+    "Bacoor",
+    "Lipa",
+    "Batangas City",
+    "Tanauan",
+    "Taal"
+   ],
+   "S": [
+    "General Trias|GenTri|Gen. Trias",
+    "Kawit",
+    "Silang",
+    "Carmona",
+    "Tanza",
+    "Naic",
+    "Cavite City",
+    "Trece Martires|Trece",
+    "Nasugbu",
+    "Lemery",
+    "Calatagan",
+    "Santo Tomas|Sto. Tomas",
+    "Balayan",
+    "Mabini",
+    "Bauan",
+    "Rosario",
+    "Alfonso"
+   ],
+   "R": [
+    "Indang",
+    "Amadeo",
+    "Noveleta",
+    "Ternate",
+    "Maragondon",
+    "General Mariano Alvarez|GMA|Gen. Mariano Alvarez",
+    "Magallanes",
+    "Calaca",
+    "Lian",
+    "Malvar",
+    "Ibaan",
+    "San Juan",
+    "Lobo",
+    "Agoncillo",
+    "Tuy",
+    "Taysan"
+   ],
+   "D": [
+    "Mendez",
+    "Alitagtag",
+    "Laurel",
+    "San Jose",
+    "San Luis",
+    "Talisay"
+   ],
+   "K": [
+    "Mataasnakahoy",
+    "Tingloy",
+    "Santa Teresita|Sta. Teresita",
+    "San Nicolas",
+    "Cuenca",
+    "Balete",
+    "Padre Garcia",
+    "San Pascual",
+    "General Emilio Aguinaldo|Bailen|Gen. Aguinaldo|Gen. Emilio Aguinaldo"
+   ]
+  },
+  "close": {},
+  "src": [
+   "https://en.wikipedia.org/wiki/Cavite",
+   "https://en.wikipedia.org/wiki/Batangas"
+  ]
+ },
+ {
+  "id": "town_laguna_rizal",
+  "diff": 2,
+  "g": "places",
+  "cat": "Town or City in Laguna/Rizal",
+  "q": "Name a town or city in Laguna or Rizal",
+  "hint": "Any municipality or city in Laguna or Rizal province.",
+  "strip": [],
+  "tiers": {
+   "P": [
+    "Calamba",
+    "Antipolo",
+    "Santa Rosa|Sta. Rosa",
+    "Los Baños",
+    "San Pablo",
+    "Pagsanjan",
+    "Cainta",
+    "Taytay"
+   ],
+   "S": [
+    "Biñan",
+    "San Pedro",
+    "Cabuyao",
+    "Paete",
+    "Liliw",
+    "Nagcarlan",
+    "Santa Cruz|Sta. Cruz",
+    "Binangonan",
+    "Angono",
+    "Rodriguez|Montalban",
+    "San Mateo",
+    "Tanay",
+    "Bay",
+    "Pila",
+    "Majayjay",
+    "Morong"
+   ],
+   "R": [
+    "Calauan",
+    "Cavinti",
+    "Famy",
+    "Lumban",
+    "Luisiana",
+    "Mabitac",
+    "Magdalena",
+    "Pakil",
+    "Pangil",
+    "Siniloan",
+    "Victoria",
+    "Baras"
+   ],
+   "D": [
+    "Alaminos",
+    "Rizal",
+    "Santa Maria|Sta. Maria",
+    "Cardona",
+    "Pililla",
+    "Teresa"
+   ],
+   "K": [
+    "Kalayaan",
+    "Jala-Jala"
+   ]
+  },
+  "close": {},
+  "src": [
+   "https://en.wikipedia.org/wiki/Laguna_(province)",
+   "https://en.wikipedia.org/wiki/Rizal_(province)"
+  ]
+ },
+ {
+  "id": "town_bulacan_pampanga",
+  "diff": 2,
+  "g": "places",
+  "cat": "Town or City in Bulacan/Pampanga",
+  "q": "Name a town or city in Bulacan or Pampanga",
+  "hint": "Any municipality or city in Bulacan or Pampanga province.",
+  "strip": [],
+  "tiers": {
+   "P": [
+    "Angeles City",
+    "San Fernando",
+    "Malolos",
+    "Meycauayan",
+    "San Jose del Monte|SJDM",
+    "Mabalacat",
+    "Baliwag|Baliuag"
+   ],
+   "S": [
+    "Marilao",
+    "Bocaue",
+    "Plaridel",
+    "Pulilan",
+    "Guiguinto",
+    "Obando",
+    "Calumpit",
+    "Hagonoy",
+    "Arayat",
+    "Apalit",
+    "Guagua",
+    "Lubao",
+    "Bacolor",
+    "Porac",
+    "Floridablanca",
+    "Candaba",
+    "Santa Maria|Sta. Maria"
+   ],
+   "R": [
+    "Balagtas",
+    "Angat",
+    "Bustos",
+    "Norzagaray",
+    "Pandi",
+    "Paombong",
+    "San Rafael",
+    "San Ildefonso",
+    "San Miguel",
+    "Bulakan",
+    "Magalang",
+    "Macabebe"
+   ],
+   "D": [
+    "Masantol",
+    "Mexico",
+    "Minalin",
+    "San Luis",
+    "San Simon",
+    "Santa Ana|Sta. Ana"
+   ],
+   "K": [
+    "Doña Remedios Trinidad|DRT",
+    "Sasmuan|Sexmoan",
+    "Santa Rita|Sta. Rita",
+    "Santo Tomas|Sto. Tomas"
+   ]
+  },
+  "close": {},
+  "src": [
+   "https://en.wikipedia.org/wiki/Bulacan",
+   "https://en.wikipedia.org/wiki/Pampanga"
+  ]
+ },
+ {
+  "id": "town_ilocos_provinces",
+  "diff": 2,
+  "g": "places",
+  "cat": "Town or City in Ilocos Norte/Sur",
+  "q": "Name a town or city in Ilocos Norte or Ilocos Sur",
+  "hint": "Any municipality or city in Ilocos Norte or Ilocos Sur.",
+  "strip": [],
+  "tiers": {
+   "P": [
+    "Laoag",
+    "Vigan",
+    "Pagudpud",
+    "Paoay",
+    "Batac",
+    "Bangui",
+    "Candon"
+   ],
+   "S": [
+    "Currimao",
+    "Burgos",
+    "Badoc",
+    "Sarrat",
+    "Dingras",
+    "Pasuquin",
+    "Bacarra",
+    "Narvacan",
+    "Santa Maria|Sta. Maria",
+    "Tagudin",
+    "Santa",
+    "Cabugao",
+    "Magsingal",
+    "Sinait",
+    "Bantay",
+    "San Esteban"
+   ],
+   "R": [
+    "Adams",
+    "Banna",
+    "Piddig",
+    "Vintar",
+    "Solsona",
+    "Nueva Era",
+    "Pinili",
+    "San Nicolas",
+    "Santa Cruz|Sta. Cruz",
+    "Santa Lucia|Sta. Lucia",
+    "Santiago",
+    "Cervantes",
+    "Caoayan",
+    "Salcedo",
+    "Santo Domingo|Sto. Domingo",
+    "San Juan",
+    "Suyo"
+   ],
+   "D": [
+    "Alilem",
+    "Galimuyod",
+    "Lidlidda",
+    "Quirino",
+    "San Ildefonso",
+    "San Vicente"
+   ],
+   "K": [
+    "Carasi",
+    "Dumalneg",
+    "Nagbukel",
+    "Sigay",
+    "Sugpon",
+    "Banayoyo",
+    "San Emilio",
+    "Santa Catalina|Sta. Catalina",
+    "Gregorio del Pilar|Concepcion"
+   ]
+  },
+  "close": {
+   "Marcos": "Not accepted here, try another town."
+  },
+  "src": [
+   "https://en.wikipedia.org/wiki/Ilocos_Norte",
+   "https://en.wikipedia.org/wiki/Ilocos_Sur"
+  ]
+ },
+ {
+  "id": "town_albay_cam_sur",
+  "diff": 2,
+  "g": "places",
+  "cat": "Town or City in Albay/Cam Sur",
+  "q": "Name a town or city in Albay or Camarines Sur",
+  "hint": "Any municipality or city in Albay or Camarines Sur.",
+  "strip": [],
+  "tiers": {
+   "P": [
+    "Legazpi",
+    "Naga",
+    "Daraga",
+    "Iriga",
+    "Tabaco",
+    "Ligao",
+    "Camalig"
+   ],
+   "S": [
+    "Pili",
+    "Caramoan",
+    "Guinobatan",
+    "Polangui",
+    "Oas",
+    "Libon",
+    "Tiwi",
+    "Malilipot",
+    "Bula",
+    "Buhi",
+    "Goa",
+    "Tigaon",
+    "Libmanan",
+    "Calabanga",
+    "Sipocot",
+    "Pasacao",
+    "Nabua"
+   ],
+   "R": [
+    "Bacacay",
+    "Jovellar",
+    "Malinao",
+    "Manito",
+    "Pio Duran",
+    "Rapu-Rapu",
+    "Santo Domingo|Sto. Domingo",
+    "Baao",
+    "Balatan",
+    "Bato",
+    "Bombon",
+    "Cabusao",
+    "Camaligan",
+    "Canaman",
+    "Lagonoy",
+    "Magarao",
+    "Milaor"
+   ],
+   "D": [
+    "Minalabac",
+    "Ocampo",
+    "Pamplona",
+    "Ragay",
+    "Sagñay",
+    "Tinambac"
+   ],
+   "K": [
+    "Gainza",
+    "Garchitorena",
+    "Lupi",
+    "Del Gallego",
+    "Presentacion",
+    "Siruma",
+    "San Fernando",
+    "San Jose"
+   ]
+  },
+  "close": {},
+  "src": [
+   "https://en.wikipedia.org/wiki/Albay",
+   "https://en.wikipedia.org/wiki/Camarines_Sur"
+  ]
+ },
+ {
+  "id": "town_quezon_province",
+  "diff": 2,
+  "g": "places",
+  "cat": "Town or City in Quezon Province",
+  "q": "Name a town or city in Quezon province",
+  "hint": "Any municipality or city in Quezon province (not Quezon City), including Lucena.",
+  "strip": [],
+  "tiers": {
+   "P": [
+    "Lucena",
+    "Lucban",
+    "Tayabas",
+    "Sariaya",
+    "Infanta",
+    "Candelaria"
+   ],
+   "S": [
+    "Pagbilao",
+    "Atimonan",
+    "Gumaca",
+    "Mauban",
+    "Tiaong",
+    "Polillo",
+    "Calauag",
+    "Real",
+    "Dolores",
+    "Catanauan",
+    "General Nakar|Gen. Nakar",
+    "Lopez",
+    "Padre Burgos",
+    "Unisan",
+    "Alabat"
+   ],
+   "R": [
+    "Agdangan",
+    "Buenavista",
+    "Burdeos",
+    "General Luna|Gen. Luna",
+    "Guinayangan",
+    "Jomalig",
+    "Macalelon",
+    "Mulanay",
+    "Panukulan",
+    "Patnanungan",
+    "Pitogo",
+    "Sampaloc"
+   ],
+   "D": [
+    "Plaridel",
+    "San Andres",
+    "San Antonio",
+    "San Francisco",
+    "San Narciso",
+    "Tagkawayan"
+   ],
+   "K": [
+    "Perez",
+    "Quezon"
+   ]
+  },
+  "close": {},
+  "src": [
+   "https://en.wikipedia.org/wiki/Quezon"
+  ]
+ },
+ {
+  "id": "town_central_luzon_north",
+  "diff": 3,
+  "g": "places",
+  "cat": "Town in N. Ecija/Tarlac/Zambales",
+  "q": "Name a town in Nueva Ecija, Tarlac or Zambales",
+  "hint": "Any municipality or city in Nueva Ecija, Tarlac or Zambales.",
+  "strip": [],
+  "tiers": {
+   "P": [
+    "Cabanatuan",
+    "Tarlac City",
+    "Olongapo",
+    "Subic",
+    "Capas",
+    "Iba",
+    "Palayan",
+    "Masinloc"
+   ],
+   "S": [
+    "Gapan",
+    "Muñoz|Science City of Munoz",
+    "San Jose",
+    "Talavera",
+    "Guimba",
+    "Bamban",
+    "Concepcion",
+    "Gerona",
+    "Paniqui",
+    "Camiling",
+    "Botolan",
+    "Castillejos",
+    "Candelaria",
+    "San Marcelino",
+    "Santa Cruz|Sta. Cruz",
+    "Pantabangan"
+   ],
+   "R": [
+    "Aliaga",
+    "Cabiao",
+    "Cuyapo",
+    "Jaen",
+    "Peñaranda",
+    "San Isidro",
+    "Zaragoza",
+    "Santa Rosa|Sta. Rosa",
+    "Moncada",
+    "La Paz",
+    "Victoria",
+    "Ramos",
+    "San Manuel",
+    "Anao",
+    "Mayantoc",
+    "Palauig",
+    "San Felipe",
+    "San Narciso",
+    "Cabangan",
+    "General Tinio|Gen. Tinio|Papaya",
+    "Llanera"
+   ],
+   "D": [
+    "Bongabon",
+    "Quezon",
+    "Rizal",
+    "San Antonio",
+    "San Leonardo",
+    "Santo Domingo|Sto. Domingo"
+   ],
+   "K": [
+    "Pura",
+    "Santa Ignacia|Sta. Ignacia",
+    "San Clemente",
+    "Nampicuan",
+    "Lupao",
+    "Laur",
+    "Gabaldon",
+    "Carranglan",
+    "General Mamerto Natividad|Gen. Natividad|Gen. Mamerto Natividad",
+    "Licab",
+    "Talugtug"
+   ]
+  },
+  "close": {},
+  "src": [
+   "https://en.wikipedia.org/wiki/Nueva_Ecija",
+   "https://en.wikipedia.org/wiki/Tarlac",
+   "https://en.wikipedia.org/wiki/Zambales"
+  ]
+ },
+ {
+  "id": "town_palawan_leyte",
+  "diff": 3,
+  "g": "places",
+  "cat": "Town in Palawan or Leyte",
+  "q": "Name a town or city in Palawan or Leyte",
+  "hint": "Any municipality or city in Palawan or Leyte province (Tacloban and Ormoc count).",
+  "strip": [],
+  "tiers": {
+   "P": [
+    "Puerto Princesa|PPC|Puerto",
+    "El Nido",
+    "Coron",
+    "Tacloban",
+    "Ormoc",
+    "Palo"
+   ],
+   "S": [
+    "San Vicente",
+    "Taytay",
+    "Culion",
+    "Busuanga",
+    "Narra",
+    "Baybay",
+    "Carigara",
+    "Tanauan",
+    "Dulag",
+    "Palompon",
+    "Tolosa",
+    "Abuyog",
+    "Hilongos",
+    "Burauen",
+    "Roxas",
+    "Balabac"
+   ],
+   "R": [
+    "Aborlan",
+    "Cuyo",
+    "Brooke's Point|Brookes",
+    "Bataraza",
+    "Kalayaan",
+    "Dumaran",
+    "Quezon",
+    "Rizal",
+    "Alangalang",
+    "Barugo",
+    "Julita",
+    "Jaro",
+    "Kananga",
+    "MacArthur",
+    "Mayorga",
+    "Villaba",
+    "Isabel",
+    "Merida",
+    "Capoocan",
+    "Dagami",
+    "Tunga",
+    "San Miguel",
+    "Santa Fe|Sta. Fe"
+   ],
+   "D": [
+    "Magsaysay",
+    "Albuera",
+    "Babatngon",
+    "Bato",
+    "Calubian",
+    "Hindang",
+    "Javier",
+    "La Paz",
+    "Leyte",
+    "Mahaplag",
+    "Matag-ob",
+    "San Isidro",
+    "Tabango"
+   ],
+   "K": [
+    "Agutaya",
+    "Araceli",
+    "Cagayancillo",
+    "Linapacan",
+    "Sofronio Española|Espanola",
+    "Pastrana",
+    "Tabontabon",
+    "Inopacan",
+    "Matalom"
+   ]
+  },
+  "close": {},
+  "src": [
+   "https://en.wikipedia.org/wiki/Palawan",
+   "https://en.wikipedia.org/wiki/Leyte_(province)"
+  ]
+ }
+]

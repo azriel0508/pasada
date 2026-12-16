@@ -1,0 +1,999 @@
+[
+ {
+  "id": "pancit_noodle_variety",
+  "diff": 1,
+  "g": "food",
+  "cat": "Pancit Varieties",
+  "q": "Name a pancit (Filipino noodle dish) variety",
+  "hint": "Any named pancit or Filipino noodle dish, by noodle type or regional style.",
+  "strip": [
+   "pancit",
+   "pansit"
+  ],
+  "tiers": {
+   "P": [
+    "Pancit Canton|Canton|Pansit Kanton",
+    "Pancit Bihon|Bihon|Bihon Guisado",
+    "Pancit Palabok|Palabok",
+    "Pancit Malabon|Malabon",
+    "Sotanghon|Pancit Sotanghon"
+   ],
+   "S": [
+    "Pancit Habhab|Habhab|Hab-hab",
+    "Lomi|Pancit Lomi|Batangas Lomi",
+    "Mami|Pancit Mami",
+    "Pancit Miki|Miki",
+    "Pancit Molo|Molo",
+    "Pancit Luglug|Luglug|Luglog",
+    "Pancit Batil Patong|Batil Patong|Pancit Tuguegarao",
+    "Pancit Chami|Chami",
+    "Batchoy|La Paz Batchoy",
+    "Miki-Bihon|Bihon-Miki",
+    "Pancit Cabagan|Cabagan"
+   ],
+   "R": [
+    "Pancit Kinalas|Kinalas",
+    "Pancit Bato",
+    "Pancit Buko|Buko Pancit",
+    "Pancit Choca|Pancit Pusit|Choca",
+    "Pancit Estacion|Estacion",
+    "Pancit Bam-i|Bam-i|Bami|Pancit Bisaya",
+    "Pancit Odong|Odong",
+    "Pancit Puti",
+    "Pancit Langlang|Langlang",
+    "Pancit Olongapo"
+   ],
+   "D": [
+    "Pancit Lanu|Lanu",
+    "Pancit Alanganin|Alanganin",
+    "Pancit Morong|Morong",
+    "Pancit Kilawin",
+    "Pancit Mayaman|Mayaman",
+    "Pansit Sinanta|Sinanta",
+    "Pancit Labong",
+    "Pancit Pula|Pula",
+    "Pancit Lukot|Lukot"
+   ],
+   "K": [
+    "Hi-bol|Hibol",
+    "Pancit Lusay|Lusay",
+    "Seaweed Pancit|Pancit Guso",
+    "Miki Villasis",
+    "Maki Mi|Maki-Mi",
+    "Pancit Papaya",
+    "Pancit ng Bukid"
+   ]
+  },
+  "close": {
+   "Spaghetti|Filipino Spaghetti": "Pinoy spaghetti is pasta, not a pancit.",
+   "Sopas": "Sopas is a macaroni soup, not a pancit."
+  },
+  "src": [
+   "https://en.wikipedia.org/wiki/Pancit"
+  ]
+ },
+ {
+  "id": "north_luzon_dish",
+  "diff": 2,
+  "g": "food",
+  "cat": "Northern Luzon Dishes",
+  "q": "Name a dish or delicacy from Northern Luzon",
+  "hint": "Food tied to Ilocos, Pangasinan, Cagayan Valley or the Cordillera, such as Ilocano and Igorot cooking.",
+  "tiers": {
+   "P": [
+    "Pinakbet|Pakbet",
+    "Bagnet",
+    "Vigan Longganisa|Longganisang Vigan|Longganisa",
+    "Ilocos Empanada|Vigan Empanada|Batac Empanada|Empanada",
+    "Dinengdeng|Inabraw"
+   ],
+   "S": [
+    "Poqui-poqui|Puqui-puqui|Pokpoki",
+    "Dinakdakan",
+    "Igado",
+    "Papaitan|Pinapaitan|Pinaitan",
+    "Sukang Iloko|Sukang Iloco|Iloko Vinegar",
+    "Bagoong Isda|Bugguong|Bagoong Monamon",
+    "Basi",
+    "Chichacorn|Cornick|Kornik|Chichakorn",
+    "Vigan Okoy|Okoy|Ukoy",
+    "Kilawen|Kilawin",
+    "Tapey|Tapuy"
+   ],
+   "R": [
+    "Sinanglao|Sinanglaw",
+    "Warek-warek",
+    "Insarabasab",
+    "Tupig",
+    "Royal Bibingka",
+    "Patupat|Sinambong",
+    "Abuos|Ant Eggs",
+    "Jumping Salad",
+    "Lauya|Lauyang Baboy",
+    "Pigar-pigar|Pigar Pigar",
+    "Pinikpikan",
+    "Etag|Itag",
+    "Calasiao Puto|Puto Calasiao",
+    "Pancit Batil Patong|Batil Patong"
+   ],
+   "D": [
+    "Linapet",
+    "Tinubong",
+    "Kinilnat",
+    "Dudol",
+    "Kankanan",
+    "Kiniing",
+    "Pinuneg|Pinuneg"
+   ],
+   "K": [
+    "Hi-bol|Hibol",
+    "Pancit Lusay|Lusay",
+    "Binubudan"
+   ]
+  },
+  "close": {
+   "Sisig": "Sisig is Kapampangan; Ilocos has the similar dinakdakan and warek-warek."
+  },
+  "src": [
+   "https://en.wikipedia.org/wiki/Philippine_cuisine",
+   "https://en.wikipedia.org/wiki/Pancit",
+   "https://en.wikipedia.org/wiki/Ilocano_cuisine"
+  ],
+  "strip": []
+ },
+ {
+  "id": "visayas_dish_delicacy",
+  "diff": 2,
+  "g": "food",
+  "cat": "Visayan Dishes",
+  "q": "Name a dish or delicacy from the Visayas",
+  "hint": "Food strongly tied to a Visayan province or city (Cebu, Iloilo, Negros, Bohol, Leyte, Samar, Capiz, Aklan...).",
+  "tiers": {
+   "P": [
+    "Cebu Lechon|Lechon|Lechon Cebu",
+    "Chicken Inasal|Inasal",
+    "La Paz Batchoy|Batchoy",
+    "Piaya",
+    "Dried Mangoes|Dried Mango",
+    "Otap|Utap",
+    "Pancit Molo|Molo"
+   ],
+   "S": [
+    "Puso|Hanging Rice",
+    "Danggit",
+    "Calamay|Kalamay|Bohol Kalamay",
+    "Peanut Kisses",
+    "Napoleones|Napoleon",
+    "Kinilaw",
+    "Humba",
+    "Chorizo de Cebu|Cebu Chorizo",
+    "Sutukil",
+    "Moron|Suman Moron",
+    "Binagol",
+    "Ngohiong|Ngo Hiong",
+    "Tuslob Buwa",
+    "Barquillos",
+    "Biscocho|Biskotso",
+    "Puto Maya",
+    "Sikwate|Tsokolate"
+   ],
+   "R": [
+    "Larang|Linarang",
+    "Siomai sa Tisa|Tisa Siomai",
+    "Ginabot",
+    "Balbacua|Balbakwa",
+    "Torta|Torta Mamon",
+    "Masareal",
+    "Rosquillos",
+    "Pinasugbo",
+    "KBL|Kadyos Baboy Langka|Kadios Baboy Langka",
+    "Laswa",
+    "Bam-i|Pancit Bam-i",
+    "Sinamak",
+    "Kansi",
+    "Utan Bisaya",
+    "Lumpia Ubod|Lumpiang Ubod",
+    "Carcar Chicharon|Chicharon Carcar",
+    "Broas",
+    "Binangkal"
+   ],
+   "D": [
+    "Budbud",
+    "Inubarang Manok|Inubaran",
+    "Binakol",
+    "Ibos",
+    "Dulce Gatas",
+    "Bandi",
+    "Pintos",
+    "Puto Manapla",
+    "KMU|Kadyos Manok Ubad"
+   ],
+   "K": [
+    "Linat-an|Linaga",
+    "Tinuom|Tinuom na Manok",
+    "Pasencia",
+    "Diwal",
+    "Law-uy|Lawuy"
+   ]
+  },
+  "src": [
+   "https://en.wikipedia.org/wiki/Philippine_cuisine",
+   "https://en.wikipedia.org/wiki/List_of_Philippine_dishes"
+  ],
+  "strip": [],
+  "close": {}
+ },
+ {
+  "id": "mindanao_moro_dish",
+  "diff": 3,
+  "g": "food",
+  "cat": "Mindanao & Moro Dishes",
+  "q": "Name a dish or delicacy from Mindanao or Sulu",
+  "hint": "Food tied to Mindanao, Sulu or Tawi-Tawi, including Maranao, Maguindanaon, Tausug and Zamboanga cooking.",
+  "tiers": {
+   "P": [
+    "Pastil",
+    "Satti",
+    "Curacha|Curacha Alavar",
+    "Knickerbocker",
+    "Tiyula Itum|Tiula Itum|Tyula Itum"
+   ],
+   "S": [
+    "Piyanggang Manok|Pyanggang|Piyanggang",
+    "Palapa",
+    "Sinuglaw",
+    "Tuna Panga|Panga ng Tuna",
+    "Pastel de Camiguin|Pastel|Vjandep",
+    "Durian Candy|Durian Pastillas",
+    "Rendang|Randang|Beef Rendang",
+    "Dodol|Dudol",
+    "Kinilaw na Tuna|Tuna Kinilaw"
+   ],
+   "R": [
+    "Panyalam",
+    "Lokot-lokot|Jaa",
+    "Piaparan",
+    "Tamal|Tamales Zamboanga",
+    "Biryani|Biryanih",
+    "Tapay",
+    "Daral",
+    "Adobo Manuk|Adubu Manuk",
+    "Tiyula Ista|Tiula Ista",
+    "Paksiw Tausug|Paksiyu",
+    "Daral",
+    "Tuna Sisig",
+    "Grilled Tuna Belly|Tuna Belly",
+    "Durian Ice Cream"
+   ],
+   "D": [
+    "Piyassak|Piassak",
+    "Piyalam",
+    "Kaliya|Kalliya|Kalia",
+    "Siyagul",
+    "Suwan-suwan|Suwansuwan",
+    "Giyataan|Giyatan",
+    "Siyanglag",
+    "Pitis|Pitis Tausug",
+    "Putli Mandi"
+   ],
+   "K": [
+    "Biyanban",
+    "Piyutu|Piyuto",
+    "Durul"
+   ]
+  },
+  "src": [
+   "http://alltausug.blogspot.com/2009/12/tausug-food_07.html",
+   "https://en.wikipedia.org/wiki/Panyalam",
+   "https://en.wikipedia.org/wiki/Lokot-lokot"
+  ],
+  "strip": [],
+  "close": {}
+ },
+ {
+  "id": "filipino_soup_sabaw",
+  "diff": 1,
+  "g": "food",
+  "cat": "Filipino Soups",
+  "q": "Name a Filipino soup or sabaw dish",
+  "hint": "Any Filipino dish eaten mainly as a soup or with a lot of broth (sabaw), including noodle soups and lugaw.",
+  "strip": [
+   "soup"
+  ],
+  "tiers": {
+   "P": [
+    "Sinigang",
+    "Tinola|Tinolang Manok",
+    "Bulalo",
+    "Nilaga|Nilagang Baka|Nilagang Baboy",
+    "Sopas",
+    "Arroz Caldo|Aroskaldo",
+    "Batchoy|La Paz Batchoy"
+   ],
+   "S": [
+    "Goto",
+    "Lugaw",
+    "Mami",
+    "Pancit Molo|Molo",
+    "Pares|Beef Pares",
+    "Lomi",
+    "Papaitan",
+    "Misua|Miswa|Misua with Patola",
+    "Sotanghon Soup|Chicken Sotanghon|Sotanghon",
+    "Monggo Soup|Ginisang Monggo|Munggo",
+    "Halaan Soup|Sinabawang Halaan|Clam Soup",
+    "Bulanglang|Bulanglang Kapampangan"
+   ],
+   "R": [
+    "Sinampalukang Manok|Sinampalukan",
+    "Binakol",
+    "Kansi",
+    "Sinanglao|Sinanglaw",
+    "Pochero|Puchero",
+    "Lauya",
+    "Kinalas",
+    "Utan Bisaya",
+    "Laswa",
+    "Tinolang Isda",
+    "Pesa|Pesang Isda",
+    "Corned Beef Soup|Sinabawang Corned Beef"
+   ],
+   "D": [
+    "Larang|Linarang",
+    "Tiyula Itum|Tiula Itum",
+    "Suam na Mais|Sinuam na Mais|Suam",
+    "Halang-halang|Halang Halang",
+    "Tinolang Tahong|Tahong Soup",
+    "Sinigang na Baboy sa Sampalok|Sinigang na Baboy"
+   ],
+   "K": [
+    "Law-uy|Lawuy",
+    "Linat-an|Linaga",
+    "Soup No. 5|Soup Number 5|Soup Number Five"
+   ]
+  },
+  "close": {
+   "Kare-kare": "Kare-kare is a thick peanut stew, not a soup.",
+   "Dinuguan": "Dinuguan is a blood stew, not a soup."
+  },
+  "src": [
+   "https://en.wikipedia.org/wiki/List_of_Philippine_dishes",
+   "https://en.wikipedia.org/wiki/Philippine_cuisine"
+  ]
+ },
+ {
+  "id": "panaderia_bread_pastry",
+  "diff": 1,
+  "g": "food",
+  "cat": "Panaderia Bread & Pastry",
+  "q": "Name a bread or pastry sold in a Filipino bakery",
+  "hint": "Any bread, bun, cake or baked pastry found in a Filipino panaderia.",
+  "tiers": {
+   "P": [
+    "Pandesal|Pan de Sal",
+    "Ensaymada|Ensaimada",
+    "Spanish Bread",
+    "Monay|Pan de Monay",
+    "Pan de Coco",
+    "Hopia",
+    "Cheese Bread|Pan de Keso",
+    "Mamon"
+   ],
+   "S": [
+    "Egg Pie",
+    "Buko Pie",
+    "Kababayan",
+    "Pan de Regla",
+    "Pianono",
+    "Silvanas",
+    "Brazo de Mercedes",
+    "Cheese Roll",
+    "Ube Cheese Pandesal|Ube Pandesal",
+    "Pan de Leche",
+    "Putok|Pan de Putok",
+    "Tasty Bread|Loaf Bread|Sliced Bread",
+    "Pandelimon|Pan de Limon",
+    "Lengua de Gato",
+    "Banana Bread",
+    "Sans Rival",
+    "Yema Cake",
+    "Donut|Doughnut",
+    "Hopia Ube|Ube Hopia",
+    "Hopia Monggo|Monggo Hopia",
+    "Star Bread"
+   ],
+   "R": [
+    "Pastel de Camiguin|Pastel",
+    "Taisan",
+    "Pandesal Pugon|Pugon Pandesal",
+    "Hopia Baboy|Baboy Hopia",
+    "Mocha Roll",
+    "Choco Roll",
+    "Cassava Cake",
+    "Napoleones|Napoleon",
+    "Ube Cheese Roll",
+    "Pan de Siosa|Siosa",
+    "Pinagong",
+    "Otap"
+   ],
+   "D": [
+    "Binangkal",
+    "Bicho-bicho|Bicho Bicho",
+    "Barquillos|Barquillo",
+    "Mamon Tostado|Tostado",
+    "Biscocho|Biskotso",
+    "Rosquillos"
+   ],
+   "K": [
+    "Galletas de Pan de San Nicolas|San Nicolas Cookies|Pan de San Nicolas",
+    "Pan de Bonete|Bonete"
+   ]
+  },
+  "src": [
+   "https://en.wikipedia.org/wiki/Pandesal",
+   "https://en.wikipedia.org/wiki/List_of_Philippine_dishes",
+   "https://en.wikipedia.org/wiki/Philippine_cuisine"
+  ],
+  "strip": [],
+  "close": {}
+ },
+ {
+  "id": "pulutan_food",
+  "diff": 1,
+  "g": "food",
+  "cat": "Pulutan (Drinking Food)",
+  "q": "Name a Filipino pulutan (food eaten while drinking)",
+  "hint": "Any dish or snack commonly served as pulutan with beer or spirits.",
+  "tiers": {
+   "P": [
+    "Sisig",
+    "Chicharon|Chicharon Baboy",
+    "Tokwa't Baboy|Tokwa at Baboy|Tokwat Baboy",
+    "Lechon Kawali",
+    "Crispy Pata",
+    "Kilawin|Kinilaw",
+    "Peanuts|Mani"
+   ],
+   "S": [
+    "Calamares",
+    "Chicharon Bulaklak",
+    "Isaw",
+    "Barbecue|Pork Barbecue|Inihaw",
+    "Dinakdakan",
+    "Bopis",
+    "Papaitan",
+    "Balut",
+    "Inihaw na Liempo|Liempo",
+    "Gambas",
+    "Chicken Wings",
+    "Fried Chicken Skin|Chicken Skin",
+    "Tuna Panga|Panga ng Tuna",
+    "Kwek-kwek|Kwek Kwek|Tokneneng",
+    "Fish Crackers|Kropek",
+    "Adidas|Chicken Feet",
+    "Betamax",
+    "Dynamite|Dynamite Lumpia",
+    "Lumpiang Shanghai|Lumpia",
+    "Fishball|Fish Ball",
+    "Tenga ng Baboy|Tenga",
+    "Sizzling Tofu|Sizzling Tokwa",
+    "Corn Nuts|Cornick|Chichacorn"
+   ],
+   "R": [
+    "Ginataang Kuhol|Kuhol",
+    "Bagnet",
+    "Chicharong Bituka",
+    "Camaron Rebosado|Rebosado",
+    "Dried Squid|Pusit|Tuyong Pusit",
+    "Danggit",
+    "Tinapa",
+    "Nilagang Mani|Boiled Peanuts",
+    "Sinuglaw",
+    "Warek-warek",
+    "Sizzling Hotdog",
+    "Kikiam",
+    "Sizzling Pusit",
+    "Buffalo Wings",
+    "Ukoy|Okoy",
+    "Escabeche"
+   ],
+   "D": [
+    "Kilawing Kambing|Kilawin Kambing",
+    "Kalderetang Kambing|Kambing",
+    "Betute|Betute Tugak",
+    "Sizzling Pusit"
+   ],
+   "K": [
+    "Soup No. 5|Soup Number 5|Soup Number Five",
+    "Pritong Palaka|Palaka"
+   ]
+  },
+  "close": {
+   "Pizza": "Not typical pulutan.",
+   "Chips": "Too generic."
+  },
+  "src": [
+   "https://en.wikipedia.org/wiki/Pulutan",
+   "https://en.wikipedia.org/wiki/List_of_Philippine_dishes"
+  ],
+  "strip": []
+ },
+ {
+  "id": "bahay_kubo_vegetable",
+  "diff": 1,
+  "g": "food",
+  "cat": "Filipino Vegetables",
+  "q": "Name a vegetable used in Filipino cooking",
+  "hint": "Any vegetable or leafy green commonly cooked in Filipino dishes, including those in the Bahay Kubo song.",
+  "tiers": {
+   "P": [
+    "Kangkong|Water Spinach",
+    "Talong|Eggplant",
+    "Ampalaya|Bitter Melon|Bitter Gourd",
+    "Kalabasa|Squash|Pumpkin",
+    "Sitaw|String Beans",
+    "Okra",
+    "Malunggay|Moringa",
+    "Kamatis|Tomato",
+    "Sibuyas|Onion",
+    "Bawang|Garlic",
+    "Repolyo|Cabbage",
+    "Pechay|Bok Choy|Petsay"
+   ],
+   "S": [
+    "Upo|Bottle Gourd",
+    "Patola|Sponge Gourd|Luffa",
+    "Singkamas|Jicama|Turnip",
+    "Labanos|Radish",
+    "Mustasa|Mustard Greens",
+    "Luya|Ginger",
+    "Mani|Peanut|Peanuts",
+    "Sigarilyas|Winged Bean",
+    "Bataw|Hyacinth Bean",
+    "Patani|Lima Bean",
+    "Kundol|Winter Melon|Wax Gourd",
+    "Linga|Sesame",
+    "Kamote|Sweet Potato",
+    "Gabi|Taro",
+    "Carrots|Karot",
+    "Patatas|Potato",
+    "Togue|Bean Sprouts|Mung Bean Sprouts",
+    "Puso ng Saging|Banana Blossom|Banana Heart",
+    "Sili|Chili|Siling Haba",
+    "Pipino|Cucumber",
+    "Saluyot|Jute Leaves|Jute Mallow",
+    "Alugbati|Malabar Spinach|Alukbati",
+    "Cauliflower",
+    "Broccoli",
+    "Lettuce|Litsugas",
+    "Dahon ng Sili|Chili Leaves|Sili Leaves",
+    "Talbos ng Kamote|Kamote Tops|Camote Tops",
+    "Baguio Beans|Green Beans|Habichuelas",
+    "Sayote|Chayote"
+   ],
+   "R": [
+    "Labong|Bamboo Shoots",
+    "Pako|Fiddlehead Fern|Fern",
+    "Ubod|Heart of Palm|Palm Heart",
+    "Langka Hilaw|Young Jackfruit|Nangka",
+    "Kamoteng Kahoy|Cassava",
+    "Ube|Purple Yam",
+    "Celery|Kintsay",
+    "Sitsaro|Snow Peas|Peas",
+    "Monggo|Mung Beans",
+    "Kinchay|Chinese Celery",
+    "Dahon ng Gabi|Gabi Leaves|Taro Leaves",
+    "Leeks",
+    "Siling Labuyo|Labuyo|Bird's Eye Chili",
+    "Sibuyas Dahon|Spring Onions|Scallions|Green Onions",
+    "Bell Pepper",
+    "Corn|Mais|Sweet Corn",
+    "Dahon ng Malunggay|Malunggay Leaves",
+    "Tanglad|Lemongrass"
+   ],
+   "D": [
+    "Kulitis|Spiny Amaranth",
+    "Katuray|Sesbania Flower",
+    "Dahon ng Ampalaya|Ampalaya Leaves|Ampalaya Tops",
+    "Talbos ng Sayote|Sayote Tops",
+    "Bulaklak ng Kalabasa|Squash Blossoms|Squash Flowers",
+    "Batwan",
+    "Kadyos|Pigeon Peas"
+   ],
+   "K": [
+    "Pako Salad|Ensaladang Pako",
+    "Cassava Leaves|Dahon ng Kamoteng Kahoy"
+   ]
+  },
+  "src": [
+   "https://en.wikipedia.org/wiki/Bahay_Kubo",
+   "https://en.wikipedia.org/wiki/Philippine_cuisine"
+  ],
+  "strip": [],
+  "close": {}
+ },
+ {
+  "id": "pinoy_fish_seafood_name",
+  "diff": 1,
+  "g": "nature",
+  "cat": "Fish & Seafood (Local Names)",
+  "q": "Name a fish or seafood known by its Filipino name",
+  "hint": "Any fish, shellfish or sea creature sold in Philippine markets, by its Filipino or common local name.",
+  "tiers": {
+   "P": [
+    "Bangus|Milkfish",
+    "Tilapia",
+    "Galunggong|Round Scad",
+    "Tamban|Sardinas|Sardines",
+    "Dilis|Anchovies",
+    "Hipon|Shrimp",
+    "Pusit|Squid",
+    "Tuna",
+    "Alimasag|Blue Crab|Crab"
+   ],
+   "S": [
+    "Lapu-lapu|Grouper",
+    "Maya-maya|Red Snapper|Snapper",
+    "Dalagang Bukid|Fusilier",
+    "Talaba|Oyster",
+    "Tahong|Mussels",
+    "Halaan|Clams",
+    "Alimango|Mud Crab",
+    "Hito|Catfish",
+    "Dalag|Mudfish",
+    "Bisugo|Threadfin Bream",
+    "Pampano|Pompano",
+    "Tanigue|Spanish Mackerel",
+    "Alamang|Krill",
+    "Tulingan|Bullet Tuna",
+    "Sugpo|Tiger Prawn|Prawn",
+    "Pugita|Octopus",
+    "Danggit|Rabbitfish",
+    "Ayungin|Silver Perch",
+    "Dulong|Silverfish",
+    "Sapsap|Ponyfish",
+    "Lobster|Ulang",
+    "Pating|Shark",
+    "Igat|Eel"
+   ],
+   "R": [
+    "Hasa-hasa|Short Mackerel",
+    "Talakitok|Trevally",
+    "Molmol|Parrotfish",
+    "Biya|Goby",
+    "Banak|Mullet",
+    "Kitang|Spadefish",
+    "Kanduli",
+    "Tambakol|Yellowfin Tuna",
+    "Dorado|Mahi-mahi",
+    "Alumahan|Indian Mackerel",
+    "Kabibe|Clam Shell",
+    "Tulya|Freshwater Clam",
+    "Talangka|Small Crab",
+    "Kuhol|Apple Snail",
+    "Apahap|Barramundi|Sea Bass",
+    "Pagi|Stingray|Ray",
+    "Dikya|Jellyfish",
+    "Karpa|Carp",
+    "Bangsi|Flying Fish",
+    "Salay-salay|Yellowstripe Scad"
+   ],
+   "D": [
+    "Tamarong|Bigeye Scad",
+    "Maliputo|Bluefin Trevally",
+    "Tawilis|Freshwater Sardine",
+    "Kasag",
+    "Kapis|Windowpane Oyster|Capiz Shell",
+    "Buan-buan|Ladyfish",
+    "Suahe|Suwahe",
+    "Tamilok|Shipworm"
+   ],
+   "K": [
+    "Sinarapan|Tabios",
+    "Butanding|Whale Shark",
+    "Lato|Sea Grapes"
+   ]
+  },
+  "src": [
+   "https://en.wikipedia.org/wiki/Philippine_cuisine",
+   "https://en.wikipedia.org/wiki/Tawilis",
+   "https://en.wikipedia.org/wiki/Sinarapan"
+  ],
+  "strip": [],
+  "close": {
+   "Salmon": "Not a Philippine local fish (imported).",
+   "Nemo|Clownfish": "Not a food fish."
+  }
+ },
+ {
+  "id": "ginataan_coconut_milk_dish",
+  "diff": 2,
+  "g": "food",
+  "cat": "Ginataan Dishes",
+  "q": "Name a Filipino dish cooked in coconut milk (gata)",
+  "hint": "Any savory or sweet ginataan dish, including 'Ginataang ___' dishes.",
+  "tiers": {
+   "P": [
+    "Laing",
+    "Bicol Express",
+    "Ginataang Kalabasa|Ginataang Kalabasa at Sitaw",
+    "Ginataang Manok",
+    "Ginataang Hipon",
+    "Ginataang Bilo-bilo|Bilo-bilo|Ginataang Bilo Bilo",
+    "Ginataang Langka|Ginataang Nangka",
+    "Ginataang Halo-halo|Binignit"
+   ],
+   "S": [
+    "Ginataang Gulay",
+    "Ginataang Mais",
+    "Ginataang Alimango|Ginataang Alimasag|Ginataang Crab",
+    "Ginataang Isda",
+    "Ginataang Kuhol",
+    "Ginataang Labong",
+    "Ginataang Ampalaya",
+    "Ginataang Puso ng Saging",
+    "Ginataang Ubod",
+    "Ginataang Upo",
+    "Ginataang Saba|Ginataang Saging",
+    "Ginataang Munggo|Ginataang Monggo",
+    "Adobo sa Gata",
+    "Kaldereta sa Gata|Kalderetang Gata",
+    "Pininyahang Manok",
+    "Pininyahang Hipon",
+    "Dinuguan sa Gata|Tinutungang Dinuguan",
+    "Cassava Cake",
+    "Maja Blanca",
+    "Biko",
+    "Sinilihan"
+   ],
+   "R": [
+    "Ginataang Talangka",
+    "Ginataang Baka",
+    "Ginataang Curacha",
+    "Ginataang Pinakbet",
+    "Menudo sa Gata",
+    "Afritada sa Gata",
+    "Binagoongan sa Gata",
+    "Adobong Pusit sa Gata",
+    "Gising-gising",
+    "Sinanglay",
+    "Sinantolan",
+    "Tinumok",
+    "Piaparan",
+    "Beef Kulma|Kulma",
+    "Ginisang Munggo sa Gata",
+    "Kinilaw sa Gata",
+    "Bibingkang Malagkit",
+    "Inubarang Manok",
+    "Linarang",
+    "Lawot-lawot",
+    "Sapin-sapin",
+    "Pichi-pichi sa Gata"
+   ],
+   "D": [
+    "Ginataang Kuray",
+    "Ginataang Lupo",
+    "Ginataang Tatus",
+    "Ginataang Tuyom",
+    "Junay",
+    "Kulawo",
+    "Oko-oko",
+    "Sorol",
+    "Sarsa na Uyang",
+    "Tinumtuman",
+    "Sinina",
+    "Biniton"
+   ],
+   "K": [
+    "Linigil a Manok|Linigil",
+    "Pennato de Uno",
+    "Salukara"
+   ]
+  },
+  "src": [
+   "https://en.wikipedia.org/wiki/Ginataan"
+  ],
+  "strip": [
+   "ginataang",
+   "ginataan",
+   "sa",
+   "gata"
+  ],
+  "close": {}
+ },
+ {
+  "id": "pinoy_ice_cream_flavor",
+  "diff": 1,
+  "g": "food",
+  "cat": "Pinoy Ice Cream Flavors",
+  "q": "Name a Filipino-style ice cream flavor",
+  "hint": "Flavors found in Philippine sorbetes, dirty ice cream or local ice cream brands.",
+  "strip": [
+   "ice",
+   "cream",
+   "sorbetes"
+  ],
+  "tiers": {
+   "P": [
+    "Ube|Purple Yam",
+    "Mango|Mangga",
+    "Cheese|Keso|Queso",
+    "Chocolate|Tsokolate",
+    "Vanilla",
+    "Strawberry",
+    "Buko|Coconut",
+    "Cookies and Cream|Cookies n Cream"
+   ],
+   "S": [
+    "Langka|Jackfruit",
+    "Macapuno",
+    "Mais|Corn",
+    "Avocado|Abukado",
+    "Buko Pandan",
+    "Pinipig",
+    "Rocky Road",
+    "Mocha",
+    "Coffee|Kape",
+    "Cantaloupe|Melon",
+    "Mantecado|Butter",
+    "Pistachio",
+    "Dirty Ice Cream|Sorbetes",
+    "Mango Graham",
+    "Durian",
+    "Pandan",
+    "Halo-halo|Halo Halo",
+    "Double Dutch",
+    "Mint Chocolate|Mint Chip",
+    "Bubble Gum",
+    "Peanut Butter",
+    "Caramel",
+    "Calamansi",
+    "Leche Flan|Flan",
+    "Dulce de Leche",
+    "Sapin-sapin",
+    "Champorado"
+   ],
+   "R": [
+    "Bibingka",
+    "Pastillas",
+    "Cookie Dough",
+    "Tablea",
+    "Queso Real|Quezo Real",
+    "Sili|Siling Labuyo",
+    "Ube Macapuno",
+    "Green Mango|Mangga Hilaw",
+    "Mango Float",
+    "Tiramisu",
+    "Guyabano|Soursop",
+    "Sampaloc|Tamarind",
+    "Kesong Puti",
+    "Pili Nut|Pili",
+    "Puto Bumbong",
+    "Ensaymada",
+    "Piaya",
+    "Black Sesame|Sesame",
+    "Taho|Frozen Taho",
+    "Kamote Q|Camote Q",
+    "Mango Ube"
+   ],
+   "D": [
+    "Laing",
+    "Bicol Express",
+    "Mangga't Suman|Mango and Suman|Mango Suman",
+    "Green Mango with Bagoong|Mangga't Bagoong|Bagoong",
+    "Tibok-tibok",
+    "Quezo de Bola|Queso de Bola",
+    "Champorado at Dilis",
+    "Salted Egg|Salted Egg Yolk"
+   ],
+   "K": [
+    "Bulalo",
+    "Nangkasuy|Langka at Suman",
+    "Roasted Forbidden Rice|Forbidden Rice"
+   ]
+  },
+  "src": [
+   "https://en.wikipedia.org/wiki/Sorbetes",
+   "https://www.spot.ph/eatdrink/the-latest-eat-drink/63151/10-filipino-ice-cream-flavors"
+  ],
+  "close": {}
+ },
+ {
+  "id": "pasalubong_food",
+  "diff": 1,
+  "g": "food",
+  "cat": "Pasalubong Food",
+  "q": "Name a food people bring home as pasalubong",
+  "hint": "Any packaged food or delicacy famously bought as a pasalubong gift from a Philippine destination.",
+  "tiers": {
+   "P": [
+    "Dried Mangoes|Dried Mango",
+    "Pastillas|Pastillas de Leche",
+    "Polvoron",
+    "Ube Halaya|Ube Jam",
+    "Piaya",
+    "Otap",
+    "Pili Nuts|Pili",
+    "Banana Chips|Saging Chips",
+    "Barako Coffee|Kapeng Barako"
+   ],
+   "S": [
+    "Buko Pie",
+    "Yema",
+    "Calamay|Kalamay",
+    "Peanut Kisses",
+    "Danggit|Dried Danggit",
+    "Tinapa",
+    "Tuyo|Dried Fish",
+    "Pinasugbo",
+    "Chicharon",
+    "Espasol",
+    "Turrones de Casuy|Turron",
+    "Ensaymada",
+    "Sans Rival",
+    "Silvanas",
+    "Lengua de Gato",
+    "Empanada|Vigan Empanada",
+    "Longganisa|Vigan Longganisa",
+    "Bagnet",
+    "Chichacorn|Cornick",
+    "Tupig",
+    "Bibingka",
+    "Barquillos",
+    "Salabat|Ginger Tea",
+    "Suman",
+    "Salted Egg|Itlog na Maalat",
+    "Biscocho",
+    "Binagol",
+    "Bagoong|Bagoong Balayan",
+    "Sukang Iloko|Vigan Vinegar",
+    "Napoleones|Napoleon",
+    "Durian Candy",
+    "Pili Tart"
+   ],
+   "R": [
+    "Pastel de Camiguin|Camiguin Pastel",
+    "Masareal",
+    "Moron|Suman Moron",
+    "Sinamak|Spiced Vinegar",
+    "Pinakurat|Pinakurat Vinegar",
+    "Kesong Puti|White Cheese",
+    "Carabao Milk Candy|Carabao Candies",
+    "Tamarind Candy|Sampaloc Candy",
+    "Pineapple Tart",
+    "Bukayo",
+    "Pili Brittle|Pili Nut Brittle",
+    "Coco Jam|Coconut Jam",
+    "Kamote Chips|Camote Chips",
+    "Ginger Candy|Luya Candy",
+    "Rosquillos",
+    "Broas",
+    "Basi",
+    "Lambanog",
+    "Guapple Jam|Guava Jam",
+    "Cashew Nuts|Kasuy",
+    "Dried Squid|Dried Pusit",
+    "Boneless Bangus|Bangus Belly",
+    "Tablea de Cacao"
+   ],
+   "D": [
+    "Binaki",
+    "Ibos",
+    "Piaya Ube",
+    "Pinipig",
+    "Dried Sea Cucumber|Balatan",
+    "Buko Halaya"
+   ],
+   "K": [
+    "Tapuy",
+    "Alamid Coffee|Civet Coffee|Kapeng Alamid"
+   ]
+  },
+  "src": [
+   "https://www.spot.ph/eatdrink",
+   "https://en.wikipedia.org/wiki/Philippine_cuisine"
+  ],
+  "strip": [],
+  "close": {}
+ }
+]

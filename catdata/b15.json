@@ -1,0 +1,989 @@
+[
+{
+"id": "lrt_mrt_station",
+"diff": 1,
+"g": "places",
+"cat": "LRT/MRT stations",
+"q": "Name an LRT-1, LRT-2 or MRT-3 station",
+"hint": "Any station on LRT-1, LRT-2 or MRT-3 (Metro Manila's three rail lines).",
+"strip": [
+"station"
+],
+"tiers": {
+"P": [
+"Cubao|Araneta Center-Cubao|Araneta Center Cubao",
+"Baclaran",
+"Recto",
+"Taft Avenue|Taft|Taft Ave",
+"Ayala",
+"Monumento",
+"Ortigas",
+"North Avenue|North Ave",
+"Shaw Boulevard|Shaw"
+],
+"S": [
+"Quezon Avenue|Quezon Ave",
+"Santolan|Santolan-Annapolis|Annapolis",
+"Katipunan",
+"Anonas",
+"Legarda",
+"Gilmore",
+"Antipolo",
+"Magallanes",
+"Buendia",
+"Guadalupe",
+"Boni",
+"GMA Kamuning|Kamuning",
+"Balintawak",
+"Blumentritt",
+"Vito Cruz",
+"Pedro Gil"
+],
+"R": [
+"Pureza",
+"Marikina-Pasig|Marikina Pasig|Marikina",
+"United Nations|UN Avenue|UN",
+"Fernando Poe Jr.|Roosevelt|FPJ|Fernando Poe Junior",
+"Bambang",
+"Tayuman",
+"Abad Santos",
+"Libertad",
+"EDSA",
+"Gil Puyat",
+"Doroteo Jose",
+"Carriedo",
+"Central Terminal",
+"Quirino",
+"5th Avenue|Fifth Avenue"
+],
+"D": [
+"Betty Go-Belmonte|Betty Go|Belmonte",
+"J. Ruiz|J Ruiz|Ruiz",
+"V. Mapa|V Mapa|Mapa",
+"R. Papa|R Papa|Papa",
+"Redemptorist-Aseana|Redemptorist|Aseana"
+],
+"K": [
+"Asia World",
+"MIA Road|MIA",
+"Dr. Santos|Dr Santos|Doctor Santos",
+"Ninoy Aquino Avenue|NAIA Avenue"
+]
+},
+"close": {
+"Manila|Manila Station": "Not a station name on these lines.",
+"Pasay Road": "Not a station name.",
+"Santa Mesa": "No station by that name on these three lines."
+},
+"src": [
+"https://en.wikipedia.org/wiki/Manila_Light_Rail_Transit_System",
+"https://en.wikipedia.org/wiki/Line_3_(Metro_Manila)"
+]
+},
+{
+"id": "ph_university_college",
+"diff": 1,
+"g": "school",
+"cat": "Philippine universities",
+"q": "Name a university in the Philippines",
+"hint": "Any state or private university in the Philippines; the word 'University' is optional.",
+"strip": [
+"university",
+"univ"
+],
+"tiers": {
+"P": [
+"University of the Philippines|UP|UP Diliman|U.P.",
+"Ateneo de Manila University|Ateneo|ADMU|Ateneo de Manila",
+"De La Salle University|La Salle|DLSU|De La Salle",
+"University of Santo Tomas|UST|Santo Tomas",
+"Far Eastern University|FEU",
+"Adamson University|Adamson",
+"Mapúa University|Mapua|Mapua Institute of Technology|MIT Mapua",
+"Polytechnic University of the Philippines|PUP",
+"National University|NU",
+"Lyceum of the Philippines University|Lyceum|LPU"
+],
+"S": [
+"San Beda University|San Beda|San Beda College",
+"Colegio de San Juan de Letran|Letran|San Juan de Letran",
+"Technological University of the Philippines|TUP",
+"Centro Escolar University|CEU",
+"Arellano University|Arellano",
+"Jose Rizal University|JRU",
+"University of San Carlos|USC|San Carlos",
+"Silliman University|Silliman",
+"University of the East|UE",
+"Pamantasan ng Lungsod ng Maynila|PLM",
+"Philippine Normal University|PNU",
+"Saint Louis University|SLU",
+"De La Salle-College of Saint Benilde|Benilde|CSB",
+"Xavier University|Xavier|Ateneo de Cagayan",
+"Ateneo de Davao University|Ateneo de Davao|AdDU",
+"Mindanao State University|MSU",
+"University of Perpetual Help System DALTA|Perpetual Help|UPHSD",
+"AMA University|AMA"
+],
+"R": [
+"University of the Philippines Los Baños|UPLB|UP Los Banos",
+"Ateneo de Naga University|Ateneo de Naga",
+"Ateneo de Zamboanga University|Ateneo de Zamboanga",
+"Trinity University of Asia|Trinity University|Trinity",
+"Manila Central University|MCU",
+"Universidad de Manila|UDM",
+"Rizal Technological University|RTU",
+"Visayas State University|VSU",
+"Central Luzon State University|CLSU",
+"Bicol University|BU",
+"Benguet State University|BSU",
+"Cebu Normal University|CNU",
+"University of San Jose-Recoletos|USJ-R|USJR",
+"University of Baguio",
+"Holy Angel University|HAU",
+"Angeles University Foundation|AUF",
+"Central Philippine University|CPU",
+"Asian Institute of Management|AIM",
+"University of Mindanao|UM",
+"Technological Institute of the Philippines|TIP",
+"University of San Agustin|USA Iloilo|San Agustin",
+"University of the Visayas|UV",
+"University of Cebu|UC",
+"Emilio Aguinaldo College|EAC"
+],
+"D": [
+"Western Mindanao State University|WMSU",
+"Mindanao State University-Iligan Institute of Technology|MSU-IIT|IIT",
+"Eastern Visayas State University|EVSU",
+"Leyte Normal University|LNU",
+"Palawan State University",
+"Cavite State University|CvSU",
+"University of Southern Mindanao|USM",
+"Batangas State University|BatStateU|BSU Batangas",
+"Isabela State University|ISU",
+"Cagayan State University|CSU",
+"Tarlac State University|TSU"
+],
+"K": [
+"Divine Word University of Tacloban|Divine Word",
+"Saint Mary's University|SMU Bayombong",
+"Bukidnon State University|BukSU",
+"Aklan State University|ASU"
+]
+},
+"close": {
+"Mapúa High School": "That is a school, not a university.",
+"STI": "STI is a college network, not a university."
+},
+"src": [
+"https://en.wikipedia.org/wiki/List_of_universities_and_colleges_in_the_Philippines"
+]
+},
+{
+"id": "metro_manila_road",
+"diff": 1,
+"g": "places",
+"cat": "Metro Manila roads",
+"q": "Name a street, avenue or highway in Metro Manila",
+"hint": "Any named road in Metro Manila; leave out words like Avenue or Boulevard if you like.",
+"strip": [
+"avenue",
+"ave",
+"boulevard",
+"blvd",
+"street",
+"st",
+"road",
+"rd",
+"highway",
+"drive"
+],
+"tiers": {
+"P": [
+"EDSA|Epifanio de los Santos Avenue",
+"Roxas Boulevard|Roxas|Roxas Blvd|Dewey Boulevard",
+"Ayala Avenue|Ayala",
+"Quezon Avenue|Quezon Ave|Quezon",
+"Commonwealth Avenue|Commonwealth",
+"Taft Avenue|Taft",
+"España Boulevard|Espana|España",
+"C5|C-5|Carlos P. Garcia Avenue|CP Garcia",
+"Aurora Boulevard|Aurora",
+"Ortigas Avenue|Ortigas",
+"Shaw Boulevard|Shaw",
+"Recto Avenue|Recto"
+],
+"S": [
+"Macapagal Boulevard|Macapagal",
+"Rizal Avenue|Rizal",
+"Katipunan Avenue|Katipunan",
+"Makati Avenue|Makati",
+"Buendia Avenue|Buendia|Gil Puyat Avenue|Sen Gil Puyat",
+"Kalayaan Avenue|Kalayaan",
+"Araneta Avenue|Araneta",
+"Timog Avenue|Timog",
+"Tomas Morato Avenue|Tomas Morato|Morato",
+"Magsaysay Boulevard|Magsaysay",
+"Escolta Street|Escolta",
+"North Avenue|North Ave",
+"West Avenue|West Ave",
+"Pedro Gil Street|Pedro Gil",
+"Quirino Avenue|Quirino|Quirino Highway",
+"Osmeña Highway|Osmena Highway|Osmeña|South Super Highway",
+"Mindanao Avenue|Mindanao Ave",
+"Visayas Avenue|Visayas Ave"
+],
+"R": [
+"Lacson Avenue|Lacson",
+"Kamias Road|Kamias",
+"Kamuning Road|Kamuning",
+"Elliptical Road|Quezon Memorial Circle Road",
+"Congressional Avenue|Congressional",
+"Roosevelt Avenue|Roosevelt",
+"Del Monte Avenue|Del Monte",
+"Nagtahan Street|Nagtahan",
+"Sumulong Highway|Sumulong",
+"Julia Vargas Avenue|Julia Vargas",
+"Meralco Avenue|Meralco",
+"Pasig Boulevard",
+"Boni Avenue|Boni",
+"Padre Faura Street|Padre Faura",
+"Adriatico Street|Adriatico",
+"Jupiter Street|Jupiter",
+"Legazpi Street|Legaspi Street",
+"Paseo de Roxas",
+"Chino Roces Avenue|Pasong Tamo|Don Chino Roces",
+"Banawe Street|Banawe",
+"Morayta Street|Morayta|Nicanor Reyes Street",
+"Mabini Street",
+"Remedios Street|Remedios",
+"Bonifacio Drive"
+],
+"D": [
+"Pioneer Street|Pioneer",
+"Tandang Sora Avenue|Tandang Sora",
+"Maria Orosa Street|Maria Orosa",
+"Dimasalang Street|Dimasalang",
+"Lawton Avenue|Lawton",
+"Maceda Street|Maceda",
+"Pasay Road"
+],
+"K": [
+"Dr. Sixto Antonio Avenue|Sixto Antonio|Dr Sixto Antonio",
+"Anda Circle|Anda Street|Anda"
+]
+},
+"close": {
+"Session Road": "That is in Baguio, not Metro Manila.",
+"SLEX|NLEX": "Expressways, not city streets (and not strictly in Metro Manila)."
+},
+"src": [
+"https://en.wikipedia.org/wiki/List_of_roads_in_Metro_Manila",
+"https://en.wikipedia.org/wiki/Roads_in_Metro_Manila"
+]
+},
+{
+"id": "ph_airport_by_place",
+"diff": 2,
+"g": "places",
+"cat": "Philippine airports",
+"q": "Name a town or city with an airport in the Philippines",
+"hint": "Name the place served by a commercial or community airport, e.g. 'Kalibo' or 'Basco'.",
+"strip": [
+"airport",
+"international",
+"intl"
+],
+"tiers": {
+"P": [
+"Manila|Ninoy Aquino|NAIA|Pasay|NAIA Airport",
+"Cebu|Mactan|Mactan-Cebu|Lapu-Lapu",
+"Clark|Mabalacat|Pampanga|Diosdado Macapagal",
+"Davao|Davao City|Francisco Bangoy",
+"Kalibo",
+"Puerto Princesa|Palawan",
+"Iloilo|Cabatuan",
+"Bacolod|Silay|Bacolod-Silay",
+"Laoag",
+"Zamboanga",
+"Cagayan de Oro|Laguindingan|CDO",
+"Tacloban"
+],
+"S": [
+"General Santos|GenSan|Gen Santos",
+"Bohol|Bohol-Panglao|Panglao|Tagbilaran",
+"Caticlan|Boracay|Godofredo P. Ramos",
+"Bicol|Legazpi|Daraga|Bicol International",
+"Dumaguete|Sibulan",
+"Subic|Subic Bay",
+"Busuanga|Coron|Francisco B. Reyes",
+"Siargao|Sayak|Del Carmen",
+"Tuguegarao",
+"Butuan|Bancasi",
+"Cotabato|Datu Odin Sinsuat",
+"Naga|Pili",
+"Basco|Batanes",
+"Baguio|Loakan",
+"Dipolog",
+"Pagadian",
+"Cauayan",
+"Roxas|Roxas Capiz",
+"San Jose|San Jose Mindoro"
+],
+"R": [
+"Surigao",
+"Masbate",
+"Catarman",
+"Calbayog",
+"Virac|Catanduanes",
+"Camiguin|Mambajao",
+"Marinduque|Gasan",
+"Romblon|Tugdan|Alcantara",
+"Ormoc",
+"Sangley Point|Cavite City|Sangley",
+"San Vicente",
+"Jolo",
+"Sanga-Sanga|Bongao|Tawi-Tawi",
+"Ozamiz|Labo",
+"Baler",
+"Daet|Bagasbas",
+"Calapan",
+"Vigan",
+"Iba",
+"Lingayen",
+"Siquijor",
+"Borongan",
+"Sorsogon",
+"Mati"
+],
+"D": [
+"Antique|San Jose de Buenavista|Evelio Javier",
+"Cuyo",
+"Tandag",
+"Guiuan",
+"Bislig",
+"Maasin|Panan-awan",
+"Catbalogan",
+"Bantayan|Santa Fe Bantayan"
+],
+"K": [
+"Itbayat|Jorge Abad",
+"Palanan",
+"Jomalig",
+"Cagayan de Sulu|Mapun"
+]
+},
+"close": {
+"Bulacan": "No operating commercial airport by that name yet that players should count here.",
+"Camp Aguinaldo": "Not an airport place."
+},
+"src": [
+"https://en.wikipedia.org/wiki/List_of_airports_in_the_Philippines"
+]
+},
+{
+"id": "palawan_tourist_spot",
+"diff": 2,
+"g": "places",
+"cat": "Palawan tourist spots",
+"q": "Name a tourist spot in Palawan",
+"hint": "Any beach, island, lagoon, cave, falls or attraction in Palawan.",
+"strip": [
+"island",
+"beach",
+"falls",
+"bay"
+],
+"tiers": {
+"P": [
+"El Nido",
+"Coron",
+"Puerto Princesa Underground River|Underground River|PPUR|Subterranean River|Puerto Princesa Subterranean River",
+"Honda Bay",
+"Kayangan Lake",
+"Big Lagoon",
+"Small Lagoon",
+"Nacpan Beach|Nacpan"
+],
+"S": [
+"Twin Lagoon",
+"Secret Lagoon",
+"Seven Commando Beach|Seven Commandos Beach|Seven Commandos",
+"Calauit Safari Park|Calauit|Calauit Island",
+"Tubbataha Reefs|Tubbataha|Tubbataha Reefs Natural Park",
+"Port Barton",
+"Barracuda Lake",
+"Ugong Rock",
+"Taraw Cliff",
+"Las Cabanas Beach|Las Cabanas",
+"Hidden Beach",
+"Shimizu Island|Shimizu",
+"Helicopter Island|Dilumacad Island",
+"Snake Island|Vigan Island",
+"Cathedral Cave",
+"Mt. Tapyas|Mount Tapyas|Tapyas",
+"Skeleton Wreck",
+"Culion|Culion Island"
+],
+"R": [
+"Cadlao Island|Cadlao",
+"Miniloc Island|Miniloc",
+"Star Beach",
+"Papaya Beach",
+"Long Beach San Vicente|Long Beach|San Vicente Long Beach",
+"Sabang Beach|Sabang",
+"Baker's Hill|Bakers Hill",
+"Mitra's Ranch|Mitras Ranch",
+"Iwahig Penal Colony|Iwahig",
+"Cowrie Island|Cowrie",
+"Starfish Island|Starfish",
+"Luli Island|Luli",
+"Pandan Island|Pandan",
+"Banol Beach|Banol",
+"Malcapuya Island|Malcapuya",
+"Bulog Dos Island|Bulog Dos",
+"Maquinit Hot Spring|Maquinit",
+"Siete Pecados|Siete Pecados Marine Park",
+"Corong Corong Beach|Corong Corong",
+"Lusong Coral Garden|Lusong Gunboat",
+"Nagtabon Beach|Nagtabon",
+"Duli Beach|Duli"
+],
+"D": [
+"Dos Palmas|Dos Palmas Island",
+"Black Island",
+"Atwayan Beach|Atwayan",
+"CYC Beach|CYC Island",
+"Marimegmeg Beach|Marimegmeg",
+"Entalula Island|Entalula",
+"Pamuayan Falls|Pamuayan Waterfalls",
+"Bigaho Falls|Bigaho",
+"Nagkalit-kalit Falls|Nagkalit-kalit Waterfalls",
+"Dumaran Island|Dumaran",
+"Onuk Island|Onuk"
+],
+"K": [
+"Tabon Caves|Tabon Cave Complex",
+"Ulugan Bay",
+"Cleopatra's Needle|Cleopatras Needle",
+"Olangoan Falls|Olangoan"
+]
+},
+"close": {
+"Boracay": "Boracay is in Aklan, not Palawan.",
+"Chocolate Hills": "That is in Bohol."
+},
+"src": [
+"https://destguides.com/philippines/mimaropa/palawan/palawan-tourist-spots",
+"https://en.wikipedia.org/wiki/Palawan"
+]
+},
+{
+"id": "cebu_tourist_spot",
+"diff": 2,
+"g": "places",
+"cat": "Cebu tourist spots",
+"q": "Name a tourist spot in Cebu",
+"hint": "Any attraction in Cebu City or Cebu province, including islands like Bantayan or Malapascua.",
+"strip": [
+"falls",
+"island"
+],
+"tiers": {
+"P": [
+"Magellan's Cross|Magellans Cross",
+"Basilica del Santo Niño|Santo Niño|Sto Niño|Santo Nino Basilica",
+"Kawasan Falls|Kawasan",
+"Oslob Whale Sharks|Oslob|Whale Shark Watching",
+"Temple of Leah|Leah",
+"Taoist Temple|Cebu Taoist Temple",
+"Fort San Pedro",
+"Osmeña Peak|Osmena Peak",
+"Moalboal|Sardine Run",
+"Bantayan Island|Bantayan"
+],
+"S": [
+"Malapascua Island|Malapascua",
+"Camotes Islands|Camotes",
+"Sirao Garden|Sirao Flower Garden|Little Amsterdam",
+"Tops Lookout|Tops|Busay Tops",
+"Colon Street|Colon",
+"Casa Gorordo Museum|Casa Gorordo",
+"Simala|Simala Shrine|Simala Church",
+"Sumilon Island|Sumilon|Sumilon Sandbar",
+"Mactan Shrine|Lapu-Lapu Shrine|Lapu-Lapu Monument",
+"Carbon Market"
+],
+"R": [
+"Yap-San Diego Ancestral House|Yap San Diego",
+"Heritage of Cebu Monument|Heritage of Cebu",
+"Tumalog Falls|Tumalog",
+"Mantayupan Falls|Mantayupan",
+"Bojo River|Aloguinsan",
+"Cebu Ocean Park|Ocean Park Cebu",
+"Museo Sugbo",
+"Sachiko's Little Kyoto|Little Kyoto",
+"10000 Roses|10000 Roses Cebu",
+"Cebu Safari and Adventure Park|Cebu Safari",
+"Cebu Metropolitan Cathedral|Cebu Cathedral",
+"Badian Canyoneering|Badian",
+"Pescador Island|Pescador",
+"Panagsama Beach|Panagsama",
+"Cebu-Cordova Link Expressway|CCLEX",
+"Plaza Independencia|Independence Plaza",
+"Pacijan Island|Pacijan"
+],
+"D": [
+"Museo de Parian|Jesuit House of 1730|Jesuit House",
+"National Museum Cebu|National Museum of the Philippines Cebu",
+"Olango Island|Olango Island Wildlife Sanctuary",
+"Santa Fe Beach|Santa Fe"
+],
+"K": [
+"Dao Falls|Dao",
+"Carnaza Island|Carnaza"
+]
+},
+"close": {
+"Chocolate Hills": "That is in Bohol.",
+"Boracay": "That is in Aklan."
+},
+"src": [
+"https://www.travelcebu.ph/blog/cebu-tourist-spots-guide/"
+]
+},
+{
+"id": "bohol_tourist_spot",
+"diff": 2,
+"g": "places",
+"cat": "Bohol tourist spots",
+"q": "Name a tourist spot in Bohol",
+"hint": "Any attraction in Bohol, including Panglao and its nearby islands.",
+"strip": [
+"island",
+"beach",
+"falls"
+],
+"tiers": {
+"P": [
+"Chocolate Hills|Chocolate Hills Complex",
+"Philippine Tarsier Sanctuary|Tarsier Sanctuary|Tarsier",
+"Loboc River Cruise|Loboc River",
+"Panglao Island|Panglao",
+"Alona Beach|Alona",
+"Baclayon Church|Baclayon",
+"Hinagdanan Cave",
+"Balicasag Island|Balicasag",
+"Virgin Island",
+"Bohol Man-made Forest|Bilar Man-made Forest|Man-made Forest"
+],
+"S": [
+"Blood Compact Shrine|Sandugo Shrine",
+"Dauis Church|Dauis",
+"Mag-Aso Falls|Mag Aso Falls|Mag-Aso",
+"Can-umantad Falls|Can-Umantad|Canumantad Falls",
+"Danao Adventure Park|Danao",
+"Lamanok Island|Lamanok",
+"Cabilao Island|Cabilao",
+"Pamilacan Island|Pamilacan",
+"Anda|Quinale Beach",
+"Bohol Bee Farm|Bee Farm",
+"Sevilla Bamboo Hanging Bridge|Hanging Bridge|Sevilla Hanging Bridge",
+"Sagbayan Peak",
+"Loboc Church|Loboc"
+],
+"R": [
+"Dumaluan Beach|Dumaluan",
+"Doljo Beach|Doljo",
+"Momo Beach|Momo",
+"Cabagnow Cave Pool|Cabagnow",
+"Punta Cruz Watchtower|Punta Cruz",
+"Maribojoc Church|Maribojoc",
+"Dimiao Church|Dimiao",
+"Busay Falls|Busay",
+"Camugao Falls|Camugao",
+"Abatan River|Abatan River Firefly Watching",
+"Loay River|Loay",
+"Bohol Butterfly Garden|Butterfly Garden",
+"Chocolate Hills Adventure Park",
+"Tagbilaran",
+"Clarin Ancestral House"
+],
+"D": [
+"Can-uba Beach|Can-uba",
+"Lapinig Island|Lapinig",
+"Rajah Sikatuna Protected Landscape|Rajah Sikatuna",
+"Cadapdapan Rice Terraces|Cadapdapan"
+],
+"K": [
+"Eskaya Village|Eskaya",
+"Binabaje Hills|Binabaje"
+]
+},
+"close": {
+"Boracay": "That is in Aklan.",
+"Mayon Volcano": "That is in Albay."
+},
+"src": [
+"https://bohol-philippines.com/bohol-attractions/"
+]
+},
+{
+"id": "metro_manila_landmark",
+"diff": 1,
+"g": "places",
+"cat": "Metro Manila landmarks",
+"q": "Name a landmark or attraction in Metro Manila",
+"hint": "Parks, monuments, museums, theaters, forts and venues within Metro Manila (not malls).",
+"strip": [],
+"tiers": {
+"P": [
+"Rizal Park|Luneta|Luneta Park|Rizal Monument",
+"Intramuros",
+"Fort Santiago",
+"Manila Bay",
+"Quezon Memorial Circle|Quezon Circle|QMC",
+"Manila Ocean Park",
+"Manila Zoo",
+"Star City",
+"Smart Araneta Coliseum|Araneta Coliseum|Big Dome",
+"Cultural Center of the Philippines|CCP",
+"Manila Cathedral",
+"National Museum|National Museum of the Philippines"
+],
+"S": [
+"Manila Hotel",
+"Pasig River",
+"Baywalk|Roxas Boulevard Baywalk",
+"Bonifacio High Street|High Street",
+"Greenbelt|Greenbelt Park",
+"Ayala Triangle Gardens|Ayala Triangle",
+"Manila City Hall|Manila City Hall Clock Tower",
+"Manila Central Post Office|Central Post Office",
+"Metropolitan Theater|Manila Metropolitan Theater|Met Theater",
+"Casa Manila",
+"Plaza Miranda",
+"Chinese Garden|Rizal Park Chinese Garden",
+"Mind Museum|The Mind Museum",
+"Ayala Museum",
+"Manila American Cemetery",
+"Bahay Tsinoy",
+"La Mesa Eco Park|La Mesa Ecopark",
+"Bonifacio Monument|Monumento",
+"Rizal Memorial Stadium|Rizal Memorial Sports Complex",
+"Quiapo Church",
+"San Agustin Church"
+],
+"R": [
+"Manila North Cemetery",
+"Chinese Cemetery|Manila Chinese Cemetery",
+"MOA Arena|Mall of Asia Arena",
+"Paco Park",
+"Museo Pambata",
+"Mehan Garden",
+"Manila Yacht Club",
+"Ninoy Aquino Parks and Wildlife Center|Parks and Wildlife",
+"Metropolitan Museum of Manila|Met Museum",
+"Yuchengco Museum",
+"Pasig River Esplanade",
+"Escolta",
+"Tiendesitas",
+"Circuit Makati|Circuit Lifestyle City",
+"UST Main Building|UST Arch of the Centuries",
+"Oblation|UP Oblation|Oblation Statue",
+"Philippine International Convention Center|PICC",
+"Manila Science Centrum",
+"Santo Domingo Church"
+],
+"D": [
+"Manila Film Center",
+"Folk Arts Theater",
+"Cuneta Astrodome",
+"Manila Planetarium|Planetarium",
+"Sunken Garden",
+"Aliw Theater",
+"World Trade Center Metro Manila|World Trade Center",
+"Ultra|PhilSports Arena|Ultra Pasig"
+],
+"K": [
+"Baluarte de San Diego",
+"Fort San Antonio Abad",
+"Plaza de Roma"
+]
+},
+"close": {
+"Mall of Asia|SM Mall of Asia": "Malls are not counted in this category.",
+"Malacañang|Malacanang": "Not counted in this category."
+},
+"src": [
+"https://en.wikipedia.org/wiki/Intramuros",
+"https://en.wikipedia.org/wiki/Rizal_Park",
+"https://en.wikipedia.org/wiki/Metro_Manila"
+]
+},
+{
+"id": "metro_manila_district",
+"diff": 1,
+"g": "places",
+"cat": "Metro Manila districts",
+"q": "Name a district or neighborhood in Metro Manila",
+"hint": "A well-known area, district or village inside Metro Manila, not a whole city.",
+"strip": [],
+"tiers": {
+"P": [
+"Quiapo",
+"Binondo|Chinatown",
+"Cubao|Araneta Center|Araneta City",
+"Divisoria",
+"Tondo",
+"Sampaloc",
+"Ermita",
+"Malate",
+"Baclaran",
+"Alabang",
+"Bonifacio Global City|BGC|Fort Bonifacio|Global City",
+"Ortigas Center|Ortigas"
+],
+"S": [
+"Intramuros",
+"Santa Cruz|Sta Cruz",
+"Paco",
+"Pandacan",
+"Santa Mesa|Sta Mesa",
+"Port Area",
+"Greenhills",
+"Eastwood|Eastwood City",
+"Diliman",
+"Novaliches",
+"Fairview",
+"Kamuning",
+"Teachers Village",
+"Maginhawa",
+"Kapitolyo",
+"Poblacion|Poblacion Makati",
+"Salcedo Village",
+"Legazpi Village",
+"Rockwell|Rockwell Center",
+"Forbes Park",
+"Bel-Air|Bel Air",
+"Libis",
+"Tandang Sora",
+"Batasan Hills",
+"Payatas",
+"BF Homes",
+"Sucat",
+"Tambo",
+"Loyola Heights"
+],
+"R": [
+"Project 4",
+"Project 6",
+"Santa Ana|Sta Ana",
+"San Andres Bukid|San Andres",
+"Aseana City|Aseana",
+"Filinvest City|Filinvest Corporate City",
+"McKinley Hill",
+"Ayala Alabang",
+"Scout Area|Scout Tuazon",
+"Kamias",
+"Galas",
+"Roxas District",
+"Murphy",
+"Bagong Silangan",
+"Grace Park",
+"Sangandaan",
+"Camarin",
+"Karuhatan",
+"Malinta",
+"Talon",
+"Pamplona",
+"Cartimar",
+"Wack Wack|Wack-Wack",
+"Highway Hills",
+"Concepcion|Concepcion Marikina",
+"Tumana",
+"Moonwalk",
+"Don Bosco"
+],
+"D": [
+"San Lorenzo Village",
+"Magallanes Village",
+"Dasmariñas Village|Dasmarinas Village",
+"Zapote",
+"Almanza",
+"Putatan",
+"Bagong Barrio",
+"Tonsuya"
+],
+"K": [
+"Pulang Lupa",
+"Culiat",
+"Pinagsama",
+"Pateros Poblacion|Aguho"
+]
+},
+"close": {
+"Makati|Quezon City|Manila": "Those are whole cities, not districts.",
+"Antipolo": "Antipolo is outside Metro Manila."
+},
+"src": [
+"https://en.wikipedia.org/wiki/Metro_Manila",
+"https://en.wikipedia.org/wiki/List_of_districts_of_Manila"
+]
+},
+{
+"id": "baguio_benguet_tourist_spot",
+"diff": 2,
+"g": "places",
+"cat": "Baguio and Benguet spots",
+"q": "Name a tourist spot in Baguio or Benguet",
+"hint": "Any attraction in Baguio City or Benguet province, such as parks, viewpoints and museums.",
+"strip": [
+"park"
+],
+"tiers": {
+"P": [
+"Burnham Park|Burnham Lake",
+"Session Road",
+"Mines View Park|Mines View",
+"Wright Park",
+"The Mansion|Mansion House",
+"Camp John Hay|John Hay",
+"Strawberry Farm|La Trinidad Strawberry Farm",
+"Lion's Head|Lions Head|Kennon Road Lion's Head",
+"Baguio Cathedral|Our Lady of the Atonement Cathedral",
+"Baguio Public Market|Baguio Market",
+"Mt. Pulag|Mount Pulag"
+],
+"S": [
+"Botanical Garden|Baguio Botanical Garden|Imelda Park",
+"Good Shepherd Convent|Good Shepherd",
+"Tam-awan Village|Tam awan",
+"BenCab Museum|BenCab",
+"Bell Church",
+"Philippine Military Academy|PMA",
+"Lourdes Grotto|Our Lady of Lourdes Grotto",
+"Night Market|Baguio Night Market",
+"Rose Garden|Rose Garden Burnham",
+"Easter Weaving Room|Easter Weaving",
+"Baguio Museum",
+"Pine Trees of the World|Pine Tree of the World",
+"Mirador Hill|Mirador Heritage and Eco Park",
+"Heritage Hill|Diplomat Hotel|Dominican Hill",
+"Kennon Road",
+"Laperal White House|White House",
+"Teachers Camp"
+],
+"R": [
+"Baguio Orchidarium|Orchidarium",
+"Maryknoll Ecological Sanctuary|Maryknoll",
+"Sam's Agritourism Park|Sam's Farm",
+"Forest Bathing Trail",
+"Ili-Likha Artists Village|Ili-Likha",
+"Cemetery of Negativism",
+"Valley of Colors",
+"Mt. Ulap|Mount Ulap",
+"Asin Hot Spring|Asin Hot Springs",
+"Kabayan Mummies|Kabayan Mummy Caves",
+"Halsema Highway",
+"Atok|Highest Point in the Philippine Highway System|Highest Point Atok"
+],
+"D": [
+"Philippine Military Academy Museum|PMA Museum",
+"Binga Dam|Binga",
+"Ambuklao Dam|Ambuklao",
+"Igorot Stone Kingdom"
+],
+"K": [
+"Bahong Rose Garden|Bahong",
+"St. Francis Xavier Seminary Bamboo Educational Demo Farm|Bamboo Educational Demo Farm"
+]
+},
+"close": {
+"Sagada": "Sagada is in Mountain Province, not Benguet.",
+"Banaue": "Banaue is in Ifugao."
+},
+"src": [
+"https://baguiocityguide.com/baguio-city-tourist-spots-26-attractions-to-visit-in-2022/amp/"
+]
+},
+{
+"id": "ilocos_region_tourist_spot",
+"diff": 2,
+"g": "places",
+"cat": "Ilocos Region tourist spots",
+"q": "Name a tourist spot in the Ilocos Region",
+"hint": "Any attraction in Ilocos Norte, Ilocos Sur, La Union or Pangasinan.",
+"strip": [
+"beach",
+"falls"
+],
+"tiers": {
+"P": [
+"Calle Crisologo|Vigan|Vigan Heritage Village",
+"Bangui Windmills|Bangui",
+"Hundred Islands|Hundred Islands National Park",
+"Pagudpud",
+"Paoay Church",
+"Kapurpurawan Rock Formation|Kapurpurawan",
+"Paoay Sand Dunes|La Paz Sand Dunes",
+"Saud Beach|Saud",
+"Patapat Viaduct"
+],
+"S": [
+"Cape Bojeador Lighthouse|Bojeador Lighthouse|Bojeador",
+"Bantay Bell Tower|Bantay",
+"Laoag Sinking Bell Tower|Sinking Bell Tower",
+"Fort Ilocandia",
+"Our Lady of Manaoag Shrine|Manaoag",
+"San Juan La Union|San Juan Surf Spot|Urbiztondo Beach|Urbiztondo",
+"Tangadan Falls|Tangadan",
+"Tondol Beach|Tondol",
+"Enchanted Cave|Enchanted Cave Bolinao",
+"Bolinao Falls|Bolinao",
+"Patar Beach|Patar",
+"Cape Bolinao Lighthouse",
+"Paoay Lake",
+"Santa Maria Church|Santa Maria",
+"Baluarte|Baluarte Vigan|Vigan Zoo",
+"Hidden Garden Vigan|Hidden Garden"
+],
+"R": [
+"Pagburnayan|Pagburnayan Pottery",
+"Crisologo Museum",
+"Bantay Abot Cave|Bantay Abot",
+"Blue Lagoon|Maira-ira|Maira-ira Blue Lagoon",
+"Kabigan Falls|Kabigan",
+"Pinsal Falls|Pinsal",
+"Burgos Lighthouse|Pasaleng Bay Lighthouse",
+"Ragsak Falls|Sangbay ni Ragsak",
+"Pagoda Hill|Pagoda Hill La Union",
+"Tondaligan Beach|Tondaligan",
+"Dasol|Dasol Salt",
+"Sinait Church",
+"Sarrat Church|Sarrat",
+"Burgos Plaza",
+"Currimao",
+"Vigan Cathedral",
+"Plaza Salcedo"
+],
+"D": [
+"Tirad Pass",
+"Bessang Pass",
+"Umbrella Rocks",
+"Tapuakan River|River Tapuakan",
+"Balay Anito"
+],
+"K": [
+"Manleluag Spring|Manleluag",
+"Pasuquin"
+]
+},
+"close": {
+"Boracay": "That is in Aklan.",
+"Sagada": "Sagada is in the Cordillera, not the Ilocos Region."
+},
+"src": [
+"https://sites.google.com/view/ilocos-region-region-1/tourist-attractions"
+]
+}
+]

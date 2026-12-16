@@ -1,0 +1,232 @@
+[
+{
+"id": "ph_beer_liquor_brand",
+"diff": 2,
+"g": "brands",
+"cat": "Beer & Liquor Brands",
+"q": "Name a beer or liquor brand made or sold in the Philippines",
+"hint": "A Philippine beer, gin, rum, brandy or vodka brand or variant, e.g. from San Miguel, Ginebra or Tanduay.",
+"strip": [
+"beer",
+"brandy",
+"gin",
+"rum",
+"vodka"
+],
+"tiers": {
+"P": [
+"San Miguel Pale Pilsen|San Miguel|San Mig|Pale Pilsen|SMB",
+"Red Horse|Red Horse Beer",
+"Tanduay|Tanduay Rhum",
+"Ginebra San Miguel|Ginebra|GSM",
+"Emperador|Emperador Brandy"
+],
+"S": [
+"San Mig Light|San Miguel Light",
+"Gold Eagle",
+"San Miguel Cerveza Negra|Cerveza Negra|San Miguel Dark",
+"GSM Blue|Ginebra Blue",
+"Lambanog",
+"Tanduay Ice",
+"Kirin Ichiban|Ichiban",
+"Fundador",
+"Alfonso|Alfonso Brandy",
+"Don Papa|Don Papa Rum",
+"Antonov|Antonov Vodka",
+"Gran Matador|Matador Brandy|Ginebra Matador"
+],
+"R": [
+"San Mig Zero|San Miguel Zero",
+"San Miguel Super Dry|Super Dry",
+"San Miguel Premium All-Malt|Premium All Malt",
+"San Mig Extra Light",
+"Red Horse Super",
+"San Miguel Cerveza Blanca|Cerveza Blanca|San Miguel Wheat Beer",
+"Vino Kulafu|Kulafu",
+"San Mig Hard Seltzer|Hard Seltzer",
+"Gordon's Gin|Gordon's Premium Gin",
+"Primera Light|Primera Light Brandy",
+"Arcanghel|Arcanghel Reserve",
+"Tondena Manila Rum|Tondeña Manila Rum|Tondena",
+"Anejo Gold Rum|Añejo Gold|Anejo Gold",
+"Vino San Miguel",
+"San Miguel Flavored Beer|San Mig Flavored"
+],
+"D": [
+"Blue Ice",
+"Lagerlite|Lager Lite",
+"San Mig Strong Ice|Strong Ice",
+"San Miguel Oktoberfest Brew|Oktoberfest Brew",
+"Freedom Island Light Rum|Freedom Island",
+"G&T Ultralight Cocktails|G and T Ultralight",
+"Gran Matador Primo|Matador Primo",
+"1834 Premium Distilled Gin|1834 Gin",
+"Don Enrique Mixkila|Mixkila"
+],
+"K": [
+"Ginebra Ayala",
+"Ginebra Nacional",
+"Ginebra Doble Extra",
+"Ginebra Extra"
+]
+},
+"close": {
+"Heineken": "Imported, not a Philippine brand."
+},
+"src": [
+"https://en.wikipedia.org/wiki/Ginebra_San_Miguel",
+"https://en.wikipedia.org/wiki/San_Miguel_Brewery",
+"https://en.wikipedia.org/wiki/Tanduay"
+]
+},
+{
+"id": "ph_casual_dining_chain",
+"diff": 2,
+"g": "food",
+"cat": "Restaurant Chains",
+"q": "Name a casual dining or restaurant chain with branches in the Philippines",
+"hint": "A sit-down or specialty restaurant chain, not a fast-food counter chain like Jollibee or McDonald's.",
+"strip": [
+"restaurant",
+"restaurants",
+"grill"
+],
+"tiers": {
+"P": [
+"Max's|Max's Restaurant|Maxs",
+"Shakey's|Shakeys",
+"Yellow Cab|Yellow Cab Pizza",
+"Pancake House",
+"Kenny Rogers Roasters|Kenny Rogers",
+"Italianni's|Italiannis"
+],
+"S": [
+"Gerry's Grill|Gerrys|Gerry's",
+"Mesa",
+"Sizzlin Pepper Steak|Sizzling Pepper Steak",
+"Dencio's|Dencios",
+"Tokyo Tokyo",
+"Conti's|Contis",
+"Army Navy",
+"Racks",
+"Banapple",
+"Tapa King",
+"Vikings",
+"Yakimix",
+"Teriyaki Boy",
+"Bonchon",
+"Mary Grace",
+"Sbarro",
+"Sentro 1771|Sentro",
+"Barrio Fiesta",
+"Aristocrat",
+"Chili's|Chilis",
+"Applebee's|Applebees",
+"TGI Fridays|TGI Friday's|Fridays",
+"Outback Steakhouse|Outback"
+],
+"R": [
+"Mang Larry's|Mang Larrys",
+"Cabalen",
+"Dad's|Dads",
+"Ramen Nagi",
+"Ippudo",
+"Mr. Kurosawa|Mister Kurosawa",
+"Pepper Lunch",
+"Ma Mon Luk",
+"Locavore",
+"Wendy's|Wendys",
+"Kuya J|Kuya J Restaurant",
+"Cafe Breton",
+"Kamayan",
+"Wildflour",
+"Cafe France"
+],
+"D": [
+"Tim Ho Wan",
+"Din Tai Fung",
+"Crystal Jade",
+"Fish & Co|Fish and Co",
+"Hap Chan"
+],
+"K": [
+"Gloria Maris",
+"Lugang Cafe|Lugang"
+]
+},
+"close": {},
+"src": [
+"https://en.wikipedia.org/wiki/Philippine_cuisine"
+]
+},
+{
+"id": "ph_snack_biscuit_candy_brand",
+"diff": 1,
+"g": "food",
+"cat": "Pinoy Snack Brands",
+"q": "Name a Filipino snack, biscuit or candy brand or product",
+"hint": "A chip, cracker, biscuit, chocolate or candy brand or product made by a Philippine company, e.g. Oishi, Jack 'n Jill, Rebisco.",
+"strip": [],
+"tiers": {
+"P": [
+"Piattos",
+"Chippy",
+"Nova",
+"SkyFlakes|Sky Flakes",
+"Oishi Prawn Crackers|Prawn Crackers|Oishi",
+"Boy Bawang",
+"Cream-O|Cream O",
+"Choc Nut|Chocnut|Choc-Nut",
+"Fita"
+],
+"S": [
+"Mr. Chips|Mr Chips",
+"Clover Chips|Clover",
+"Roller Coaster",
+"Oishi Pillows|Pillows",
+"Oishi Ridges|Ridges",
+"Chiz Curls",
+"Nagaraya",
+"Magic Flakes",
+"Hansel",
+"Cloud 9|Cloud Nine",
+"Maxx|Maxx Candy",
+"Nips",
+"Tostillas"
+],
+"R": [
+"Oishi Bread Pan|Bread Pan",
+"Oishi Fishda|Fishda",
+"Marty's Cracklin|Marty's|Martys",
+"Presto",
+"Choco Mucho",
+"Rebisco Cream Sandwich|Cream Sandwich",
+"Kirei Yummy Flakes|Kirei",
+"Mang Juan",
+"Rebisco",
+"Goya Chocolates|Goya"
+],
+"D": [
+"Oishi Sponge Crunch|Sponge Crunch",
+"Oishi Potato Fries|Potato Fries",
+"Rebisco Extreme",
+"Oishi Cheese Ring|Cheese Ring",
+"Oishi Crispy Patata|Crispy Patata",
+"Krema"
+],
+"K": [
+"Curly Tops",
+"Flat Tops"
+]
+},
+"close": {
+"Pringles": "American brand, not Filipino.",
+"Lay's": "American brand, not Filipino."
+},
+"src": [
+"https://www.pepper.ph/reviews/best-oishi-snacks-manila",
+"https://www.urc.com.ph/stories/life-fun/delightful-facts-about-urc-s-classic-snacks",
+"https://en.wikipedia.org/wiki/Rebisco"
+]
+}
+]

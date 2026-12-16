@@ -1,0 +1,1256 @@
+[
+{
+"id": "ph_bird",
+"diff": 2,
+"g": "nature",
+"cat": "Birds of the Philippines",
+"q": "Name a bird found in the Philippines",
+"hint": "Any wild bird species or common bird name found in the Philippines, including endemics.",
+"strip": [
+"bird"
+],
+"tiers": {
+"P": [
+"Philippine Eagle|Haribon|Agila|Monkey-eating Eagle",
+"Maya|Eurasian Tree Sparrow|Sparrow",
+"Kalapati|Pigeon|Dove",
+"Tikling|Barred Rail",
+"Kuwago|Owl"
+],
+"S": [
+"Philippine Cockatoo|Red-vented Cockatoo|Kalangay",
+"Tarictic Hornbill|Tarictic|Hornbill",
+"Luzon Bleeding-heart|Punalada",
+"Balicassiao|Philippine Drongo",
+"Colasisi|Philippine Hanging-Parrot|Hanging Parrot",
+"Philippine Duck",
+"Kingfisher",
+"Labuyo|Red Junglefowl|Junglefowl",
+"Lawin|Hawk",
+"Tagak|Egret|Heron",
+"Pugo|Quail",
+"Uwak|Crow"
+],
+"R": [
+"Rufous Hornbill",
+"Writhed Hornbill",
+"Visayan Hornbill",
+"Luzon Hornbill",
+"Mindanao Hornbill",
+"Samar Hornbill",
+"Palawan Hornbill",
+"Sulu Hornbill",
+"Walden's Hornbill|Writhed-billed Hornbill",
+"Mindanao Bleeding-heart",
+"Mindoro Bleeding-heart",
+"Negros Bleeding-heart",
+"Sulu Bleeding-heart",
+"Philippine Hawk-Eagle",
+"Philippine Serpent Eagle",
+"Philippine Falconet|Falconet",
+"Philippine Trogon|Trogon",
+"Philippine Magpie-Robin|Magpie-Robin",
+"Philippine Bulbul|Bulbul",
+"Philippine Oriole",
+"Palawan Peacock-Pheasant|Peacock-Pheasant",
+"Philippine Pitta|Pitta",
+"Guaiabero",
+"Blue-naped Parrot|Pikoy",
+"Tabon Scrubfowl|Tabon Fowl|Philippine Megapode|Megapode",
+"Green Racquet-tail",
+"Blue-crowned Racquet-tail",
+"Philippine Scops Owl|Scops Owl",
+"Philippine Dwarf Kingfisher|Dwarf Kingfisher"
+],
+"D": [
+"Isabela Oriole",
+"Apo Myna",
+"Bukidnon Woodcock",
+"Palawan Babbler",
+"Mindanao Lorikeet|Lorikeet",
+"Philippine Eagle-Owl|Eagle-Owl",
+"Giant Scops Owl",
+"Pinsker's Hawk-Eagle",
+"Indigo-banded Kingfisher",
+"Azure-breasted Pitta|Steer's Pitta",
+"Coleto",
+"Luzon Boobook"
+],
+"K": [
+"Chocolate Boobook",
+"Cebu Boobook",
+"Mantanani Scops Owl",
+"Spotted Wood Kingfisher|Spotted Kingfisher",
+"Rufous-lored Kingfisher",
+"Camiguin Boobook"
+]
+},
+"close": {
+"Penguin": "No penguins live in the Philippines."
+},
+"src": [
+"https://en.wikipedia.org/wiki/List_of_endemic_birds_of_the_Philippines"
+]
+},
+{
+"id": "ph_tree",
+"diff": 2,
+"g": "nature",
+"cat": "Trees in the Philippines",
+"q": "Name a tree found in the Philippines",
+"hint": "Any tree species or common tree name found in the Philippines, native or widely planted.",
+"strip": [
+"tree"
+],
+"tiers": {
+"P": [
+"Narra|Pterocarpus",
+"Mango|Manga",
+"Coconut|Niyog|Coconut Palm",
+"Acacia|Akasya|Rain Tree|Samanea",
+"Mahogany",
+"Molave"
+],
+"S": [
+"Kamagong|Mabolo|Ebony",
+"Bakawan|Mangrove",
+"Balete|Banyan|Strangler Fig",
+"Santol",
+"Banaba",
+"Pili",
+"Yakal",
+"Apitong",
+"Lauan",
+"Ipil",
+"Kapok|Kapok Tree",
+"Bayabas|Guava",
+"Langka|Jackfruit",
+"Kalachuchi|Plumeria|Frangipani",
+"Ilang-Ilang|Ylang-ylang",
+"Pine|Benguet Pine|Saleng",
+"Anahaw",
+"Nipa|Nipa Palm",
+"Gmelina|Yemane",
+"Malunggay|Moringa"
+],
+"R": [
+"Almaciga|Agathis",
+"Dao",
+"Antipolo",
+"Tindalo",
+"Agoho",
+"Kakawate|Madre de Cacao",
+"Ipil-ipil|Leucaena",
+"Talisay|Sea Almond|Tropical Almond",
+"Bani",
+"Bitaog",
+"Dita|Devil Tree",
+"Lumbang|Candlenut",
+"Balayong|Pink Shower|Cassia",
+"Kalantas",
+"Batikuling",
+"Lanete",
+"Tanguile",
+"Bagtikan",
+"Guijo",
+"White Lauan",
+"Red Lauan"
+],
+"D": [
+"Mayapis",
+"Almon",
+"Tibig",
+"Dungon",
+"Bolong-eta",
+"Tuai",
+"Banuyo",
+"Hagakhak"
+],
+"K": [
+"Amugis",
+"Palosapis"
+]
+},
+"close": {
+"Bamboo|Kawayan": "Bamboo is a giant grass, not a tree.",
+"Rattan|Yantok": "Rattan is a climbing palm, not a tree."
+},
+"src": [
+"https://en.wikipedia.org/wiki/List_of_Philippine_trees",
+"https://www.philippineherbalmedicine.org/"
+]
+},
+{
+"id": "ph_flower",
+"diff": 1,
+"g": "nature",
+"cat": "Flowers in the Philippines",
+"q": "Name a flower grown or found in the Philippines",
+"hint": "Any flowering plant or common flower name grown or found in the Philippines.",
+"strip": [
+"flower",
+"plant"
+],
+"tiers": {
+"P": [
+"Sampaguita|Jasmine",
+"Gumamela|Hibiscus",
+"Rosas|Rose",
+"Santan|Ixora",
+"Sunflower|Mirasol",
+"Orchid|Orkidyas"
+],
+"S": [
+"Ilang-Ilang|Ylang-ylang",
+"Waling-waling",
+"Kalachuchi|Plumeria|Frangipani",
+"Bougainvillea|Bugambilya",
+"Dama de Noche|Night-blooming Jasmine",
+"Lotus|Lotus Flower",
+"Chrysanthemum|Krisantemo|Mums",
+"Daisy",
+"Lily|Liryo",
+"Camia|Ginger Lily|White Ginger",
+"Cadena de Amor|Coral Vine",
+"Anthurium",
+"Poinsettia|Pascua",
+"Hydrangea",
+"Carnation|Karnasyon",
+"Cosmos",
+"Dahlia",
+"Zinnia"
+],
+"R": [
+"Champaca|Sampaka",
+"Tsitsirika|Periwinkle|Vinca",
+"Kamantigi|Balsam|Impatiens",
+"Kamuning|Orange Jasmine",
+"Katuray|Sesbania",
+"Banaba|Queen's Crape-Myrtle",
+"Pink Shower|Balayong|Cassia",
+"Rafflesia",
+"Jade Vine|Tayabak",
+"Torch Ginger",
+"Heliconia",
+"Alas-Kuwatro|Four O'Clock|Four O Clock",
+"Lantana",
+"Gladiola|Gladiolus"
+],
+"D": [
+"Pandakaki",
+"Sanggumay",
+"Medinilla",
+"Mussaenda",
+"Phalaenopsis|Moth Orchid",
+"Begonia"
+],
+"K": [
+"Hoya|Wax Plant",
+"Pitcher Plant|Nepenthes"
+]
+},
+"close": {
+"Cherry Blossom|Sakura": "Not native here; the Philippine look-alike is the Balayong.",
+"Tulip": "Tulips do not grow naturally in the Philippines."
+},
+"src": [
+"https://en.wikipedia.org/wiki/Waling-waling",
+"https://en.wikipedia.org/wiki/Strongylodon_macrobotrys"
+]
+},
+{
+"id": "ph_marine_creature",
+"diff": 1,
+"g": "nature",
+"cat": "Sea Creatures of the PH",
+"q": "Name a sea creature found in Philippine waters",
+"hint": "Any marine animal, from fish and mammals to shellfish and corals, found in Philippine seas.",
+"strip": [
+"sea",
+"marine"
+],
+"tiers": {
+"P": [
+"Whale Shark|Butanding|Whaleshark",
+"Pawikan|Sea Turtle|Turtle",
+"Dolphin|Lumba-lumba",
+"Dugong|Sea Cow",
+"Octopus|Pugita",
+"Clownfish|Nemo|Anemonefish",
+"Jellyfish|Dikya",
+"Crab|Alimango|Alimasag"
+],
+"S": [
+"Squid|Pusit",
+"Shrimp|Hipon",
+"Lobster",
+"Stingray|Pagi",
+"Manta Ray|Manta",
+"Starfish|Sea Star|Bituin",
+"Seahorse|Kabayong Dagat",
+"Giant Clam|Taklobo",
+"Sea Cucumber|Balat|Trepang",
+"Shark|Pating",
+"Whale|Balyena",
+"Coral|Korales",
+"Tahong|Mussel",
+"Talaba|Oyster",
+"Halaan|Clam",
+"Kapis|Capiz|Windowpane Oyster",
+"Sea Urchin",
+"Moray Eel|Moray",
+"Barracuda",
+"Nudibranch|Sea Slug",
+"Hammerhead Shark|Hammerhead"
+],
+"R": [
+"Thresher Shark|Thresher",
+"Whitetip Reef Shark|Whitetip",
+"Blacktip Reef Shark|Blacktip",
+"Hawksbill Turtle|Hawksbill",
+"Green Sea Turtle|Green Turtle",
+"Spinner Dolphin|Spinner",
+"Bottlenose Dolphin",
+"Pilot Whale",
+"Orca|Killer Whale",
+"Bryde's Whale",
+"Sperm Whale",
+"Blue Whale",
+"Humpback Whale",
+"Lionfish",
+"Napoleon Wrasse|Mameng",
+"Cuttlefish",
+"Sea Snake",
+"Mola Mola|Sunfish|Ocean Sunfish",
+"Sea Anemone",
+"Talangka",
+"Mantis Shrimp",
+"Crown-of-thorns Starfish|Crown of Thorns",
+"Scallop"
+],
+"D": [
+"Mandarinfish|Mandarin Fish",
+"Frogfish",
+"Blue-ringed Octopus",
+"Mimic Octopus",
+"Wunderpus",
+"Flamboyant Cuttlefish",
+"Pygmy Seahorse",
+"Chambered Nautilus|Nautilus",
+"Banded Sea Krait|Sea Krait",
+"Leatherback Turtle|Leatherback",
+"Olive Ridley Turtle|Olive Ridley"
+],
+"K": [
+"Ghost Pipefish",
+"Pegasus Sea Moth|Sea Moth",
+"Spanish Dancer"
+]
+},
+"close": {
+"Penguin": "Penguins do not live in tropical Philippine waters.",
+"Seal": "No seals live in Philippine waters."
+},
+"src": [
+"https://en.wikipedia.org/wiki/Fauna_of_the_Philippines"
+]
+},
+{
+"id": "ph_insect_bug",
+"diff": 1,
+"g": "nature",
+"cat": "Insects and Bugs in the PH",
+"q": "Name an insect or creepy-crawly found in the Philippines",
+"hint": "Any insect, spider or similar small creature, English or Filipino name.",
+"strip": [
+"insect",
+"bug"
+],
+"tiers": {
+"P": [
+"Langgam|Ant",
+"Lamok|Mosquito",
+"Ipis|Cockroach|Roach",
+"Langaw|Fly|Housefly",
+"Paru-paro|Butterfly|Paruparo",
+"Gagamba|Spider",
+"Bubuyog|Bee|Honeybee",
+"Alitaptap|Firefly",
+"Tutubi|Dragonfly",
+"Tipaklong|Grasshopper"
+],
+"S": [
+"Salagubang|Beetle",
+"Kuliglig|Cricket",
+"Putakti|Wasp|Hornet",
+"Anay|Termite",
+"Surot|Bedbug|Bed Bug",
+"Kuto|Louse|Lice",
+"Pulgas|Flea",
+"Gamu-gamo|Gamugamo|Moth",
+"Higad|Caterpillar",
+"Alakdan|Scorpion",
+"Alupihan|Centipede",
+"Suso|Snail",
+"Kuhol|Golden Apple Snail",
+"Bulate|Bulati|Earthworm|Worm",
+"Linta|Leech",
+"Garapata|Tick",
+"Tarantula",
+"Praying Mantis|Mantis",
+"Cicada"
+],
+"R": [
+"Rhinoceros Beetle|Unicorn Beetle",
+"Stag Beetle",
+"Atlas Moth",
+"Katydid",
+"Millipede",
+"Weaver Ant",
+"Fire Ant",
+"Army Ant",
+"Dung Beetle",
+"Stink Bug",
+"Water Strider",
+"Mole Cricket",
+"Ladybug|Ladybird",
+"Maggot|Uod",
+"Aphid"
+],
+"D": [
+"Palawan Birdwing|Trogonoptera Trojana",
+"Golden Birdwing|Troides Rhadamantus",
+"Jewel Beetle",
+"Assassin Bug",
+"Giant Water Bug"
+],
+"K": [
+"Philippine Leaf Insect|Leaf Insect|Walking Leaf",
+"Antlion|Doodlebug",
+"Stick Insect|Walking Stick"
+]
+},
+"close": {
+"Ahas|Snake": "A snake is a reptile, not a bug.",
+"Butiki|Lizard": "A lizard is a reptile, not a bug."
+},
+"src": [
+"https://en.wikipedia.org/wiki/Trogonoptera_trojana",
+"https://en.wikipedia.org/wiki/Phyllium_philippinicum"
+]
+},
+{
+"id": "ph_mountain",
+"diff": 2,
+"g": "places",
+"cat": "Mountains in the PH",
+"q": "Name a mountain in the Philippines",
+"hint": "Any named mountain, peak or volcano in the Philippines.",
+"strip": [
+"mt",
+"mount",
+"mountain",
+"peak",
+"volcano",
+"bundok"
+],
+"tiers": {
+"P": [
+"Apo|Mount Apo",
+"Pulag|Mount Pulag",
+"Mayon|Mayon Volcano",
+"Taal|Taal Volcano",
+"Pinatubo|Mount Pinatubo",
+"Makiling|Mount Makiling",
+"Banahaw|Mount Banahaw"
+],
+"S": [
+"Arayat",
+"Halcon",
+"Kanlaon|Canlaon",
+"Hibok-Hibok",
+"Pico de Loro",
+"Batulao",
+"Tapulao",
+"Guiting-Guiting",
+"Mantalingahan|Mantalingajan",
+"Samat",
+"Mariveles",
+"Maculot",
+"Talamitam",
+"Marami",
+"Ulap",
+"Ugo",
+"Bulusan",
+"Isarog",
+"Malindang",
+"Kitanglad",
+"Matutum",
+"Daguldol",
+"Gulugod Baboy",
+"Hamiguitan"
+],
+"R": [
+"Kalatungan",
+"Amuyao",
+"Data",
+"Dulang-dulang",
+"Madja-as|Madia-as",
+"San Cristobal|Cristobal",
+"Irada",
+"Iraya",
+"Ragang|Piapayungan",
+"Iriga|Asog",
+"Labo",
+"Malinao",
+"Cuernos de Negros|Cuernos",
+"Mandalagan",
+"Silay",
+"Natib",
+"Parker",
+"Biliran",
+"Alto Peak|Alto",
+"Mingan",
+"Dos Hermanos",
+"Anacuao",
+"Baco",
+"Calavite",
+"Malindig",
+"Santo Tomas",
+"Balatukan",
+"Cleopatra's Needle|Cleopatra Needle"
+],
+"D": [
+"Cabalian",
+"Maripipi",
+"Kampalili",
+"Candalaga",
+"Binuluan",
+"Ambalatungan",
+"Tabayoc",
+"Sicapoo",
+"Osdung",
+"Kalawitan|Cauitan",
+"Pocdol",
+"Bud Dajo",
+"Maagnaw",
+"Lumuluyaw",
+"Tagubud",
+"Victoria|Victoria Peak",
+"Negron",
+"Balikabok",
+"Dome Peak",
+"Saw Tooth"
+],
+"K": [
+"Mabolinoc",
+"Cuadrado",
+"Pinoonan",
+"Pawoi",
+"Mongoto",
+"Nangaoto",
+"Tinadagan",
+"Tumatangas"
+]
+},
+"close": {
+"Everest": "Not in the Philippines."
+},
+"src": [
+"https://en.wikipedia.org/wiki/List_of_mountains_in_the_Philippines"
+]
+},
+{
+"id": "ph_river",
+"diff": 2,
+"g": "places",
+"cat": "Rivers in the Philippines",
+"q": "Name a river in the Philippines",
+"hint": "Any named river in the Philippines.",
+"strip": [
+"river",
+"rio",
+"ilog"
+],
+"tiers": {
+"P": [
+"Pasig",
+"Cagayan|Rio Grande de Cagayan",
+"Marikina",
+"Agusan"
+],
+"S": [
+"Pampanga",
+"Abra",
+"Agno",
+"Bicol",
+"Chico",
+"Pagsanjan",
+"Tullahan",
+"San Juan",
+"Magat",
+"Angat",
+"Davao",
+"Cagayan de Oro|CDO",
+"Jalaur",
+"Zapote",
+"Meycauayan",
+"Paranaque",
+"Pulangi",
+"Rio Grande de Mindanao|Mindanao River"
+],
+"R": [
+"Pansipit",
+"Calumpang",
+"Umiray",
+"Bued",
+"Amburayan",
+"Ilagan",
+"Aklan",
+"Iloilo",
+"Panay",
+"Loboc",
+"Abatan",
+"Inabanga",
+"Agus",
+"Tagoloan",
+"Libuganon",
+"Tagum",
+"Mandulog",
+"Surigao",
+"Buayan",
+"Santo Tomas",
+"Bacoor",
+"Navotas",
+"Cabuyao",
+"Balili"
+],
+"D": [
+"Hilabangan",
+"Sibalom",
+"Tigum",
+"Catubig",
+"Catarman",
+"Pambujan",
+"Ulot",
+"Butuanon",
+"Matutinao",
+"Malbasag",
+"Subangdaku",
+"Banica",
+"Mambusao",
+"Batiano",
+"Anilao",
+"Talabaan",
+"Manticao",
+"Initao",
+"Guagua",
+"Malungon",
+"Siniloan",
+"Tunasan",
+"Yawa",
+"Padsan",
+"Morong",
+"Pangil",
+"Lobo",
+"Bunggo"
+],
+"K": [
+"Lawaye",
+"Mangangate",
+"Sapang Baho",
+"Silmugi",
+"Kamputhaw",
+"Maliksi",
+"Bojo"
+]
+},
+"close": {},
+"src": [
+"https://en.wikipedia.org/wiki/List_of_rivers_of_the_Philippines"
+]
+},
+{
+"id": "ph_lake",
+"diff": 2,
+"g": "places",
+"cat": "Lakes in the Philippines",
+"q": "Name a lake in the Philippines",
+"hint": "Any named lake, crater lake or reservoir lake in the Philippines.",
+"strip": [
+"lake"
+],
+"tiers": {
+"P": [
+"Taal",
+"Laguna de Bay|Laguna Lake|Laguna",
+"Lanao",
+"Sampaloc"
+],
+"S": [
+"Buhi",
+"Bato",
+"Naujan",
+"Mainit",
+"Sebu",
+"Pinatubo",
+"Caliraya",
+"Pandin",
+"Yambo",
+"Paoay",
+"Danao",
+"Venado",
+"Apo",
+"Bulusan",
+"Balinsasayao",
+"Buluan",
+"Mapanuepe",
+"Ambuklao",
+"Magat",
+"Pantabangan",
+"La Mesa",
+"Lumot",
+"Manguao",
+"Kayangan"
+],
+"R": [
+"Duminagat",
+"Butig",
+"Nailig",
+"Mahokdum",
+"Gunao",
+"Leonard",
+"Ernestine",
+"Timpuok",
+"Tikub|Ticob",
+"Lumao",
+"Pulog",
+"Sapa",
+"Seit",
+"Sani",
+"Singuan",
+"Libuao",
+"Himbang",
+"Cabalian",
+"Baao",
+"Alligator|Tadlac",
+"Wood",
+"Maughan"
+],
+"D": [
+"Bababu",
+"Balanan",
+"Basak",
+"Bito",
+"Bunot",
+"Calibato",
+"Camannauan",
+"Candelaria",
+"Capahayan",
+"Catol",
+"Dagianan",
+"Dakula",
+"Dapao",
+"Dasay",
+"Kabalin-an",
+"Kalanganan",
+"Looc"
+],
+"K": [
+"Malimanga",
+"Muhikap",
+"Nalapan",
+"Napalit",
+"Nunungan",
+"Palakpakin",
+"Panamao",
+"Pinag-ulbuan",
+"San Marcos",
+"San Roque",
+"Sungculan",
+"Uacon",
+"Yagumyum",
+"Mabilog"
+]
+},
+"close": {
+"Pasig": "That is a river, not a lake."
+},
+"src": [
+"https://en.wikipedia.org/wiki/List_of_lakes_of_the_Philippines"
+]
+},
+{
+"id": "ph_waterfall",
+"diff": 2,
+"g": "places",
+"cat": "Waterfalls in the PH",
+"q": "Name a waterfall in the Philippines",
+"hint": "Any named waterfall or falls in the Philippines.",
+"strip": [
+"falls",
+"fall",
+"waterfall",
+"waterfalls"
+],
+"tiers": {
+"P": [
+"Pagsanjan",
+"Maria Cristina",
+"Tinago",
+"Kawasan",
+"Hinulugang Taktak"
+],
+"S": [
+"Tamaraw",
+"Aliwagwag",
+"Tinuy-an",
+"Mantayupan",
+"Casaroro",
+"Tangadan",
+"Katibawasan",
+"Pulangbato|Pulang Bato",
+"Bomod-ok|Bomod-Od",
+"Tappiya",
+"Kabigan",
+"Daranak",
+"Hulugan",
+"Asik-Asik",
+"Seven Falls|Lake Sebu Seven Falls",
+"Cambugahay",
+"Ditumabo|Ditumbao|Mother Falls",
+"Tumalog",
+"Buruwisan",
+"Mag-aso",
+"Bigaho",
+"Magkawas"
+],
+"R": [
+"Hamiguit",
+"Tudaya",
+"Lulugayan",
+"Lugason",
+"Nadsadjan",
+"Mintusok",
+"Cantico",
+"Tuasan",
+"Sagpulon",
+"Bugtong Bato",
+"Bulingan",
+"Merloquet",
+"Aliw",
+"Inambakan",
+"Hikong Bente",
+"Mimbalot",
+"Laswitan",
+"Aguinid",
+"Alalum",
+"El Kabayo",
+"Kaparkan",
+"Ulan-Ulan"
+],
+"D": [
+"Tukuran",
+"Pulang Tubiq",
+"Lunzuran",
+"Bokong"
+],
+"K": [
+"Niludhan",
+"Bantakay"
+]
+},
+"close": {
+"Iguazu": "Not in the Philippines.",
+"Niagara": "Not in the Philippines."
+},
+"src": [
+"https://www.gamintraveler.com/2023/11/15/waterfalls-in-the-philippines/"
+]
+},
+{
+"id": "ph_bay_gulf_strait_sea",
+"diff": 2,
+"g": "places",
+"cat": "Bays Gulfs Straits Seas",
+"q": "Name a bay, gulf, strait or sea in or around the Philippines",
+"hint": "Any named bay, gulf, strait, channel, passage or sea in or bordering the Philippines.",
+"strip": [
+"bay",
+"gulf",
+"strait",
+"sea",
+"channel",
+"passage",
+"pass",
+"sound"
+],
+"tiers": {
+"P": [
+"Manila Bay|Manila",
+"Subic Bay|Subic",
+"Sulu Sea|Sulu",
+"Philippine Sea",
+"Lingayen Gulf|Lingayen"
+],
+"S": [
+"Davao Gulf|Davao",
+"Leyte Gulf|Leyte",
+"Honda Bay|Honda",
+"San Juanico Strait|San Juanico",
+"San Bernardino Strait|San Bernardino",
+"Surigao Strait|Surigao",
+"Tanon Strait|Tanon",
+"Verde Island Passage|Verde Island",
+"Celebes Sea|Celebes",
+"Visayan Sea|Visayan",
+"Bohol Sea|Bohol",
+"Camotes Sea|Camotes",
+"Sibuyan Sea|Sibuyan",
+"Luzon Strait",
+"Moro Gulf|Moro",
+"Sarangani Bay|Sarangani",
+"Balayan Bay|Balayan",
+"Tayabas Bay|Tayabas"
+],
+"R": [
+"Babuyan Channel",
+"Balintang Channel",
+"Mindoro Strait",
+"Illana Bay|Illana",
+"Ormoc Bay|Ormoc",
+"Carigara Bay|Carigara",
+"Sogod Bay|Sogod",
+"Lamon Bay|Lamon",
+"Ragay Gulf|Ragay",
+"Albay Gulf",
+"Asid Gulf|Asid",
+"Panay Gulf",
+"Macajalar Bay|Macajalar",
+"Panguil Bay|Panguil",
+"Iligan Bay",
+"Butuan Bay",
+"Pagadian Bay",
+"Dingalan Bay|Dingalan",
+"Baler Bay",
+"Bacuit Bay|Bacuit",
+"Ulugan Bay|Ulugan",
+"Malampaya Sound|Malampaya",
+"San Miguel Bay",
+"Sorsogon Bay",
+"Guimaras Strait|Guimaras",
+"Basilan Strait|Basilan",
+"Sibutu Passage|Sibutu",
+"Pujada Bay|Pujada",
+"Lianga Bay|Lianga",
+"Nasugbu Bay|Nasugbu",
+"Batangas Bay",
+"Calancan Bay|Calancan"
+],
+"D": [
+"Jintotolo Channel|Jintotolo",
+"Ticao Pass|Ticao",
+"Burias Pass|Burias",
+"Dumanquilas Bay|Dumanquilas",
+"Pagapas Bay|Pagapas",
+"Mariveles Bay|Mariveles",
+"Coron Bay"
+],
+"K": [
+"Casiguran Sound|Casiguran",
+"Cuyo East Pass"
+]
+},
+"close": {},
+"src": [
+"https://en.wikipedia.org/wiki/List_of_bays_of_the_Philippines"
+]
+},
+{
+"id": "ph_medicinal_herb",
+"diff": 2,
+"g": "culture",
+"cat": "Pinoy Herbal Remedies",
+"q": "Name a medicinal plant or herb used in the Philippines",
+"hint": "Any plant used in Filipino herbal medicine (halamang gamot), by Filipino or English name.",
+"strip": [
+"herb",
+"plant",
+"leaves",
+"leaf",
+"dahon"
+],
+"tiers": {
+"P": [
+"Lagundi",
+"Sambong",
+"Malunggay|Moringa",
+"Bayabas|Guava",
+"Ampalaya|Bitter Gourd|Bitter Melon",
+"Bawang|Garlic",
+"Luya|Ginger",
+"Sabila|Aloe Vera|Aloe"
+],
+"S": [
+"Akapulko|Akapulco|Ringworm Bush",
+"Niyog-niyogan",
+"Pansit-pansitan|Ulasimang Bato|Peperomia",
+"Yerba Buena|Peppermint|Mint",
+"Tsaang Gubat",
+"Tawa-tawa|Gatas-gatas",
+"Oregano",
+"Makabuhay",
+"Banaba",
+"Kalamansi|Calamansi",
+"Tanglad|Lemongrass",
+"Luyang Dilaw|Turmeric",
+"Sampalok|Tamarind",
+"Guyabano|Soursop",
+"Papaya|Papaya Leaves",
+"Gumamela|Hibiscus",
+"Pandan"
+],
+"R": [
+"Mayana",
+"Kakawate|Madre de Cacao",
+"Kataka-taka|Katakataka|Miracle Leaf",
+"Balanoy|Basil|Sweet Basil",
+"Atis|Sugar Apple",
+"Saluyot",
+"Karot|Carrot",
+"Mabolo",
+"Adelfa|Oleander",
+"Kamias|Bilimbi"
+],
+"D": [
+"Ikmo|Betel Leaf",
+"Takip-kuhol|Gotu Kola",
+"Hagonoy|Siam Weed",
+"Makahiya|Sensitive Plant|Touch-me-not"
+],
+"K": [
+"Alagaw",
+"Tsitsirika|Periwinkle|Vinca"
+]
+},
+"close": {},
+"src": [
+"https://www.philippineherbalmedicine.org/medicinal_plants.htm"
+]
+},
+{
+"id": "pagasa_typhoon_names",
+"diff": 2,
+"g": "nature",
+"cat": "PAGASA Typhoon Names",
+"q": "Name a name PAGASA has used for a typhoon",
+"hint": "Any name on PAGASA's 2025 or 2026 lists or backup names, or the local name of a famous past storm.",
+"strip": [],
+"tiers": {
+"P": [
+"Yolanda|Haiyan",
+"Ondoy|Ketsana",
+"Odette",
+"Ulysses"
+],
+"S": [
+"Rolly",
+"Pablo",
+"Sendong",
+"Pepeng",
+"Milenyo",
+"Reming",
+"Glenda",
+"Ruby",
+"Karding",
+"Paeng",
+"Ompong|Mangkhut",
+"Kristine",
+"Carina",
+"Enteng",
+"Pepito",
+"Uwan",
+"Tino",
+"Egay",
+"Maring",
+"Lando",
+"Opong",
+"Nando"
+],
+"R": [
+"Agaton",
+"Florita",
+"Jolina",
+"Frank",
+"Crising",
+"Dante",
+"Emong",
+"Auring",
+"Bising",
+"Fabian",
+"Gorio",
+"Huaning",
+"Isang",
+"Jacinto",
+"Kiko",
+"Lannie",
+"Mirasol",
+"Paolo",
+"Quedan",
+"Ramil",
+"Salome",
+"Verbena",
+"Wilma",
+"Yasmin",
+"Zoraida"
+],
+"D": [
+"Ada",
+"Basyang",
+"Caloy",
+"Domeng",
+"Ester",
+"Francisco",
+"Gardo",
+"Henry",
+"Inday",
+"Josie",
+"Kiyapo",
+"Luis",
+"Maymay",
+"Neneng",
+"Obet",
+"Pilandok",
+"Queenie",
+"Rosal",
+"Samuel",
+"Tomas",
+"Umberto",
+"Venus",
+"Waldo",
+"Yayang",
+"Zeny"
+],
+"K": [
+"Alamid",
+"Bruno",
+"Conching",
+"Dolor",
+"Ernie",
+"Florante",
+"Gerardo",
+"Hernan",
+"Isko",
+"Jerome"
+]
+},
+"close": {},
+"src": [
+"https://www.philstar.com/headlines/2026/01/02/2498190/pagasa-bares-new-roster-cyclone-names",
+"https://www.spot.ph/newsfeatures/policy/110763/list-typhoon-names-in-the-philippines-for-2025-a5229-20250102"
+]
+},
+{
+"id": "ph_national_park",
+"diff": 3,
+"g": "places",
+"cat": "Parks and Protected Areas",
+"q": "Name a national park or protected area in the Philippines",
+"hint": "Any national park, natural park, wildlife sanctuary or protected landscape/seascape in the Philippines.",
+"strip": [
+"national",
+"park",
+"natural",
+"protected",
+"landscape",
+"seascape",
+"monument",
+"mt",
+"mount",
+"volcano",
+"marine",
+"reserve",
+"wildlife",
+"sanctuary",
+"managed",
+"resource",
+"area",
+"game",
+"preserve"
+],
+"tiers": {
+"P": [
+"Tubbataha Reefs|Tubbataha Reef|Tubbataha",
+"Puerto Princesa Underground River|Puerto Princesa Subterranean River|Underground River",
+"Hundred Islands",
+"Mount Pulag|Pulag",
+"Mayon Volcano|Mayon",
+"Taal Volcano|Taal",
+"Chocolate Hills"
+],
+"S": [
+"Mount Apo|Apo",
+"Mount Kanlaon|Kanlaon",
+"Mount Makiling|Makiling",
+"Mount Arayat|Arayat",
+"Mount Banahaw|Banahaw",
+"Apo Reef",
+"Biak-na-Bato",
+"Siargao Islands|Siargao",
+"El Nido-Taytay|El Nido",
+"Hamiguitan Range|Hamiguitan",
+"Mount Kitanglad|Kitanglad",
+"Mount Pinatubo|Pinatubo",
+"Mount Isarog|Isarog"
+],
+"R": [
+"Mount Malindang|Malindang",
+"Mount Matutum|Matutum",
+"Bulusan Volcano|Bulusan",
+"Agusan Marsh",
+"Tanon Strait",
+"Sagay Marine Reserve|Sagay",
+"Quezon National Park",
+"Paoay Lake",
+"Naujan Lake|Lake Naujan",
+"Mounts Iglit-Baco|Iglit-Baco",
+"Northern Sierra Madre|Sierra Madre",
+"Balbalasang-Balbalan|Balbalasang",
+"Calauit Island|Calauit",
+"Las Pinas-Paranaque Wetland Park|LPPCHEA|Las Pinas-Paranaque Critical Habitat",
+"Mount Kalatungan|Kalatungan",
+"Guiting-Guiting",
+"Palaui Island|Palaui",
+"Penablanca",
+"Batanes",
+"Turtle Islands",
+"Aurora Memorial"
+],
+"D": [
+"Rajah Sikatuna",
+"Mantalingahan",
+"Taklong Island|Taklong",
+"Sarangani Bay",
+"Liguasan Marsh",
+"Lake Danao",
+"Hilong-Hilong",
+"Palay-palay Mataas na Gulod",
+"Bataan Natural Park|Bataan",
+"Cleopatra's Needle",
+"Upper Marikina River Basin",
+"Apo Island"
+],
+"K": [
+"Bessang Pass",
+"Marinduque Wildlife Sanctuary|Marinduque"
+]
+},
+"close": {
+"Boracay": "A tourist island, not a protected area.",
+"Luneta|Rizal Park": "A city park, not a protected area."
+},
+"src": [
+"https://en.wikipedia.org/wiki/List_of_protected_areas_of_the_Philippines"
+]
+}
+]

@@ -1,0 +1,861 @@
+[
+ {
+  "id": "christmas_song_opm",
+  "diff": 1,
+  "g": "music",
+  "cat": "Filipino Christmas song",
+  "q": "Name a Filipino Christmas song",
+  "hint": "Any Christmas carol or OPM Christmas song in Filipino or by Filipino composers.",
+  "strip": [],
+  "tiers": {
+   "P": [
+    "Ang Pasko ay Sumapit|Pasko ay Sumapit",
+    "Christmas in Our Hearts",
+    "Pasko Na Naman",
+    "Noche Buena",
+    "Kumukutikutitap",
+    "Namamasko|Sa Maybahay ang Aming Bati",
+    "Miss Kita Kung Christmas",
+    "Pasko Na Sinta Ko",
+    "Payapang Daigdig"
+   ],
+   "S": [
+    "Christmas Bonus",
+    "Sana Ngayong Pasko",
+    "Tuloy na Tuloy Pa Rin ang Pasko|Tuloy na Tuloy ang Pasko",
+    "Bro Ikaw ang Star ng Pasko",
+    "Thank You Ang Babait Ninyo",
+    "Himig ng Pasko|Himig Pasko",
+    "Kasadya ni'ng Taknaa|Kasadya Ning Taknaa",
+    "Christmas Won't Be the Same Without You",
+    "A Perfect Christmas",
+    "Pasko Na!",
+    "Heto Na Naman",
+    "Parang Hindi Pasko",
+    "Pasko sa Puso Ko",
+    "Merry Christmas Nasaan Ka Man"
+   ],
+   "R": [
+    "Sa Paskong Darating",
+    "Hele ni Inay",
+    "Pasko ng Paglaya",
+    "Emmanuel",
+    "Gumising",
+    "Himig ng Hangin",
+    "Maligayang Pasko",
+    "Noong Paskong Una",
+    "Narito Na Ang Pasko",
+    "A Wish on Christmas Night",
+    "Christmas Past",
+    "Pasko Para Sa Lahat",
+    "Panuluyan",
+    "Silent Night Na Naman",
+    "Christmas With You",
+    "Disyembre Na Naman",
+    "Pasko sa Pinas",
+    "Your Christmas Girl",
+    "Kampana ng Simbahan",
+    "Daigon",
+    "Pasko ang Damdamin",
+    "Bituin"
+   ],
+   "D": [
+    "Sa Araw ng Pasko",
+    "Kung Kailan Pasko",
+    "Ngayong Pasko",
+    "Noo'y Pasko Rin",
+    "Soon It's Christmas",
+    "Sa Pasko Sana'y Magbalik",
+    "A Christmas Greeting",
+    "Nasaan Ka sa Pasko",
+    "Di Ba't Pasko'y Pag-ibig",
+    "Oyayi",
+    "Bisperas",
+    "Kahit Na Abril ay Parang Pasko pa Rin",
+    "Pagsapit ng Pasko",
+    "Where You Are"
+   ],
+   "K": [
+    "Paskong Nagdaan",
+    "Sanggol sa Sabsaban",
+    "Pikpiripikpik|Pikpiripikpik Naririnig Mo Ba",
+    "Everyday is Christmas Day"
+   ]
+  },
+  "close": {
+   "Jingle Bells": "Not a Filipino song.",
+   "Silent Night": "Not a Filipino song."
+  },
+  "src": [
+   "https://en.wikipedia.org/wiki/Ang_pasko_ay_sumapit"
+  ]
+ },
+ {
+  "id": "christmas_station_id_song",
+  "diff": 3,
+  "g": "tv",
+  "cat": "Christmas station ID song",
+  "q": "Name a Philippine TV network Christmas station ID song",
+  "hint": "Theme song of an ABS-CBN, GMA or TV5 Christmas station ID since 2002.",
+  "strip": [],
+  "tiers": {
+   "P": [
+    "Bro Ikaw ang Star ng Pasko|Star ng Pasko",
+    "Thank You Ang Babait Ninyo",
+    "Ikaw ang Liwanag at Ligaya",
+    "Da Best ang Pasko ng Pilipino"
+   ],
+   "S": [
+    "Just Love Ngayong Christmas",
+    "Family is Forever",
+    "Family is Love",
+    "Pasko ang Pinakamagandang Kwento|Pasko Ang Pinakamagandang Kuwento",
+    "MaGMAhalan Tayo Ngayong Pasko",
+    "Kapuso Kayo ang Star ng Aming Pasko",
+    "Isang Pamilya Isang Puso Ngayong Pasko|Put a Little Love in Your Heart",
+    "May Katuparan ang Hiling sa Kapamilyang Kapiling",
+    "Merry ang Pasko",
+    "Kay Sayang Pasko Na Naman",
+    "Lumiliwanag ang Mundo sa Kwento ng Pasko"
+   ],
+   "R": [
+    "Ngayong Pasko Magniningning ang Pilipino",
+    "Magkasama Tayo sa Kwento ng Pasko",
+    "Thank You For The Love",
+    "Isang Pamilya Tayo Ngayong Pasko",
+    "Tayo ang Ligaya ng Isa't Isa",
+    "Our Stories Shine This Christmas",
+    "Mas Liligaya Ang Pasko",
+    "Ang Sarap ng Paskong Kapuso",
+    "Pasko ng Kapuso",
+    "Love Shines",
+    "Magic ng Pasko",
+    "Puso ng Pasko",
+    "Walang Mag-iisa Ngayong Pasko",
+    "Ang Bango ng Pasko",
+    "Share the Love",
+    "Regalo ng Kapuso",
+    "Make Christmas Everyday",
+    "Andito Tayo Para Sa Isa't Isa",
+    "Tuloy Pa Rin ang Pasko"
+   ],
+   "D": [
+    "Sama-Sama Tayong Mag-Pasalove Ngayong Pasko",
+    "MaGMAhalan Nang Buong Puso",
+    "Love Together Hope Together",
+    "Love is Us This Christmas",
+    "Feeling Blessed Ngayong Pasko",
+    "Feel na Feel Ang Paskong Kapatid",
+    "Walang Patid Ang Paskong Kapatid",
+    "Hatid-Saya Ang Paskong Kapatid",
+    "Paskong Pinoy It's Giving",
+    "Love Joy Hope Sabay Tayo Ngayong Pasko",
+    "Share the Blessing Ngayong Pasko",
+    "Krismas Mas Mas Masaya",
+    "Happy Happy Kidsmas"
+   ],
+   "K": [
+    "Merry Christmas 2 U",
+    "Sa Pasko Sasapit Din",
+    "Liwanag Natin ang Isa't Isa",
+    "Ngayong Pasko FlexTheKindness|Flex the Kindness",
+    "Parating Na ang Pasko"
+   ]
+  },
+  "close": {},
+  "src": [
+   "https://en.wikipedia.org/wiki/Ang_pasko_ay_sumapit",
+   "https://en.wikipedia.org/wiki/Star_ng_Pasko"
+  ]
+ },
+ {
+  "id": "filipino_folk_song_kundiman",
+  "diff": 1,
+  "g": "music",
+  "cat": "Filipino folk song",
+  "q": "Name a Filipino folk song or kundiman",
+  "hint": "Traditional awiting bayan from any region, children's folk songs or classic kundiman.",
+  "strip": [],
+  "tiers": {
+   "P": [
+    "Bahay Kubo",
+    "Leron Leron Sinta|Leron Leron",
+    "Paruparong Bukid|Paru-parong Bukid",
+    "Magtanim Ay Di Biro|Magtanim",
+    "Sitsiritsit|Sitsiritsit Alibangbang",
+    "Bayan Ko",
+    "Dahil Sa Iyo"
+   ],
+   "S": [
+    "Pamulinawen",
+    "Dandansoy",
+    "Manang Biday",
+    "Sarung Banggi|Sarong Banggi",
+    "Atin Cu Pung Singsing",
+    "Ili-ili Tulog Anay",
+    "Mutya ng Pasig",
+    "Pen Pen de Sarapen",
+    "Ako May Lobo|Ako Ay May Lobo",
+    "Tong Tong Tong Pakitong-kitong",
+    "Sampung Mga Daliri",
+    "Tatlong Bibe",
+    "Ugoy ng Duyan|Sa Ugoy ng Duyan"
+   ],
+   "R": [
+    "Matud Nila",
+    "Rosas Pandan",
+    "Usahay",
+    "Lawiswis Kawayan",
+    "Ay Kalisud",
+    "Pitong Gatang",
+    "Doon Po Sa Amin",
+    "Nasaan Ka Irog",
+    "Jocelynang Baliwag",
+    "Naraniag a Bulan|O Naraniag a Bulan",
+    "Deting Tanaman Pale",
+    "No Te Vayas de Zamboanga",
+    "Bituing Marikit"
+   ],
+   "D": [
+    "Ako Ining Kailu",
+    "Idoy Uday",
+    "Ing Manai",
+    "Viva Senor Sto Nino|Viva Senor Santo Nino",
+    "Kasadya ni'ng Taknaa|Kasadya Ning Taknaa",
+    "Daigon"
+   ],
+   "K": [
+    "So Payao",
+    "Melogo y Aya"
+   ]
+  },
+  "close": {
+   "Lupang Hinirang": "That is the national anthem, not a folk song."
+  },
+  "src": [
+   "https://en.wikipedia.org/wiki/Pinoy_folk"
+  ]
+ },
+ {
+  "id": "filipino_rapper_hiphop",
+  "diff": 2,
+  "g": "music",
+  "cat": "Filipino rapper",
+  "q": "Name a Filipino rapper or hip hop act",
+  "hint": "Any Filipino or Filipino-American rapper or rap group.",
+  "strip": [],
+  "tiers": {
+   "P": [
+    "Gloc-9|Gloc 9",
+    "Francis Magalona|Francis M|FrancisM",
+    "Andrew E.|Andrew E",
+    "Shanti Dope",
+    "Flow G",
+    "Skusta Clee",
+    "Michael V.|Michael V|Bitoy"
+   ],
+   "S": [
+    "Loonie",
+    "Abra",
+    "Smugglaz",
+    "apl.de.ap|Apl de Ap",
+    "Yuridope",
+    "Bassilyo",
+    "Dello",
+    "Ex Battalion",
+    "Sinio",
+    "Ron Henley"
+   ],
+   "R": [
+    "Curse One",
+    "Aikee",
+    "Pricetagg",
+    "Quest",
+    "Jekkpot",
+    "Ruby Ibarra",
+    "Rapasia",
+    "Death Threat",
+    "Salbakuta",
+    "Pamilia Dimagiba",
+    "Karencitta",
+    "Ez Mil",
+    "Hev Abi"
+   ],
+   "D": [
+    "Thavawenyoz",
+    "Zambo Top Dogz",
+    "Pikaso",
+    "Audible",
+    "Krook",
+    "J.O.L.O.|JOLO",
+    "Stick Figgas",
+    "8 Ballin'|8 Ballin",
+    "JMara",
+    "Fateeha",
+    "VVS Collective",
+    "Microphone Mechanics",
+    "Rocky Rivera",
+    "Klassy",
+    "Xam Penalba|The Bigg X"
+   ],
+   "K": [
+    "Dice and K9|Mobbstarr",
+    "Dyords Javier",
+    "Vincent Daffalong"
+   ]
+  },
+  "close": {
+   "Chad Hugo": "He is a producer, not a rapper."
+  },
+  "src": [
+   "https://en.wikipedia.org/wiki/Pinoy_hip-hop"
+  ]
+ },
+ {
+  "id": "metropop_festival_song",
+  "diff": 3,
+  "g": "music",
+  "cat": "Metropop festival song",
+  "q": "Name a song from the Metro Manila Popular Music Festival",
+  "hint": "Winning or notable finalist songs of Metropop, 1978-1985 and the GMA revival 1996-2003.",
+  "strip": [],
+  "tiers": {
+   "P": [
+    "Anak",
+    "Till I Met You",
+    "Kay Ganda ng Ating Musika",
+    "Bulag Pipi at Bingi|Bulag Pipi at Bingi Isang Pag-aalay"
+   ],
+   "S": [
+    "Pagdating Mo",
+    "Narito Ako",
+    "Ibig Kong Ibigin Ka",
+    "Ang Dampa sa Gulod",
+    "Minsan Pa",
+    "Ewan",
+    "Lupa",
+    "Umagang Kay Ganda",
+    "Isang Mundo Isang Awit",
+    "Babae Ka",
+    "Pain",
+    "Salamat Salamat Musika"
+   ],
+   "R": [
+    "Ikaw Ako Tayo|Ikaw Ako Tayo Magkakapatid",
+    "Nandoon Na Nawala Pa",
+    "Sino Ang Baliw",
+    "Kahit Konti",
+    "Magsimula Ka",
+    "Kahit La La La",
+    "Give Me a Chance",
+    "Isang Dakot",
+    "A Smile in Your Heart",
+    "Mga Kulay",
+    "Falling in Love Again",
+    "Kinabukasan",
+    "Pag-Asa ng Mundo",
+    "You're My Home",
+    "Pilipino Ako|Pilipino Ako Ito Ang Alay Ko"
+   ],
+   "D": [
+    "Buhay Pag-asa|Buhay",
+    "Pag-ibig Mo Pag-ibig Ko",
+    "Ako'y Ako",
+    "Part of the Way",
+    "Musika Lata Sipol at La La La|Musika Lata Sipol",
+    "Sometimes You Just Know",
+    "Mabuti Pa Sila",
+    "Clara's Eyes"
+   ],
+   "K": [
+    "Uhaw Na Lupa",
+    "Anting-Anting",
+    "Heaven Sent",
+    "Delikado Delikadesa"
+   ]
+  },
+  "close": {},
+  "src": [
+   "https://en.wikipedia.org/wiki/Metro_Manila_Popular_Music_Festival"
+  ]
+ },
+ {
+  "id": "himig_handog_metropop_song",
+  "diff": 3,
+  "g": "music",
+  "cat": "Himig Handog / Metropop song",
+  "q": "Name a Himig Handog or 1990s-2000s Metropop festival song",
+  "hint": "Winner or finalist of Himig Handog (2000 onward) or GMA's Metropop Song Festival (1996-2003).",
+  "strip": [],
+  "tiers": {
+   "P": [
+    "Titibo-Tibo",
+    "Mabagal",
+    "Marupok",
+    "Anong Nangyari Sa Ating Dalawa"
+   ],
+   "S": [
+    "Dalawang Letra",
+    "Sa Mga Bituin Na Lang Ibubulong",
+    "Mahal Ko O Mahal Ako",
+    "Kailan Kita Mamahalin",
+    "Tara Tena",
+    "Kung Ako Na Lang Sana",
+    "Papahiram",
+    "Kurba",
+    "Wag Paglaruan",
+    "Nasa Iyo na ang Lahat",
+    "Si Ka Bayani",
+    "Clara's Eyes"
+   ],
+   "R": [
+    "Can't Stop Loving You",
+    "Forever and a Day",
+    "Pretend That I Don't Love You",
+    "Buti Na Lang",
+    "Mabuti Pa Sila",
+    "Tayo Pa Rin",
+    "Paano Na",
+    "Ganyan Ako",
+    "Sometimes You Just Know",
+    "Heaven Sent",
+    "Pag-Uwi",
+    "Kawikaan",
+    "Malayo Man Malapit Din",
+    "You Make Me Smile",
+    "Bring Back the Times",
+    "Hanggang Wakas",
+    "If You Ever Change Your Mind",
+    "Scared to Death",
+    "Kahit Na",
+    "Taliwala",
+    "ATM|ATM Ang Tanging Mamahalin",
+    "Ghostwriter",
+    "Buhi",
+    "Tulala"
+   ],
+   "D": [
+    "Para Sa Inyo 'Tong Kanta Kong 'To|Para Sa Inyo Tong Kanta Kong To",
+    "If I Could",
+    "Shine",
+    "MHWG|Mahiwaga",
+    "Dili Nalang",
+    "Langit Lupa",
+    "Salamat Nga Wala Na Ta"
+   ],
+   "K": [
+    "Delikado Delikadesa",
+    "Aawitin Ko Ang Awit Mo"
+   ]
+  },
+  "close": {},
+  "src": [
+   "https://en.wikipedia.org/wiki/Himig_Handog",
+   "https://en.wikipedia.org/wiki/Metro_Manila_Popular_Music_Festival"
+  ]
+ },
+ {
+  "id": "philpop_festival_song",
+  "diff": 3,
+  "g": "music",
+  "cat": "Philpop song",
+  "q": "Name a song from the Philippine Popular Music Festival (Philpop)",
+  "hint": "Finalist or winner of Philpop, 2012-2020.",
+  "strip": [],
+  "tiers": {
+   "P": [
+    "Binibini sa MRT",
+    "Dati",
+    "Salbabida",
+    "Torpe Song"
+   ],
+   "S": [
+    "Di Na Muli",
+    "Nanay Tatay",
+    "Bawat Hakbang",
+    "Tayo-tayo Lang",
+    "Takusa",
+    "Sa Ibang Mundo",
+    "Triangulo",
+    "Walang Hanggan",
+    "Papel",
+    "Askal",
+    "Musikaw",
+    "Pabili Po",
+    "Suyo",
+    "Kung Di Man",
+    "Pahuway"
+   ],
+   "R": [
+    "Sa'yo Na Lang Ako",
+    "Segundo",
+    "Kontrabida",
+    "Slowdancing",
+    "Piso",
+    "Brown",
+    "Time Machine",
+    "Space",
+    "Pansamantagal",
+    "Awit Mo'y Nandito Pa",
+    "Babalikan Mo Rin Ako",
+    "Kung Akin Lang Ang Langit",
+    "Qrush On You",
+    "Araw Ulap Langit",
+    "Lahat",
+    "Tinatangi",
+    "Sintunado",
+    "Kahon",
+    "Dumadagundong",
+    "Baliw sa Ex-Boyfriend Ko",
+    "Tama Na",
+    "Pilipit",
+    "Kariton",
+    "Laon Ako",
+    "Balikan",
+    "Lunod",
+    "Mapa",
+    "Para Kay Catriona"
+   ],
+   "D": [
+    "Himig ng Panahon",
+    "Dulo ng Dila",
+    "Bigtime",
+    "Negastar",
+    "Kesa",
+    "Minsa'y Isang Bansa",
+    "Hangout Lang",
+    "NGSB|No Girlfriend Since Break",
+    "Langit Umaawit",
+    "Dear Heart",
+    "Kilig",
+    "Nasaan",
+    "Tanging Pag-asa Ko",
+    "Friday Night",
+    "Stars are Aligned",
+    "Loco De Amor",
+    "Yun Tayo",
+    "Isang Gabing Pag-Ibig",
+    "Agsardeng",
+    "Hinungdan"
+   ],
+   "K": [
+    "Apat Na Buwang Pasko",
+    "Akong Bililhon",
+    "Bestiny",
+    "Kasadya"
+   ]
+  },
+  "close": {},
+  "src": [
+   "https://en.wikipedia.org/wiki/Philippine_Popular_Music_Festival"
+  ]
+ },
+ {
+  "id": "singing_contest_winner_finalist",
+  "diff": 2,
+  "g": "tv",
+  "cat": "TV singing contest singer",
+  "q": "Name a winner or finalist of a Filipino TV singing contest",
+  "hint": "Top finishers of Tawag ng Tanghalan, Idol Philippines or The Voice of the Philippines (adults, Teens, Kids).",
+  "strip": [],
+  "tiers": {
+   "P": [
+    "Mitoy Yonting|Mitoy",
+    "Lyca Gairanod|Lyca",
+    "Zephanie Dimaranan|Zephanie",
+    "Khimo Gumatay|Khimo",
+    "Jason Dy",
+    "Janine Berdin",
+    "Klarisse de Guzman|Klarisse",
+    "Noven Belleza|Noven"
+   ],
+   "S": [
+    "Elaine Duran",
+    "Lyka Estrella",
+    "Sofronio Vasquez|Sofronio",
+    "Jex de Castro",
+    "Jona Soquite|Jona Marie Soquite",
+    "Ethel Booba",
+    "JM Yosures",
+    "Marko Rudio",
+    "Reiven Umali",
+    "Rea Gen Villareal",
+    "Kent Villarba",
+    "Mark Michael Garcia",
+    "Leah Patricio",
+    "Alisah Bonaobra",
+    "Lucas Garcia",
+    "Ryssi Avila"
+   ],
+   "R": [
+    "Kice",
+    "Lance Busa",
+    "Janice Javier",
+    "Myk Perez",
+    "Rence Rapanot",
+    "Sam Mangubat",
+    "Froilan Canlas",
+    "Jhon Clyd Talili",
+    "Ato Arman",
+    "John Mark Saga",
+    "JM Dela Cerna",
+    "Jason Fernandez",
+    "Roxanne Barcelo",
+    "Rachell Laylo",
+    "Ian Manibale",
+    "Nowi Alpuerto",
+    "Eunice Encarnada",
+    "Kim Hewitt",
+    "Carmelle Collado",
+    "Yannie Paul Basical"
+   ],
+   "D": [
+    "Keifer Sanchez",
+    "Mackie Empuerto",
+    "Steven Paysu",
+    "Ayegee Paredes",
+    "Anthony Castillo",
+    "Jezza Quiogue",
+    "Vensor Domasig",
+    "Dylan Genicera",
+    "Aliyah Quijoy",
+    "Isay Olarte",
+    "Arvery Love Lagoring",
+    "Charizze Arnigo",
+    "Lucky Nicole Galindez",
+    "Angelica Magno",
+    "Charlie Palalisan",
+    "Jeanel Silvestre"
+   ],
+   "K": [
+    "Marielle Montellano",
+    "Anton Antenorcruz",
+    "Eumee Capile",
+    "Christian Tibayan"
+   ]
+  },
+  "close": {},
+  "src": [
+   "https://en.wikipedia.org/wiki/Tawag_ng_Tanghalan",
+   "https://en.wikipedia.org/wiki/Idol_Philippines",
+   "https://en.wikipedia.org/wiki/The_Voice_of_the_Philippines"
+  ]
+ },
+ {
+  "id": "singing_contest_host_judge",
+  "diff": 2,
+  "g": "tv",
+  "cat": "Singing contest judge/host",
+  "q": "Name a host, judge or coach of a Filipino TV singing contest",
+  "hint": "Tawag ng Tanghalan, Idol Philippines or The Voice of the Philippines hosts, judges and coaches.",
+  "strip": [],
+  "tiers": {
+   "P": [
+    "Vice Ganda",
+    "Regine Velasquez|Regine",
+    "Lea Salonga",
+    "Sarah Geronimo",
+    "Moira Dela Torre|Moira",
+    "Gary Valenciano|Gary V",
+    "Vhong Navarro|Vhong",
+    "Anne Curtis",
+    "Toni Gonzaga",
+    "Ogie Alcasid",
+    "Bamboo Manalac|Bamboo"
+   ],
+   "S": [
+    "Billy Crawford",
+    "Robi Domingo",
+    "Luis Manzano",
+    "Alex Gonzaga",
+    "Yeng Constantino|Yeng",
+    "Chito Miranda|Chito",
+    "James Reid",
+    "apl.de.ap|Apl de Ap",
+    "Sharon Cuneta",
+    "Martin Nievera",
+    "KZ Tandingan|KZ",
+    "Erik Santos",
+    "Jed Madela",
+    "Kyla",
+    "Darren Espanto|Darren",
+    "Kim Chiu",
+    "Karylle",
+    "Jhong Hilario",
+    "Amy Perez|Amy Perez-Castillo",
+    "Rey Valera",
+    "Zsa Zsa Padilla",
+    "Dulce",
+    "Randy Santiago"
+   ],
+   "R": [
+    "Dingdong Dantes",
+    "Louie Ocampo",
+    "Bituin Escalante",
+    "Jugs Jugueta",
+    "Teddy Corpuz",
+    "Ion Perez",
+    "Jackie Gonzaga",
+    "Ryan Bang",
+    "Nonoy Zuniga",
+    "Kean Cipriano",
+    "Klarisse de Guzman"
+   ],
+   "D": [
+    "Nyoy Volante",
+    "Dingdong Avanzado",
+    "JM Yosures",
+    "Sofronio Vasquez"
+   ],
+   "K": [
+    "Jonathan Manalo",
+    "Marielle Montellano"
+   ]
+  },
+  "close": {},
+  "src": [
+   "https://en.wikipedia.org/wiki/Tawag_ng_Tanghalan",
+   "https://en.wikipedia.org/wiki/Idol_Philippines",
+   "https://en.wikipedia.org/wiki/The_Voice_of_the_Philippines"
+  ]
+ },
+ {
+  "id": "manila_sound_hit_or_act",
+  "diff": 3,
+  "g": "music",
+  "cat": "Manila Sound",
+  "q": "Name a Manila Sound act or hit song",
+  "hint": "1970s-80s Manila Sound bands/singers or songs, including famous songs from the era.",
+  "strip": [],
+  "tiers": {
+   "P": [
+    "Hotdog",
+    "APO Hiking Society|Apo",
+    "Manila",
+    "Sharon Cuneta",
+    "Rico J. Puno"
+   ],
+   "S": [
+    "VST and Company|VST",
+    "Hagibis",
+    "The Boyfriends|Boyfriends",
+    "Cinderella",
+    "Hajji Alejandro|Hadji Alejandro",
+    "Florante",
+    "Ikaw ang Miss Universe ng Buhay Ko",
+    "Annie Batungbakal",
+    "Awitin Mo at Isasayaw Ko",
+    "Bongga Ka Day",
+    "Ang Boyfriend Kong Baduy"
+   ],
+   "R": [
+    "Panaginip",
+    "Langit Na Naman",
+    "O Lumapit Ka",
+    "Bitin sa Iyo",
+    "Macho Gwapito",
+    "Mr. DJ|Mister DJ",
+    "Katawan",
+    "Disco Fever",
+    "Rock Baby Rock",
+    "Magsayawan",
+    "Boy",
+    "Binibini",
+    "Ipagpatawad",
+    "Bakit Ba Ganyan",
+    "T.L. Ako sa Iyo|TL Ako sa Iyo"
+   ],
+   "D": [
+    "Beh Buti Nga",
+    "Mr. Disco|Mister Disco",
+    "Shake It Baby",
+    "Nais Kong Malaman Mo",
+    "Pers Lab",
+    "Samba Song",
+    "Sana"
+   ],
+   "K": [
+    "Dying to Tell You",
+    "First Love Never Dies"
+   ]
+  },
+  "close": {},
+  "src": [
+   "https://en.wikipedia.org/wiki/Manila_sound"
+  ]
+ },
+ {
+  "id": "filipino_composer_songwriter",
+  "diff": 3,
+  "g": "music",
+  "cat": "Filipino composer/songwriter",
+  "q": "Name a Filipino composer or songwriter",
+  "hint": "Classical composers, National Artists for Music, OPM and Christmas songwriters.",
+  "strip": [],
+  "tiers": {
+   "P": [
+    "Ryan Cayabyab|Ryan Cayabyab Sr",
+    "Levi Celerio",
+    "Ely Buendia",
+    "Jose Mari Chan",
+    "Julian Felipe",
+    "Rey Valera",
+    "George Canseco"
+   ],
+   "S": [
+    "Nicanor Abelardo",
+    "Francisco Santiago",
+    "Felipe Padilla de Leon",
+    "Lucio San Pedro",
+    "Willy Cruz",
+    "Louie Ocampo",
+    "Jim Paredes",
+    "Jonathan Manalo",
+    "Vehnee Saturno",
+    "Joey Ayala",
+    "Gary Granada",
+    "Ogie Alcasid",
+    "Danny Javier"
+   ],
+   "R": [
+    "Antonio Molina",
+    "Lucrecia Kasilag",
+    "Jose Maceda",
+    "Ernani Cuenco",
+    "Eliseo Pajaro",
+    "Ramon Santos",
+    "Francisco Feliciano",
+    "Constancio de Guzman",
+    "Restie Umali",
+    "Serapio Ramos",
+    "Manoling Francisco",
+    "Arnel Aquino",
+    "Thyro Alfaro",
+    "Yumi Lacsamana",
+    "Jungee Marcelo",
+    "Mon del Rosario",
+    "Lito Camo",
+    "Trina Belamide",
+    "Francis Dandan"
+   ],
+   "D": [
+    "Aurelio Estanislao",
+    "Antonino Buenaventura",
+    "Jimmy Antiporda",
+    "Jimmy Borja",
+    "Cecille Borja",
+    "Mike Velarde Jr.|Mike Velarde",
+    "Amber Davis",
+    "Natasha Correos"
+   ],
+   "K": [
+    "Vicente Rubi|Vicente D. Rubi",
+    "Mariano Vestil"
+   ]
+  },
+  "close": {},
+  "src": [
+   "https://en.wikipedia.org/wiki/Ang_pasko_ay_sumapit"
+  ]
+ }
+]

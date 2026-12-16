@@ -1,194 +1,105 @@
 [
- {
-  "id": "pbb_gen11_collab_housemate",
-  "diff": 1,
-  "g": "tv",
-  "cat": "PBB Gen 11 & Collab",
-  "q": "Name a housemate from PBB Gen 11 or the PBB Celebrity Collab editions",
-  "hint": "Official housemates of Gen 11 (2024), Celebrity Collab Edition (2025) or Collab 2.0 (2025-26); houseguests don't count.",
-  "strip": [],
-  "tiers": {
-   "P": [
-    "Fyang Smith|Fyang|Sofia Smith",
-    "Brent Manalo|Brent",
-    "Mika Salamanca|Mika",
-    "Esnyr|Esnyr Ranollo",
-    "Will Ashley|Will",
-    "Bianca de Vera|Bianca",
-    "Dustin Yu|Dustin",
-    "Shuvee Etrata|Shuvee"
-   ],
-   "S": [
-    "Klarisse de Guzman|Klarisse",
-    "Ralph de Leon|Ralph",
-    "AZ Martinez|AZ",
-    "River Joseph|River",
-    "Charlie Fleming|Charlie",
-    "Xyriel Manabat|Xyriel",
-    "Kira Balinger|Kira",
-    "Jarren Garcia|Jarren",
-    "Rain Celmar|Rain",
-    "JM Ibarra|JM",
-    "Kolette Madelo|Kolette",
-    "Caprice Cayetano|Caprice",
-    "Sofia Pablo"
-   ],
-   "R": [
-    "Michael Sager|Michael",
-    "Emilio Daez|Emilio",
-    "Josh Ford",
-    "Vince Maristela|Vince",
-    "AC Bonifacio|AC",
-    "Ashley Ortega",
-    "Lella Ford|Lella",
-    "Kai Montinola|Kai",
-    "Joaquin Arce|Joaquin",
-    "Marco Masa",
-    "Carmelle Collado|Carmelle",
-    "Heath Jornales|Heath",
-    "Krystal Mejes|Krystal"
-   ],
-   "D": [
-    "JP Cabrera",
-    "Binsoy Namoca|Binsoy",
-    "Dylan Yturralde|Dylan",
-    "Jas Dudley-Scales|Jas",
-    "Princess Aliyah",
-    "Miguel Vergara",
-    "Ashley Sarmiento",
-    "Fred Moser",
-    "Inigo Jose",
-    "Anton Vinzon",
-    "Eliza Borromeo",
-    "Rave Victoria",
-    "Waynona Collings|Waynona",
-    "Reich Alim"
-   ],
-   "K": [
-    "Gwen Montano",
-    "Joli Alferez",
-    "Jan Silva",
-    "Dingdong Bahan",
-    "Patrick Ramirez",
-    "Noimie Steikunas|Noimie",
-    "Brx Ruiz|Brx",
-    "Kanata Tapia|Kanata",
-    "Marc Nanninga Jr.|Marc Nanninga",
-    "Therese Villamor",
-    "John Clifford",
-    "Lee Victor"
-   ]
-  },
-  "close": {
-   "Piolo Pascual|Vice Ganda|Jillian Ward": "Only visited as a houseguest, not an official housemate."
-  },
-  "src": [
-   "https://en.wikipedia.org/wiki/Pinoy_Big_Brother:_Gen_11",
-   "https://en.wikipedia.org/wiki/Pinoy_Big_Brother:_Celebrity_Collab_Edition",
-   "https://en.wikipedia.org/wiki/Pinoy_Big_Brother:_Celebrity_Collab_Edition_2.0"
-  ]
- },
- {
-  "id": "mpl_ph_pro_player",
-  "diff": 2,
-  "g": "games",
-  "cat": "MPL PH Players",
-  "q": "Name a pro player who has played in MPL Philippines (Mobile Legends)",
-  "hint": "In-game names of players who competed in the Mobile Legends Professional League Philippines (2018-2026).",
-  "strip": [],
-  "tiers": {
-   "P": [
-    "OhMyV33nus|OhMyVeenus|V33nus|Veenus|Johnmar Villaluna",
-    "Wise|Danerie Del Rosario",
-    "KarlTzy|Karl Tzy|Karl Nepomuceno",
-    "Kairi|Kairi Rayosdelsol",
-    "Sanford",
-    "Edward|Edward Dapadap",
-    "AkoSiDogie|Dogie|Ako Si Dogie"
-   ],
-   "S": [
-    "Jaypee|Jaypee Cruz",
-    "Hadji|Salic Imam",
-    "Bennyqt|Benny",
-    "Super Marco",
-    "Flap|FlapTzy|David Canon",
-    "Sanji",
-    "Owgwen",
-    "Baloyskie|Allen Baloy",
-    "Ribo|Carlito Ribo",
-    "Yawi",
-    "Kelra",
-    "Oheb"
-   ],
-   "R": [
-    "Super Frince|Frince",
-    "K1NGKONG|Kingkong",
-    "Nathzz",
-    "Light",
-    "Yue",
-    "Domeng",
-    "Pheww",
-    "Yuji",
-    "KielVJ",
-    "Ch4knu|Chaknu",
-    "Haze",
-    "Duckyyy|Ducky",
-    "Fuzaken",
-    "Renejay",
-    "Kirk",
-    "Kyle"
-   ],
-   "D": [
-    "Teddy",
-    "Brusko",
-    "Super Yoshi",
-    "Cull",
-    "Sionnn|Sion",
-    "Lansu",
-    "Nomed",
-    "Demonkite",
-    "Yeb",
-    "Killuash",
-    "Aqua",
-    "Andoryuuu|Andoryu",
-    "Rafflesia",
-    "Z4pnu|Zapnu",
-    "Renzio",
-    "Manjean",
-    "Jamespangks",
-    "Savero"
-   ],
-   "K": [
-    "Daiki",
-    "Ferdz",
-    "Dann",
-    "Louis",
-    "Raizen",
-    "Minguin",
-    "Perkziva",
-    "Peuder",
-    "Koyl",
-    "Yecs",
-    "Sensu1|Sensu",
-    "Tracy",
-    "Kurtt",
-    "JMPINKMAN|JM Pinkman",
-    "LanceCy",
-    "Shizou",
-    "Escalera",
-    "Ryota",
-    "Zaida",
-    "Jowm",
-    "Zehn",
-    "Yeyeniya"
-   ]
-  },
-  "close": {
-   "Lapu-Lapu|Kagura|Gusion": "That's a Mobile Legends hero, not a pro player."
-  },
-  "src": [
-   "https://en.wikipedia.org/wiki/MPL_Philippines",
-   "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-rosters-teams-players"
-  ]
- }
+{
+"id": "mpl_ph_pro_player",
+"diff": 2,
+"g": "games",
+"cat": "MPL PH Players",
+"q": "Name a pro player who has played in MPL Philippines (Mobile Legends)",
+"hint": "In-game names of players who competed in the Mobile Legends Professional League Philippines (2018-2026).",
+"strip": [],
+"tiers": {
+"P": [
+"OhMyV33nus|OhMyVeenus|V33nus|Veenus|Johnmar Villaluna",
+"Wise|Danerie Del Rosario",
+"KarlTzy|Karl Tzy|Karl Nepomuceno",
+"Kairi|Kairi Rayosdelsol",
+"Sanford",
+"Edward|Edward Dapadap",
+"AkoSiDogie|Dogie|Ako Si Dogie"
+],
+"S": [
+"Jaypee|Jaypee Cruz",
+"Hadji|Salic Imam",
+"Bennyqt|Benny",
+"Super Marco",
+"Flap|FlapTzy|David Canon",
+"Sanji",
+"Owgwen",
+"Baloyskie|Allen Baloy",
+"Ribo|Carlito Ribo",
+"Yawi",
+"Kelra",
+"Oheb"
+],
+"R": [
+"Super Frince|Frince",
+"K1NGKONG|Kingkong",
+"Nathzz",
+"Light",
+"Yue",
+"Domeng",
+"Pheww",
+"Yuji",
+"KielVJ",
+"Ch4knu|Chaknu",
+"Haze",
+"Duckyyy|Ducky",
+"Fuzaken",
+"Renejay",
+"Kirk",
+"Kyle"
+],
+"D": [
+"Teddy",
+"Brusko",
+"Super Yoshi",
+"Cull",
+"Sionnn|Sion",
+"Lansu",
+"Nomed",
+"Demonkite",
+"Yeb",
+"Killuash",
+"Aqua",
+"Andoryuuu|Andoryu",
+"Rafflesia",
+"Z4pnu|Zapnu",
+"Renzio",
+"Manjean",
+"Jamespangks",
+"Savero"
+],
+"K": [
+"Daiki",
+"Ferdz",
+"Dann",
+"Louis",
+"Raizen",
+"Minguin",
+"Perkziva",
+"Peuder",
+"Koyl",
+"Yecs",
+"Sensu1|Sensu",
+"Tracy",
+"Kurtt",
+"JMPINKMAN|JM Pinkman",
+"LanceCy",
+"Shizou",
+"Escalera",
+"Ryota",
+"Zaida",
+"Jowm",
+"Zehn",
+"Yeyeniya"
+]
+},
+"close": {
+"Lapu-Lapu|Kagura|Gusion": "That's a Mobile Legends hero, not a pro player."
+},
+"src": [
+"https://en.wikipedia.org/wiki/MPL_Philippines",
+"https://dotesports.com/mobile-legends/news/mpl-ph-season-18-rosters-teams-players"
+]
+}
 ]

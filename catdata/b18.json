@@ -1,0 +1,871 @@
+[
+ {
+  "id": "rizal_novel_character",
+  "diff": 2,
+  "g": "school",
+  "cat": "Noli & El Fili characters",
+  "q": "Name a character in Noli Me Tangere or El Filibusterismo",
+  "hint": "Any named character from either of Jose Rizal's two novels.",
+  "tiers": {
+   "P": [
+    "Crisostomo Ibarra|Ibarra|Juan Crisostomo Ibarra",
+    "Maria Clara|Maria Clara de los Santos",
+    "Padre Damaso|Damaso|Padre Damaso Verdolagas",
+    "Elias",
+    "Sisa",
+    "Basilio",
+    "Crispin",
+    "Simoun|Simoun Ibarra"
+   ],
+   "S": [
+    "Padre Salvi|Salvi|Bernardo Salvi",
+    "Kapitan Tiago|Capitan Tiago|Tiago|Santiago de los Santos",
+    "Doña Victorina|Victorina|Donya Victorina",
+    "Tiya Isabel|Tia Isabel|Isabel",
+    "Pilosopo Tasyo|Tasyo|Pilosopong Tasyo|Don Anastasio",
+    "Isagani",
+    "Paulita Gomez|Paulita",
+    "Padre Florentino|Florentino",
+    "Juli|Huli",
+    "Kabesang Tales|Cabesang Tales|Tales",
+    "Tandang Selo|Selo",
+    "Padre Camorra|Camorra",
+    "Doña Consolacion|Consolacion|Donya Consolacion",
+    "Don Tiburcio de Espadaña|Tiburcio|Don Tiburcio",
+    "Don Rafael Ibarra|Don Rafael|Rafael Ibarra"
+   ],
+   "R": [
+    "Alfonso Linares|Linares",
+    "Don Filipo Lino|Filipo|Filipo Lino",
+    "Padre Sibyla|Sibyla|Hernando de la Sibyla",
+    "Sinang",
+    "Kapitan Tinong|Capitan Tinong|Tinong",
+    "Alperes|Alferez",
+    "Ben Zayb|Benzayb",
+    "Don Custodio|Custodio",
+    "Makaraig",
+    "Placido Penitente|Placido",
+    "Pecson",
+    "Tadeo",
+    "Sandoval",
+    "Quiroga",
+    "Camaroncocido",
+    "Juanito Pelaez|Juanito|Pelaez",
+    "Don Timoteo Pelaez|Timoteo",
+    "Señor Pasta|Pasta",
+    "Hermana Penchang|Penchang",
+    "Padre Irene|Irene",
+    "Padre Fernandez|Fernandez",
+    "Tano|Carolino",
+    "Pepay",
+    "Kapitana Maria|Capitana Maria",
+    "Tenyente Guevara|Guevara",
+    "Victoria",
+    "Iday",
+    "Neneng",
+    "Andeng"
+   ],
+   "D": [
+    "Hermana Bali|Bali",
+    "Padre Millon|Millon",
+    "Mr. Leeds|Leeds",
+    "Kapitana Tika|Capitana Tika|Tika",
+    "Nol Juan|Nor Juan",
+    "Tarsilo Alasigan|Tarsilo",
+    "Bruno",
+    "Lucas",
+    "Doña Pia Alba|Pia Alba",
+    "Don Saturnino|Saturnino"
+   ],
+   "K": [
+    "Don Pedro Eibarramendia|Eibarramendia|Pedro Eibarramendia",
+    "Kapitan Basilio|Capitan Basilio",
+    "Kapitan Pablo|Capitan Pablo"
+   ]
+  },
+  "close": {
+   "Jose Rizal|Rizal": "Rizal is the author, not a character in his novels."
+  },
+  "src": [
+   "https://en.wikipedia.org/wiki/Noli_Me_Tangere_(novel)",
+   "https://en.wikipedia.org/wiki/El_filibusterismo"
+  ],
+  "strip": []
+ },
+ {
+  "id": "klasiko_epic_character",
+  "diff": 2,
+  "g": "culture",
+  "cat": "Klasiko & epic characters",
+  "q": "Name a Florante at Laura, Ibong Adarna or Philippine epic character",
+  "hint": "A character or hero from Florante at Laura, Ibong Adarna, or a folk epic like Lam-ang or Hinilawod.",
+  "tiers": {
+   "P": [
+    "Florante",
+    "Laura",
+    "Ibong Adarna|Adarna|Adarna Bird",
+    "Lam-ang|Lam Ang|Biag ni Lam-ang",
+    "Aladin|Alading"
+   ],
+   "S": [
+    "Flerida",
+    "Adolfo",
+    "Don Juan",
+    "Don Pedro",
+    "Don Diego",
+    "Haring Fernando|Fernando",
+    "Reyna Valeriana|Valeriana",
+    "Maria Blanca|Donya Maria Blanca",
+    "Leonora|Donya Leonora|Prinsesa Leonora",
+    "Haring Salermo|Salermo",
+    "Menandro",
+    "Bantugan|Bantugen",
+    "Aliguyon",
+    "Handiong|Handyong"
+   ],
+   "R": [
+    "Duke Briseo|Briseo",
+    "Prinsesa Floresca|Floresca",
+    "Haring Linceo|Linceo",
+    "Sultan Ali-Adab|Ali-Adab|Ali Adab",
+    "Heneral Osmalik|Osmalik",
+    "Heneral Miramolin|Miramolin",
+    "Konde Sileno|Sileno",
+    "Donya Juana|Juana",
+    "Ermitanyo|Hermit",
+    "Higante",
+    "Serpyente",
+    "Baltog",
+    "Bantong",
+    "Humadapnon",
+    "Dumalapdap",
+    "Labaw Donggon",
+    "Tuwaang",
+    "Indarapatra",
+    "Sulayman",
+    "Agyu",
+    "Kudaman",
+    "Ines Kannoyan|Ines Kanoyan|Ines"
+   ],
+   "D": [
+    "Namongan",
+    "Don Juan Panganiban|Panganiban",
+    "Pangaiwan",
+    "Aginaya",
+    "Antenor"
+   ],
+   "K": [
+    "Sandayo",
+    "Taake",
+    "Lumalindaw"
+   ]
+  },
+  "close": {
+   "Crisostomo Ibarra|Ibarra": "Ibarra is from Noli Me Tangere, not a klasiko or epic."
+  },
+  "src": [
+   "https://en.wikipedia.org/wiki/Philippine_epic_poetry",
+   "https://en.wikipedia.org/wiki/Florante_at_Laura",
+   "https://en.wikipedia.org/wiki/Ibong_Adarna"
+  ],
+  "strip": []
+ },
+ {
+  "id": "komiks_character_or_title",
+  "diff": 1,
+  "g": "culture",
+  "cat": "Pinoy komiks heroes & titles",
+  "q": "Name a Filipino komiks character, superhero or title",
+  "hint": "A character or series from Philippine komiks or comics, including Darna's allies and villains.",
+  "tiers": {
+   "P": [
+    "Darna|Narda",
+    "Captain Barbell|Kapitan Barbell|Kapten Barbell",
+    "Ang Panday|Panday|Flavio",
+    "Dyesebel",
+    "Lastikman",
+    "Zuma"
+   ],
+   "S": [
+    "Pedro Penduko|Penduko",
+    "Pepeng Agimat",
+    "Gagamba|Gagamboy",
+    "Trese|Alexandra Trese",
+    "Pugad Baboy",
+    "Kikomachine|Kikomachine Komix",
+    "Zsazsa Zaturnnah|Zsazsa|Zaturnnah",
+    "Kenkoy",
+    "Valentina",
+    "Ding"
+   ],
+   "R": [
+    "Flash Bomba",
+    "Alyas Palos|Palos",
+    "Tisoy",
+    "Slice of Life",
+    "Mythology Class",
+    "Elmer",
+    "Planetman",
+    "Babaeng Lawin",
+    "Babaeng Impakta|Impakta",
+    "Babaeng Tuod|Tuod",
+    "Lola Asay",
+    "Skyworld",
+    "Kobra",
+    "Serpina",
+    "Molecula",
+    "Nosferamus",
+    "Braguda",
+    "Mambabarang",
+    "Helga Demonyita|Helga",
+    "Black Darna"
+   ],
+   "D": [
+    "Bondying",
+    "Tiny Tony",
+    "Facifica Falayfay|Pacifica Falayfay|Falayfay",
+    "Asero",
+    "Anak ni Zuma",
+    "Wasted",
+    "Toy Master",
+    "Babaeng Linta|Linta",
+    "General Borgo|Borgo",
+    "Vladimir"
+   ],
+   "K": [
+    "Astrobal",
+    "Combatron",
+    "Voltar"
+   ]
+  },
+  "close": {
+   "Superman|Batman|Spider-Man": "Not Filipino komiks heroes."
+  },
+  "src": [
+   "https://en.wikipedia.org/wiki/List_of_Philippine_comics",
+   "https://en.wikipedia.org/wiki/Darna"
+  ],
+  "strip": []
+ },
+ {
+  "id": "komiks_creator_artist",
+  "diff": 3,
+  "g": "culture",
+  "cat": "Komiks creators & artists",
+  "q": "Name a Filipino komiks or comic book creator or artist",
+  "hint": "A writer or artist of Filipino komiks, or a Filipino artist in international comics.",
+  "tiers": {
+   "P": [
+    "Mars Ravelo|Ravelo",
+    "Carlo J. Caparas|Carlo Caparas|Caparas",
+    "Francisco V. Coching|Francisco Coching|Coching",
+    "Tony Velasquez|Velasquez",
+    "Pol Medina Jr.|Pol Medina",
+    "Manix Abrera",
+    "Budjette Tan|Budjette"
+   ],
+   "S": [
+    "Carlo Vergara",
+    "Nestor Redondo",
+    "Alfredo Alcala",
+    "Tony DeZuniga|Tony De Zuniga",
+    "Alex Niño|Alex Nino",
+    "Gerry Alanguilan|Alanguilan",
+    "Whilce Portacio|Portacio",
+    "Leinil Francis Yu|Leinil Yu",
+    "Francis Manapul|Manapul",
+    "Arnold Arre|Arre",
+    "Kajo Baldisimo",
+    "Larry Alcala|Larry Alcalá",
+    "Nonoy Marcelo"
+   ],
+   "R": [
+    "Rudy Nebres|Nebres",
+    "Ernie Chan|Ernie Chua",
+    "Virgilio Redondo",
+    "Jim Fernandez|Jim M. Fernandez",
+    "Rod Santiago",
+    "Berlin Manalaysay",
+    "Steve Gan",
+    "Elpidio Torres|Elpidio E. Torres",
+    "Ben Maniclang|Ben S. Maniclang",
+    "Philip Tan",
+    "Jay Anacleto",
+    "Marlo Alquiza"
+   ],
+   "D": [
+    "Gerry Talaoc|Talaoc",
+    "Romeo Tanghal|Tanghal",
+    "Rudy Villamonte|Villamonte",
+    "Danny Bulanadi|Bulanadi",
+    "Jess Jodloman|Jodloman",
+    "Mico Suayan"
+   ],
+   "K": [
+    "Rey Macutay",
+    "Ariel Padilla"
+   ]
+  },
+  "close": {
+   "Stan Lee|Jack Kirby": "Not Filipino creators."
+  },
+  "src": [
+   "https://en.wikipedia.org/wiki/List_of_Philippine_comics",
+   "https://en.wikipedia.org/wiki/Philippine_comics"
+  ],
+  "strip": []
+ },
+ {
+  "id": "filipino_novelist_fiction",
+  "diff": 2,
+  "g": "culture",
+  "cat": "Filipino novelists & fiction",
+  "q": "Name a Filipino novelist or fiction writer",
+  "hint": "A Filipino author of novels or short stories, in any language.",
+  "tiers": {
+   "P": [
+    "Jose Rizal|Rizal|Jose P. Rizal",
+    "Nick Joaquin",
+    "Bob Ong",
+    "Lualhati Bautista",
+    "Ricky Lee",
+    "F. Sionil Jose|Sionil Jose"
+   ],
+   "S": [
+    "Carlos Bulosan|Bulosan",
+    "Bienvenido Santos",
+    "N.V.M. Gonzalez|NVM Gonzalez",
+    "Jessica Zafra|Zafra",
+    "Jessica Hagedorn|Hagedorn",
+    "Edgardo Reyes|Edgardo M. Reyes",
+    "Amado V. Hernandez|Amado Hernandez",
+    "Lazaro Francisco",
+    "Miguel Syjuco|Syjuco",
+    "Gina Apostol",
+    "Linda Ty-Casper|Linda Ty Casper",
+    "Gilda Cordero-Fernando|Gilda Cordero Fernando",
+    "Liwayway Arceo|Arceo",
+    "Severino Reyes"
+   ],
+   "R": [
+    "Genoveva Edroza-Matute|Genoveva Edroza Matute|Matute",
+    "Paz Marquez-Benitez|Paz Marquez Benitez",
+    "Kerima Polotan|Polotan",
+    "Francisco Arcellana|Arcellana",
+    "Manuel Arguilla|Arguilla",
+    "Arturo Rotor|Rotor",
+    "Jose Dalisay Jr.|Butch Dalisay|Jose Y. Dalisay",
+    "Cecilia Manguerra Brainard|Brainard",
+    "Ninotchka Rosca",
+    "Eros Atalia",
+    "Rin Chupeco|Chupeco",
+    "Erin Entrada Kelly",
+    "Mia Alvar",
+    "Elaine Castillo",
+    "Lysley Tenorio|Tenorio",
+    "Alejandro Roces",
+    "Valeriano Hernandez Peña|Valeriano Pena",
+    "Faustino Aguilar",
+    "Jose Garcia Villa|Villa",
+    "Rogelio Sikat|Sikat",
+    "Efren Abueg|Abueg"
+   ],
+   "D": [
+    "Stevan Javellana|Javellana",
+    "Zoilo Galang|Galang",
+    "Juan C. Laya|Juan Laya",
+    "Wilfrido Nolledo|Nolledo",
+    "Edilberto Tiempo|Edilberto K. Tiempo",
+    "Jun Cruz Reyes",
+    "Ian Casocot|Casocot",
+    "Michelle Cruz Skinner",
+    "R. Zamora Linmark|Zamora Linmark",
+    "Amelia Lapeña-Bonifacio|Amelia Lapena Bonifacio",
+    "Resil Mojares",
+    "Dominador Mirasol|Mirasol"
+   ],
+   "K": [
+    "Pedro Paterno|Paterno",
+    "Modesto de Castro",
+    "Iñigo Ed. Regalado|Inigo Regalado",
+    "Patricio Mariano"
+   ]
+  },
+  "close": {
+   "Mars Ravelo": "Ravelo wrote komiks, not novels (this category is for prose authors)."
+  },
+  "src": [
+   "https://en.wikipedia.org/wiki/List_of_Filipino_writers",
+   "https://en.wikipedia.org/wiki/Philippine_literature_in_English"
+  ],
+  "strip": []
+ },
+ {
+  "id": "filipino_poet",
+  "diff": 2,
+  "g": "culture",
+  "cat": "Filipino poets",
+  "q": "Name a Filipino poet",
+  "hint": "Any Filipino known for poetry, in Filipino, English or a regional language.",
+  "tiers": {
+   "P": [
+    "Jose Rizal|Rizal|Jose P. Rizal",
+    "Francisco Balagtas|Balagtas|Francisco Baltazar|Baltazar",
+    "Jose Corazon de Jesus|Huseng Batute|Batute",
+    "Andres Bonifacio|Bonifacio"
+   ],
+   "S": [
+    "Amado V. Hernandez|Amado Hernandez",
+    "Jose Garcia Villa|Villa|Doveglion",
+    "Virgilio Almario|Rio Alma|Almario",
+    "Emilio Jacinto|Jacinto",
+    "Rolando Tinio|Tinio",
+    "Cirilo Bautista",
+    "Gemino Abad",
+    "Edith Tiempo",
+    "Alfred Yuson|Alfred A. Yuson",
+    "Marjorie Evasco|Evasco",
+    "Jose Lacaba|Pete Lacaba",
+    "Bienvenido Lumbera|Lumbera",
+    "Ildefonso Santos",
+    "Carlos Bulosan|Bulosan"
+   ],
+   "R": [
+    "Ophelia Dimalanta|Dimalanta",
+    "Merlie Alunan|Alunan",
+    "Conchitina Cruz",
+    "Ricardo de Ungria|Ricardo De Ungria",
+    "Eric Gamalinda|Gamalinda",
+    "Marne Kilates|Kilates",
+    "Lamberto Antonio",
+    "Teo Antonio",
+    "Angela Manalang-Gloria|Angela Manalang Gloria|Manalang Gloria",
+    "Romulo Baquiran Jr.|Baquiran",
+    "Vim Nadera|Nadera",
+    "Michael Coroza|Coroza",
+    "Lilia Quindoza-Santiago|Quindoza Santiago",
+    "Joi Barrios",
+    "Alejandro Abadilla|Abadilla",
+    "Amador Daguio|Daguio",
+    "Lope K. Santos|Lope Santos",
+    "Florentino Collantes|Collantes",
+    "Federico Licsi Espino Jr.|Licsi Espino",
+    "R. Zulueta da Costa|Zulueta da Costa",
+    "Jose dela Cruz|Huseng Sisiw|Jose de la Cruz",
+    "Jim Pascual Agustin|Jim Agustin"
+   ],
+   "D": [
+    "Rodolfo Dato",
+    "Luis Dato|Luis G. Dato",
+    "Roberto Anonuevo|Roberto Añonuevo|Anonuevo",
+    "Rogelio Mangahas",
+    "Alfredo Navarro Salanga|Alfredo Salanga",
+    "Ricaredo Demetillo|Demetillo",
+    "Rowena Tiempo Torrevillas|Torrevillas",
+    "Virginia R. Moreno|Virginia Moreno",
+    "J. Neil Garcia|Neil Garcia"
+   ],
+   "K": [
+    "Gilbert Luis R. Centina III|Gilbert Centina|Centina",
+    "Jose Jason Chancoco|Chancoco",
+    "Peter Solis Nery|Peter Nery"
+   ]
+  },
+  "close": {
+   "Mars Ravelo": "Ravelo made komiks, not poetry."
+  },
+  "src": [
+   "https://en.wikipedia.org/wiki/List_of_Filipino_writers",
+   "https://en.wikipedia.org/wiki/Philippine_literature_in_English"
+  ],
+  "strip": []
+ },
+ {
+  "id": "philippine_deity",
+  "diff": 2,
+  "g": "culture",
+  "cat": "Philippine gods & goddesses",
+  "q": "Name a god or goddess from Philippine mythology",
+  "hint": "A deity or diwata from any ethnic group's pre-colonial mythology, not a monster.",
+  "tiers": {
+   "P": [
+    "Bathala|Bathalang Maykapal|Maykapal",
+    "Mayari|Malayari",
+    "Apolaki|Apolake",
+    "Tala",
+    "Amihan",
+    "Hanan"
+   ],
+   "S": [
+    "Dian Masalanta|Diyan Masalanta",
+    "Lakapati",
+    "Kabunian|Kabunyan|Kabuniyan",
+    "Sidapa",
+    "Magwayen|Maguayen",
+    "Kaptan",
+    "Tungkung Langit",
+    "Alunsina",
+    "Idiyanale|Idianale",
+    "Dumangan",
+    "Anitun Tabu|Anitong Tabu",
+    "Laon",
+    "Mebuyan",
+    "Magbabaya|Diwata Magbabaya",
+    "Gugurang",
+    "Haliya",
+    "Bulan|Buan",
+    "Aman Sinaya"
+   ],
+   "R": [
+    "Mapulon|Mapolon",
+    "Lakambakod",
+    "Anagolay",
+    "Liadlaw|Liadlao",
+    "Libulan",
+    "Lihangin",
+    "Likabutan",
+    "Lisuga",
+    "Lumawig",
+    "Kadaklan",
+    "Aring Sinukuan|Suku",
+    "Mangetchay|Mangechay",
+    "Tagbusan",
+    "Mandarangan",
+    "Lalahon",
+    "Bagatulayan",
+    "Sitan"
+   ],
+   "D": [
+    "Dumagid",
+    "Wigan",
+    "Namtogan",
+    "Binongan",
+    "Mabaca",
+    "Adasin",
+    "Varangao"
+   ],
+   "K": [
+    "Kayamanan",
+    "Kainomayan",
+    "Dumadaga"
+   ]
+  },
+  "close": {
+   "Bakunawa|Tikbalang|Manananggal|Sarimanok": "A creature, not a god or goddess.",
+   "Maria Makiling|Mariang Makiling": "A legendary diwata of Mt. Makiling, but not a deity of the pantheon."
+  },
+  "src": [
+   "https://en.wikipedia.org/wiki/List_of_Philippine_mythological_figures",
+   "https://hunterswoodsph.com/philippine-mythology-gods/"
+  ],
+  "strip": []
+ },
+ {
+  "id": "filipino_book_title",
+  "diff": 2,
+  "g": "culture",
+  "cat": "Filipino novels & books",
+  "q": "Name a famous Filipino novel or book",
+  "hint": "A novel, epic poem or famous book by a Filipino author.",
+  "tiers": {
+   "P": [
+    "Noli Me Tangere|Noli",
+    "El Filibusterismo|El Fili|Fili",
+    "Florante at Laura",
+    "Ibong Adarna",
+    "ABNKKBSNPLAko|ABNKKBSNPLAko?!",
+    "Dekada '70|Dekada 70"
+   ],
+   "S": [
+    "Bakit Baliktad Magbasa ang mga Pilipino|Bakit Baliktad Magbasa",
+    "Stainless Longganisa",
+    "Alamat ng Gubat",
+    "Ang Mga Kaibigan ni Mama Susan|Mama Susan",
+    "MacArthur",
+    "Kapitan Sino",
+    "Lumayo Ka nga sa Akin|Lumayo Ka Nga Sa Akin",
+    "Paboritong Libro ni Hudas",
+    "Si",
+    "Bata Bata Pa'no Ka Ginawa|Bata Bata Pano Ka Ginawa",
+    "Gapo",
+    "Sa Mga Kuko ng Liwanag|Mga Kuko ng Liwanag"
+   ],
+   "R": [
+    "Mga Ibong Mandaragit",
+    "Luha ng Buwaya",
+    "Banaag at Sikat",
+    "Po-on|Poon",
+    "Tree",
+    "Dusk",
+    "My Brother My Executioner",
+    "The Pretenders",
+    "America Is in the Heart",
+    "Dogeaters",
+    "The Woman Who Had Two Navels",
+    "Smaller and Smaller Circles",
+    "Ilustrado",
+    "Insurrecto",
+    "Desaparesidos",
+    "Without Seeing the Dawn",
+    "Winds of April",
+    "Bread of Salt",
+    "The Bamboo Dancers",
+    "Cave and Shadows",
+    "Lamang Lupa",
+    "Ninay",
+    "Nena at Neneng",
+    "Urbana at Feliza"
+   ],
+   "D": [
+    "A Child of Sorrow",
+    "His Native Soil",
+    "Box of Ashes",
+    "Footnote to Youth",
+    "The Wound and the Scar",
+    "How My Brother Leon Brought Home a Wife",
+    "Many Voices",
+    "Poems of Doveglion"
+   ],
+   "K": [
+    "Tropical Gothic",
+    "A Season of Grace",
+    "Chorus for America"
+   ]
+  },
+  "close": {
+   "Pugad Baboy|Trese": "A komiks series, not a novel or book here."
+  },
+  "src": [
+   "https://en.wikipedia.org/wiki/Philippine_literature_in_English",
+   "https://en.wikipedia.org/wiki/Bob_Ong"
+  ],
+  "strip": []
+ },
+ {
+  "id": "filipino_story_poem_play",
+  "diff": 3,
+  "g": "school",
+  "cat": "Stories, poems & plays",
+  "q": "Name a Filipino short story, poem or play taught in school",
+  "hint": "A short story, poem or play by a Filipino writer, in any language.",
+  "tiers": {
+   "P": [
+    "Mi Ultimo Adios|My Last Farewell|Huling Paalam",
+    "Sa Aking mga Kabata|To My Fellow Children",
+    "Dead Stars",
+    "May Day Eve",
+    "Bayan Ko"
+   ],
+   "S": [
+    "A la Juventud Filipina|To the Filipino Youth",
+    "Pag-ibig sa Tinubuang Lupa|Pagibig sa Tinubuang Lupa",
+    "Footnote to Youth",
+    "How My Brother Leon Brought Home a Wife",
+    "The Mats",
+    "Scent of Apples",
+    "The Day the Dancers Came",
+    "The Wedding Dance",
+    "Ang Kuwento ni Mabuti|Kuwento ni Mabuti",
+    "Isang Dipang Langit",
+    "Kay Celia",
+    "Ang Guryon|Guryon"
+   ],
+   "R": [
+    "Lupang Tinubuan",
+    "Suyuan sa Tubigan",
+    "Tata Selo",
+    "Impeng Negro",
+    "Ang Ama",
+    "Ang Kalupi|Kalupi",
+    "Sandaang Damit",
+    "Walang Panginoon",
+    "The Summer Solstice|Summer Solstice",
+    "The Bread of Salt",
+    "Children of the Ash-Covered Loam",
+    "Like the Molave",
+    "Ako ang Daigdig",
+    "Isang Punongkahoy",
+    "Kung Tuyo na ang Luha Mo Aking Bayan|Kung Tuyo Na Ang Luha Mo"
+   ],
+   "D": [
+    "Sa Pula Sa Puti",
+    "A Portrait of the Artist as Filipino|Portrait of the Artist as Filipino",
+    "Tanikalang Ginto",
+    "Kahapon Ngayon at Bukas",
+    "Walang Sugat",
+    "Hindi Ako Patay"
+   ],
+   "K": [
+    "Mir-i-Nisa|Mir i Nisa",
+    "Waywaya"
+   ]
+  },
+  "src": [
+   "https://en.wikipedia.org/wiki/Philippine_literature_in_English",
+   "https://en.wikipedia.org/wiki/Philippine_literature"
+  ],
+  "strip": [],
+  "close": {}
+ },
+ {
+  "id": "pugad_baboy_character",
+  "diff": 3,
+  "g": "culture",
+  "cat": "Pugad Baboy characters",
+  "q": "Name a character in the komiks Pugad Baboy",
+  "hint": "Any named human or dog from Pol Medina Jr.'s long-running strip.",
+  "tiers": {
+   "P": [
+    "Polgas",
+    "Dagul|Mang Dagul",
+    "Tiny",
+    "Brosia",
+    "Bab"
+   ],
+   "S": [
+    "Utoy",
+    "Kules",
+    "Debbie",
+    "Mandana",
+    "Paltik",
+    "Mao",
+    "Pao",
+    "Joboy",
+    "Tomas|Sarge|Tomas Sabaybunot",
+    "Igno",
+    "Ka Noli",
+    "Jolen"
+   ],
+   "R": [
+    "Barbie",
+    "Tita Cel",
+    "Zara",
+    "'Adre|Adre",
+    "Ka Beza",
+    "Coleen",
+    "Jong",
+    "Father Marty|Padre Marty",
+    "Doc Sebo",
+    "Miss Nobatos|Nobatos",
+    "Patrolman Durugas|Durugas",
+    "Brando",
+    "Dado",
+    "Mang Igme",
+    "Tata Mads"
+   ],
+   "D": [
+    "Penny",
+    "Otep",
+    "Ken",
+    "Alice",
+    "Annie",
+    "Nash",
+    "Winnie Catala|Ms. Winnie Catala",
+    "Severo Morales",
+    "Jacques Vousvoulez",
+    "Darius",
+    "Draven"
+   ],
+   "K": [
+    "Nadir Hamid Mohammad",
+    "Amir Saeed",
+    "Frostee",
+    "Rosanna",
+    "Melo"
+   ]
+  },
+  "close": {
+   "Mang Pedro": "Not a character in Pugad Baboy."
+  },
+  "src": [
+   "https://en.wikipedia.org/wiki/Pugad_Baboy"
+  ],
+  "strip": []
+ },
+ {
+  "id": "alamat_ng_subject",
+  "diff": 2,
+  "g": "culture",
+  "cat": "'Alamat ng...' legends",
+  "q": "Name a thing that has an 'Alamat ng...' legend",
+  "hint": "The subject of a Filipino origin legend: a fruit, flower, animal or landmark.",
+  "strip": [
+   "alamat",
+   "ng",
+   "ang",
+   "ni",
+   "pinagmulan",
+   "legend"
+  ],
+  "tiers": {
+   "P": [
+    "Pinya|Pineapple",
+    "Saging|Banana",
+    "Sampaguita|Sampagita|Jasmine",
+    "Ampalaya|Bitter Gourd|Bitter Melon",
+    "Bulkang Mayon|Mayon Volcano|Mayon|Mount Mayon",
+    "Pilipinas|Philippines",
+    "Mangga|Mango"
+   ],
+   "S": [
+    "Rosas|Rose",
+    "Ilang-ilang|Ylang-ylang",
+    "Makahiya|Touch-me-not|Sensitive Plant",
+    "Maria Makiling|Mariang Makiling",
+    "Mariang Sinukuan|Maria Sinukuan",
+    "Kamatis|Tomato",
+    "Palay",
+    "Bigas|Rice",
+    "Niyog|Coconut",
+    "Butiki|Lizard",
+    "Gumamela|Hibiscus",
+    "Durian"
+   ],
+   "R": [
+    "Suha|Pomelo",
+    "Kasoy|Cashew|Kasuy",
+    "Bayabas|Guava",
+    "Papaya",
+    "Sampalok|Sampaloc|Tamarind",
+    "Kalabasa|Pumpkin|Squash",
+    "Upo|Bottle Gourd",
+    "Luya|Ginger",
+    "Sibuyas|Onion",
+    "Kawayan|Bamboo",
+    "Langgam|Ant",
+    "Ahas|Snake",
+    "Kuwago|Owl",
+    "Daga|Rat|Mouse",
+    "Aso|Dog",
+    "Kabayo|Horse",
+    "Litson|Lechon",
+    "Ilog Pasig|Pasig River|Pasig",
+    "Daliri|Fingers|Finger",
+    "Kanlaon|Bundok Kanlaon|Mount Kanlaon"
+   ],
+   "D": [
+    "Makopa|Macopa|Wax Apple",
+    "Sayote|Chayote",
+    "Dama de Noche|Night Queen|Queen of the Night",
+    "Ipis|Cockroach",
+    "Langaw|Fly|Housefly",
+    "Lamok|Mosquito",
+    "Anay|Termite",
+    "Igat|Eel",
+    "Balang|Locust|Grasshopper",
+    "Dalagang Bukid",
+    "Buwitre|Vulture",
+    "Batuktok|Woodpecker"
+   ],
+   "K": [
+    "Janitor Fish",
+    "Buwayang Bato|Crocodile Stone",
+    "Talon ng Maria Cristina|Maria Cristina Falls"
+   ]
+  },
+  "src": [
+   "https://www.gintongaral.com/mga-alamat/"
+  ],
+  "close": {}
+ }
+]
