@@ -6,7 +6,7 @@
    - Nothing is downloaded ahead of time, so the first visit costs no extra data.
    Bump V to throw every saved copy away. */
 "use strict";
-const V = "pasada-v3", WAIT = 4000;
+const V = "pasada-v4", WAIT = 4000;
 
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", e => e.waitUntil((async () => {
@@ -45,5 +45,5 @@ self.addEventListener("fetch", e => {
   const u = new URL(r.url);
   if (u.origin !== location.origin) return;           // CDN scripts and PeerJS are left alone
   if (r.mode === "navigate") return e.respondWith(page(e));
-  if (/\.(woff2|css|js|png|svg|ico|webmanifest)$/.test(u.pathname)) return e.respondWith(asset(e));
+  if (/\.(woff2|css|js|json|png|svg|ico|webmanifest)$/.test(u.pathname)) return e.respondWith(asset(e));
 });
