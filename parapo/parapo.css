@@ -1,4 +1,4 @@
-/* Para Po! (c) 2026 Pasada */
+/* Para Po! (c) 2026 PasikLabs */
 :root{--paper:#F3EBD7;--card:#FBF6EA;--white:#FFFDF6;--ink:#2B2118;--mute:#5E4E3A;--red:#B8322A;--blue:#23407A;--green:#2F6B4F;--gold:#C9A24A;--wood:#8B6B45;--line:#CDBB92}
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--paper);color:var(--ink);font-family:Archivo,system-ui,sans-serif}

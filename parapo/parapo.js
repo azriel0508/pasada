@@ -1,4 +1,4 @@
-/* Para Po! minigame stop. (c) 2026 Pasada. All rights reserved. */
+/* Para Po! minigame stop. (c) 2026 PasikLabs. All rights reserved. */
 "use strict";
 (function(){
 const $=s=>document.querySelector(s), main=$("#pp");
