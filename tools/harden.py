@@ -32,7 +32,7 @@ ICONS = ('<link rel="icon" href="favicon.ico" sizes="48x48">'
          '<link rel="apple-touch-icon" href="apple-touch-icon.png">'
          '<link rel="manifest" href="site.webmanifest">')
 CONNECT = "https://0.peerjs.com wss://0.peerjs.com"  # PeerJS public signalling server (Bayad Po! online)
-STATS = "https://pasada.goatcounter.com"  # GoatCounter visit counter (stats/stats.js); keep in step with ENDPOINT there
+STATS = "https://pasiklabs.goatcounter.com"  # GoatCounter visit counter (stats/stats.js); keep in step with ENDPOINT there
 
 
 def csp(hashes):

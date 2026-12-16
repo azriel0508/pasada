@@ -8,7 +8,7 @@
    (tools/harden.py, legal.html, parapo.html). */
 "use strict";
 (function () {
-  var ENDPOINT = "https://pasada.goatcounter.com/count";
+  var ENDPOINT = "https://pasiklabs.goatcounter.com/count";
   window.goatcounter = {
     endpoint: ENDPOINT,
     no_events: true,
