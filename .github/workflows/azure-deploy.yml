@@ -1,7 +1,7 @@
 name: Deploy to Azure
 # Copies the site to the Azure Storage static website ($web container) on every push to main.
 # FORWARD "yes": the Azure address only sends visitors to https://playpasada.com/ (tools/azure_forward.py).
-# FORWARD "no": it serves a full copy of the site. Switch to "yes" once https://playpasada.com/ works.
+# FORWARD "no": it serves a full copy of the site.
 # Site: https://pasada.z28.web.core.windows.net/ (storage account "pasada", resource group pasiklabs).
 # Needs the repo secret AZURE_STORAGE_SAS_TOKEN: an account SAS for Blob
 # (service, container, object; read, write, delete, list, add, create).
@@ -45,7 +45,7 @@ jobs:
           if [ "$FORWARD" = "yes" ]; then
             python3 tools/azure_forward.py /tmp/site
           else
-            rsync -a --exclude .git --exclude .github --exclude tools --exclude README.md --exclude CNAME --exclude .gitignore --exclude catdata ./ /tmp/site/
+            rsync -a --exclude .git --exclude .github --exclude tools --exclude README.md --exclude CNAME --exclude .gitignore --exclude catdata --exclude _config.yml ./ /tmp/site/
           fi
           up() { az storage blob upload-batch --only-show-errors --overwrite \
                    --account-name "$ACCOUNT" --sas-token "${SAS#\?}" -d '$web' -s /tmp/site "$@"; }

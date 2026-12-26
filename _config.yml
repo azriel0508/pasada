@@ -1,0 +1,6 @@
+# GitHub Pages: keep working files off the live site (they stay in the repository).
+# catdata/ holds the source lists that tools/cats.py turns into cats/*.json.
+exclude:
+  - catdata
+  - tools
+  - README.md
