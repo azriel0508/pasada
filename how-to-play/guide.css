@@ -1,0 +1,7 @@
+/* Pasada how-to-play page: additions to legal.css. (c) 2026 PasikLabs */
+.intro{font-size:1.1em;margin:10px 0 20px}
+ol{padding-left:24px;margin:8px 0}
+table{border-collapse:collapse;width:100%;max-width:460px;margin:12px 0}
+th,td{text-align:left;padding:8px 10px;border-bottom:1.5px solid var(--gold)}
+th{font-variant:small-caps;color:var(--blue)}
+th:last-child,td:last-child{text-align:right;font-variant-numeric:tabular-nums}

@@ -50,7 +50,7 @@ function jarSVG(active,w){
   return `<svg class="jar" aria-hidden="true" width="${w}" height="${Math.round(w*1.4)}" viewBox="0 0 100 140"><rect x="26" y="8" width="48" height="13" rx="3" fill="${active?"#C8281F":"#9B8F7E"}" stroke="#2A2118" stroke-width="1.5"/><path d="M18 22h64l4 8v100a8 8 0 0 1-8 8H22a8 8 0 0 1-8-8V30z" fill="#EAF2F0" stroke="#2A2118" stroke-width="1.5"/>${c}<path d="M22 36v80" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".7"/></svg>`;
 }
 function hub(){
-  clearT();document.title="Para Po! · Pasada minigames";
+  clearT();document.title="Para Po! Filipino minigames and daily trivia | Pasada";
   const t=S.trivia||{},td=t[today];
   main.innerHTML=`<div class="jstore"><div class="jhead"><div><h1 class="jt">PARA PO!</h1><div class="js">SARI-SARI STOP · PICK A JAR</div></div><div class="jnote">Bawal ang utang ngayon. Trivia lang muna.</div></div>
 <div class="jshelf">
