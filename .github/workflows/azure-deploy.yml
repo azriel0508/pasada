@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       ACCOUNT: pasada
-      FORWARD: "no"
+      FORWARD: "yes"
     steps:
       - name: Check the deploy secrets are set
         id: gate
