@@ -21,26 +21,31 @@ jobs:
     env:
       ACCOUNT: pasada
       FORWARD: "no"
-      SAS: ${{ secrets.AZURE_STORAGE_SAS_TOKEN }}
     steps:
       - name: Check the deploy secrets are set
         id: gate
+        env:
+          SAS: ${{ secrets.AZURE_STORAGE_SAS_TOKEN }} # only the steps that need the token can see it
         run: |
           if [ -z "$SAS" ]; then echo "AZURE_STORAGE_SAS_TOKEN not set, skipping"; echo "go=no" >> "$GITHUB_OUTPUT"; else echo "go=yes" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/checkout@v4
         if: steps.gate.outputs.go == 'yes'
+        with:
+          persist-credentials: false
       - name: Security check before deploying
         if: steps.gate.outputs.go == 'yes'
         run: python3 tools/harden.py --check index.html
       - name: Upload the site
         if: steps.gate.outputs.go == 'yes'
+        env:
+          SAS: ${{ secrets.AZURE_STORAGE_SAS_TOKEN }}
         run: |
           set -e
           mkdir -p /tmp/site
           if [ "$FORWARD" = "yes" ]; then
             python3 tools/azure_forward.py /tmp/site
           else
-            rsync -a --exclude .git --exclude .github --exclude tools --exclude README.md --exclude CNAME ./ /tmp/site/
+            rsync -a --exclude .git --exclude .github --exclude tools --exclude README.md --exclude CNAME --exclude .gitignore --exclude catdata ./ /tmp/site/
           fi
           up() { az storage blob upload-batch --only-show-errors --overwrite \
                    --account-name "$ACCOUNT" --sas-token "${SAS#\?}" -d '$web' -s /tmp/site "$@"; }

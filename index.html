@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-LV7iVC5H9KSrTqi/Dyn1JNkt1h53SAcVLrNZtcLqIv4=' 'sha256-FiW+bfzZ1KjUh+C4i6W3vYQKohIX7iaHD5J5kKnkgPg=' https://cdn.jsdelivr.net/npm/peerjs@1.5.5/dist/peerjs.min.js https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https://pasiklabs.goatcounter.com; media-src 'self' data: blob:; connect-src 'self' https://0.peerjs.com wss://0.peerjs.com https://pasiklabs.goatcounter.com; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; worker-src 'self'; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-9gcT9RJuIw0DETf1WablkNaTlisKK7fr3d/g4075Zh4=' 'sha256-FiW+bfzZ1KjUh+C4i6W3vYQKohIX7iaHD5J5kKnkgPg=' https://cdn.jsdelivr.net/npm/peerjs@1.5.5/dist/peerjs.min.js https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https://pasiklabs.goatcounter.com; media-src 'self' data: blob:; connect-src 'self' https://0.peerjs.com wss://0.peerjs.com https://pasiklabs.goatcounter.com; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; worker-src 'self'; manifest-src 'self'">
 <meta name="referrer" content="same-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pasada: daily Filipino trivia game and minigames</title>
@@ -1327,12 +1327,12 @@ function host(name){
     peer.on("open",()=>lobby());
     peer.on("error",e=>{if(!NET||NET.peer!==peer)return;if(e.type==="unavailable-id"){partyLeave();host(name);}else if(!PT){partyLeave();onlineMenu("Couldn’t make a room. Check your connection and try again.");}});
     peer.on("connection",c=>{
-      c.on("data",m=>{if(!NET)return;
-        if(m.t==="hello"){if(PT&&PT.phase!=="end"){c.send({t:"full",msg:"That ride has already started."});setTimeout(()=>c.close(),300);return;}
+      c.on("data",m=>{if(!NET||!m||typeof m!=="object")return;
+        if(m.t==="hello"){if(c.pid)return;if(PT&&PT.phase!=="end"){c.send({t:"full",msg:"That ride has already started."});setTimeout(()=>c.close(),300);return;}
           if(NET.people.length>=PMAX){c.send({t:"full",msg:"That room is full."});setTimeout(()=>c.close(),300);return;}
           let n=String(m.name||"Passenger").slice(0,16);while(NET.people.some(p=>p.name.toLowerCase()===n.toLowerCase()))n+="*";
           const id="c"+Math.random().toString(36).slice(2,8);NET.conns.set(id,c);c.pid=id;NET.people.push({id,name:n});c.send({t:"you",id});PT=null;lobby();}
-        else if(m.t==="ans"&&PT&&PT.players[PT.holder]&&PT.players[PT.holder].id===c.pid){const r=tryAnswer(m.v);if(r)c.send({t:"bad",msg:r});}});
+        else if(m.t==="ans"&&PT&&PT.players[PT.holder]&&PT.players[PT.holder].id===c.pid){const r=tryAnswer(String(m.v==null?"":m.v).slice(0,60));if(r)c.send({t:"bad",msg:r});}});
       c.on("close",()=>{if(!NET||!c.pid)return;NET.conns.delete(c.pid);const pi=PT?PT.players.findIndex(p=>p.id===c.pid):-1;
         if(PT&&PT.phase!=="end"&&pi>=0){const pl=PT.players[pi];pl.out=true;pl.coins=0;if(PT.mode==="trip")pl.lost=99;if(alive().length<=1){partyEnd();}else if(PT.holder===pi&&PT.phase==="turn"){spend();PT.holder=nextAlive(pi);startTurn();}else show();}
         else{NET.people=NET.people.filter(p=>p.id!==c.pid);if(!PT)lobby();}});
@@ -1365,16 +1365,27 @@ function join(name,code){
     peer.on("open",()=>{const c=peer.connect("pasada-"+code,{reliable:true});NET.conn=c;
       c.on("open",()=>{clearTimeout(to);c.send({t:"hello",name});});
       c.on("data",m=>{if(!NET)return;
-        if(m.t==="you")NET.me=m.id;
-        else if(m.t==="full")fail(m.msg);
+        if(!m||typeof m!=="object")return;if(m.t==="you")NET.me=String(m.id).slice(0,12);
+        else if(m.t==="full")fail(String(m.msg).slice(0,200));
         else if(m.t==="lobby"){RING=null;guestLobby(m);}
-        else if(m.t==="state")renderOnline(m.v);
-        else if(m.t==="bad")bad(m.msg);});
+        else if(m.t==="state"){const v=safeState(m.v);if(v)renderOnline(v);}
+        else if(m.t==="bad")bad(String(m.msg).slice(0,200));});
       c.on("close",()=>{if(NET&&!NET.leaving){partyLeave();onlineMenu("The host closed the room.");}});
     });
   }).catch(()=>{partyLeave();onlineMenu("Couldn’t load online play. Check your connection and try again.");});
 }
+/* Everything a host's phone sends is untrusted: keep only known fields, force numbers to be numbers, cap lengths. */
+function safeState(v){
+  const num=(x,hi)=>Math.max(0,Math.min(hi,Math.floor(Number(x))||0)),str=(x,n)=>String(x==null?"":x).slice(0,n),arr=(x,n)=>Array.isArray(x)?x.slice(0,n):[],tier=t=>Object.prototype.hasOwnProperty.call(TIERS,t)?t:"P";
+  if(!v||typeof v!=="object"||!["turn","pop","end"].includes(v.phase))return null;
+  const best=b=>b&&typeof b==="object"?{ans:str(b.ans,80),tier:tier(b.tier),q:str(b.q,160)}:null;
+  const players=arr(v.players,PMAX).filter(p=>p&&typeof p==="object").map(p=>({id:str(p.id,12),name:str(p.name,24),coins:num(p.coins,9),lost:num(p.lost,99),km:num(p.km,1e6),out:!!p.out,best:best(p.best)}));
+  if(!players.length||(v.phase!=="end"&&!byId(v.prompt)))return null;
+  const holder=Math.min(num(v.holder,PMAX),players.length-1),l=v.last;
+  return{phase:v.phase,mode:v.mode==="trip"?"trip":"last",stop:num(v.stop,1e4),rush:!!v.rush,players,holder,prompt:v.prompt,said:arr(v.said,300).map(a=>str(a,80)),given:arr(v.given,3000).filter(g=>g&&typeof g==="object").map(g=>({stop:num(g.stop,1e4),who:str(g.who,24),ans:str(g.ans,80),tier:tier(g.tier),q:str(g.q,160)})),note:str(v.note,300),last:l&&typeof l==="object"?{from:num(l.from,PMAX),to:num(l.to,PMAX),ans:str(l.ans,80),tier:tier(l.tier),pts:num(l.pts,100)}:null,elapsed:num(v.elapsed,1e7),over:!!v.over,quit:!!v.quit};
+}
 function guestLobby(m){
+  m={code:NET.code,people:(Array.isArray(m.people)?m.people:[]).slice(0,PMAX).filter(p=>p&&typeof p==="object").map(p=>({id:String(p.id).slice(0,12),name:String(p.name).slice(0,24)}))};
   app.innerHTML=`<section class="card enter">
     <h1>Room ${esc(m.code)}</h1>
     <p class="lede">You’re in. The host starts the ride when everyone has joined.</p>

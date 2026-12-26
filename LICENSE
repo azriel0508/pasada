@@ -16,7 +16,7 @@ under GitHub's Terms of Service; it does not grant any other rights.
 Third-party material is not covered by this notice and keeps its own licence:
 
 - Fonts in fonts/ (Bungee, Archivo, IM Fell English, IM Fell English SC,
-  Noto Sans Tagalog: SIL Open Font License 1.1; Yellowtail: Apache License 2.0).
+  Noto Sans Tagalog, Patrick Hand: SIL Open Font License 1.1; Yellowtail: Apache License 2.0).
   See fonts/LICENSES.txt.
 - PeerJS (MIT) and three.js (MIT), loaded from the jsDelivr CDN, are not
   stored in this repository.
