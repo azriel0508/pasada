@@ -70,7 +70,7 @@ def fix(s, root):
     s = re.sub(r'<script src="legal\.js(\?v=[^"]*)?" defer></script>\n?', "", s)
     s = s.replace("</head>", '<script src="legal.js?v=' + LEGAL_V + '" defer></script>\n</head>', 1)
     # 3b. Para Po! minigame placard on the home (parapo/hook.js); bump PARAPO_V after each change
-    PARAPO_V = "11"
+    PARAPO_V = "12"
     s = re.sub(r'<script src="parapo/hook\.js(\?v=[^"]*)?" defer></script>\n?', "", s)
     s = s.replace("</head>", '<script src="parapo/hook.js?v=' + PARAPO_V + '" defer></script>\n</head>', 1)
     # 3c. visit counter (stats/stats.js loads the self-hosted GoatCounter count.js after the page loads)
