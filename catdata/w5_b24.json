@@ -1,0 +1,790 @@
+[
+{
+"id": "fil_heritage_music_abroad",
+"diff": 1,
+"g": "diaspora",
+"cat": "Fil-Heritage Music Stars",
+"q": "Name a singer or musician with Filipino roots who made it abroad",
+"hint": "Full or part-Filipino artists who built a name overseas, from pop and Broadway to rock and K-pop.",
+"strip": [],
+"tiers": {
+"P": [
+"Bruno Mars",
+"Olivia Rodrigo",
+"Lea Salonga",
+"Arnel Pineda",
+"apl.de.ap|apl|Allan Pineda Lindo",
+"H.E.R.|HER|Gabriella Wilson"
+],
+"S": [
+"Jessica Sanchez",
+"Bella Poarch",
+"Jake Zyrus|Charice|Charice Pempengco",
+"Nicole Scherzinger",
+"Vanessa Hudgens",
+"Darren Criss",
+"Sophia Laforteza|Sophia",
+"Billy Crawford",
+"Beabadoobee|Bea Kristi"
+],
+"R": [
+"Saweetie",
+"Eva Noblezada",
+"Enrique Iglesias",
+"Kirk Hammett",
+"Jay R|JayR",
+"Thia Megia",
+"Chad Hugo",
+"Joey Santiago",
+"Steve Lacy",
+"Jasmine Trias",
+"Ruby Ibarra",
+"Rachelle Ann Go"
+],
+"D": [
+"Gehlee Dangca|Gehlee",
+"Kriesha Chu",
+"Kate Ceberano",
+"Marlisa Punzalan|Marlisa",
+"Cyrus Villanueva",
+"Guapdad 4000",
+"P-Lo",
+"Joe Bataan",
+"Sugar Pie DeSanto",
+"Maria Aragon",
+"Mikey Bustos",
+"DJ Qbert|Qbert",
+"Jocelyn Enriquez",
+"Ramiele Malubay",
+"Camile Velasco"
+],
+"K": [
+"Robert Lopez",
+"Preston Pablo",
+"August Rigo",
+"Pressa",
+"Elise Estrada",
+"Rachael Lampa",
+"Kate Earl",
+"Montaigne",
+"Sheldon Riley",
+"Elisia Parmisano|Elisia",
+"Yeek",
+"Cheesa Laureta|Cheesa",
+"Myleene Klass"
+]
+},
+"close": {
+"Jessica Mauboy": "She is often mistaken as Filipino, but her roots are Timorese and Aboriginal Australian."
+},
+"src": [
+"https://en.wikipedia.org/wiki/List_of_Filipino_Americans",
+"https://en.wikipedia.org/wiki/List_of_Filipino_Canadians",
+"https://en.wikipedia.org/wiki/Filipino_Australian",
+"https://www.abs-cbn.com/entertainment/2024/3/27/more-pinoys-join-k-pop-industry-as-unis-debuts-1637"
+]
+},
+{
+"id": "fil_heritage_screen_abroad",
+"diff": 2,
+"g": "diaspora",
+"cat": "Fil-Heritage Screen Stars",
+"q": "Name an actor or comedian with Filipino roots known in Hollywood or abroad",
+"hint": "Full or part-Filipino screen actors and stand-up comedians who worked in the US, Canada and elsewhere abroad.",
+"strip": [],
+"tiers": {
+"P": [
+"Jo Koy",
+"Vanessa Hudgens",
+"Dave Bautista|Batista",
+"Lea Salonga",
+"Darren Criss"
+],
+"S": [
+"Shay Mitchell",
+"Manny Jacinto",
+"Jacob Batalon",
+"Lou Diamond Phillips",
+"Rob Schneider",
+"Hailee Steinfeld",
+"Nico Santos",
+"Tia Carrere",
+"Dante Basco"
+],
+"R": [
+"Mark Dacascos",
+"Liza Lapira",
+"Reggie Lee",
+"Gordon Cormier",
+"Jon Jon Briones",
+"Eva Noblezada",
+"Conrad Ricamora",
+"Alec Mapa",
+"Vanessa Lachey|Vanessa Minnillo",
+"Nicole Scherzinger"
+],
+"D": [
+"Paolo Montalban",
+"Ernie Reyes Jr.|Ernie Reyes",
+"Lexa Doig",
+"Cassie Steele",
+"Nia Peeples",
+"Rex Navarrete"
+],
+"K": [
+"Bobby Morley",
+"Nicole Gale Anderson",
+"Ron Josol",
+"Eric Bauza",
+"Asia Jackson",
+"Von Flores",
+"Keith Pedro",
+"Amanda Joy"
+]
+},
+"close": {},
+"src": [
+"https://en.wikipedia.org/wiki/List_of_Filipino_Americans",
+"https://en.wikipedia.org/wiki/List_of_Filipino_Canadians",
+"https://en.wikipedia.org/wiki/Filipino_Australian",
+"https://www.gmanetwork.com/entertainment/photos/proudpinoy-vanessa-hudgens-jo-koy-rob-schneider-and-other-hollywood-celebrities-of-filipino-descent/11949/"
+]
+},
+{
+"id": "fil_heritage_athlete_abroad",
+"diff": 3,
+"g": "diaspora",
+"cat": "Fil-Heritage Athletes Abroad",
+"q": "Name a Filipino-heritage athlete or coach who made it in sports abroad",
+"hint": "Full or part-Filipinos known in foreign leagues, pro circuits or other countries' teams (NBA, NFL, MLB, etc.).",
+"strip": [],
+"tiers": {
+"P": [
+"Jordan Clarkson",
+"Jalen Green",
+"Nonito Donaire",
+"Wesley So",
+"Erik Spoelstra"
+],
+"S": [
+"Dylan Harper",
+"Tim Lincecum",
+"Brandon Vera",
+"Jason Day",
+"Leylah Fernandez|Leylah Annie Fernandez",
+"Brian Viloria",
+"J.J. Spaun|Spaun",
+"Jared McCain",
+"Mark Muñoz"
+],
+"R": [
+"Roman Gabriel",
+"Josh Jacobs",
+"Dillon Gabriel",
+"Addison Russell",
+"Travis d'Arnaud",
+"Tedy Bruschi",
+"Doug Baldwin",
+"Natalie Coughlin",
+"Kyla Ross",
+"Allisen Corpuz",
+"Lee Kiefer",
+"Ron Harper Jr."
+],
+"D": [
+"J.J. Celski|Celski",
+"Jason Robertson",
+"Matt Dumba|Mathew Dumba",
+"Anthony Volpe",
+"Kolten Wong",
+"Kyle Lohse",
+"Benny Agbayani",
+"John Dodson",
+"Robbie Lawler",
+"Victoria Manalo Draves|Vicki Draves",
+"Nick Rimando",
+"Camryn Bynum",
+"Sunny Garcia"
+],
+"K": [
+"Raymond Townsend",
+"Bobby Balcena",
+"Dado Marino",
+"Tai Babilonia",
+"Dorothy Delasin",
+"Jennifer Rosales",
+"Coryn Labecki|Coryn Rivera",
+"Payne Haas",
+"Craig Wing",
+"Rico Hoey",
+"Andrei Iosivas",
+"Natasha Kai",
+"Lizzie Armanto",
+"Nicholas Robertson",
+"Tyler Allgeier"
+]
+},
+"close": {
+"Manny Pacquiao|Pacquiao": "He is a Filipino champion fighting for the Philippines, not a diaspora athlete."
+},
+"src": [
+"https://en.wikipedia.org/wiki/List_of_Filipino_American_sportspeople",
+"https://en.wikipedia.org/wiki/List_of_Filipino_Canadians",
+"https://en.wikipedia.org/wiki/Filipino_Australian"
+]
+},
+{
+"id": "ph_marian_title",
+"diff": 2,
+"g": "faith",
+"cat": "Marian Titles in the PH",
+"q": "Name a title of the Virgin Mary venerated in the Philippines",
+"hint": "'Our Lady of...' titles or well-known local images honored in Philippine churches and shrines.",
+"strip": [
+"our",
+"lady",
+"nuestra",
+"senora",
+"virgin",
+"virgen",
+"mary",
+"de",
+"la"
+],
+"tiers": {
+"P": [
+"Our Lady of Manaoag|Manaoag",
+"Our Lady of Fatima|Fatima",
+"Our Lady of Perpetual Help|Perpetual Help|Mother of Perpetual Help|Perpetual Succour",
+"Our Lady of Lourdes|Lourdes",
+"Our Lady of Peñafrancia|Peñafrancia|Ina",
+"Our Lady of Guadalupe|Guadalupe"
+],
+"S": [
+"Our Lady of Peace and Good Voyage|Our Lady of Antipolo|Antipolo|Paz y Buen Viaje",
+"Immaculate Conception|Inmaculada Concepcion",
+"Our Lady of the Rosary|Rosary|Rosario|Santo Rosario",
+"Our Lady of Mount Carmel|Mount Carmel|Carmel|Carmen",
+"Our Lady of Sorrows|Sorrows|Dolores|Mater Dolorosa",
+"Our Lady of the Pillar|Pillar|Pilar",
+"Our Lady of La Naval|La Naval|Naval",
+"Our Lady of the Assumption|Assumption|Asuncion",
+"Our Lady of the Miraculous Medal|Miraculous Medal"
+],
+"R": [
+"Our Lady of Piat|Piat",
+"Our Lady of Caysasay|Caysasay",
+"Our Lady of the Candles|Candelaria",
+"Our Lady of Consolation|Consolacion|Consolation",
+"Our Lady of Remedies|Remedios|Remedies",
+"Mediatrix of All Grace|Mediatrix|Our Lady of Lipa",
+"Our Lady of Charity|Charity|Caridad",
+"Mary Help of Christians|Help of Christians",
+"Divine Shepherdess|Divina Pastora",
+"Our Lady of Mercy|Mercy|Merced",
+"Our Lady of the Abandoned|Abandoned|Desamparados",
+"Our Lady of Simala|Simala"
+],
+"D": [
+"Our Lady of Turumba|Turumba",
+"Our Lady of Guidance|Guia|Guidance",
+"Our Lady of Solitude of Porta Vaga|Porta Vaga|Soledad|Solitude",
+"Our Lady of Regla|Regla",
+"Our Lady of Namacpacan|Namacpacan",
+"Our Lady of Good Success|Buen Suceso|Good Success",
+"Our Lady of Light|Light|Lumen",
+"Our Lady of Salambao|Salambao",
+"Our Lady of Aranzazu|Aranzazu",
+"Our Lady of Salvation|Salvation|Salvacion|Joroan"
+],
+"K": [
+"Our Lady of Prompt Succor|Pronto Socorro|Prompt Succor",
+"Virgen Milagrosa of Badoc|Milagrosa|Badoc",
+"Virgen de la Rosa|Rosa",
+"Our Lady of Loreto|Loreto",
+"Our Lady of the Angels|Angels|Los Angeles",
+"Our Lady of the Annunciation|Annunciation|Anunciata",
+"Virgen sa Barangay|Virgen Sang Barangay",
+"Reina del Caracol|Caracol"
+]
+},
+"close": {
+"Santo Niño|Sto Nino": "That's the Child Jesus, not a title of Mary."
+},
+"src": [
+"https://en.wikipedia.org/wiki/List_of_canonically_crowned_Marian_images_in_the_Philippines"
+]
+},
+{
+"id": "ph_fiesta_saint",
+"diff": 1,
+"g": "faith",
+"cat": "Saints of Pinoy Fiestas",
+"q": "Name a saint or holy image that Filipinos honor with a feast or devotion",
+"hint": "Saints and images of Christ (e.g. the Santo Niño) count; titles of the Virgin Mary do not.",
+"strip": [
+"san",
+"santo",
+"santa",
+"saint",
+"st",
+"sto",
+"sta"
+],
+"tiers": {
+"P": [
+"Santo Niño|Child Jesus",
+"Black Nazarene|Nazareno|Nuestro Padre Jesus Nazareno",
+"San Isidro Labrador|Isidro",
+"St. Joseph|Jose|San Jose",
+"John the Baptist|San Juan|St. John|Juan Bautista",
+"St. Peter|Pedro|San Pedro",
+"St. Anthony of Padua|Antonio|St. Anthony|San Antonio de Padua"
+],
+"S": [
+"San Lorenzo Ruiz|Lorenzo",
+"Pedro Calungsod|Calungsod",
+"St. Jude Thaddeus|Jude|Judas Tadeo",
+"Padre Pio|St. Pio",
+"San Roque|Roch",
+"St. Michael the Archangel|Michael|Miguel",
+"Santa Clara|Clare",
+"St. Rita of Cascia|Rita",
+"St. Vincent Ferrer|Vicente Ferrer|Vincent",
+"Santiago|St. James"
+],
+"R": [
+"San Pascual Baylon|Pascual",
+"San Nicolas de Tolentino|Nicolas|Nicholas",
+"St. Augustine|Agustin|Augustine",
+"San Sebastian|Sebastian",
+"St. Francis of Assisi|Francisco de Asis|Francis of Assisi",
+"St. Francis Xavier|Francisco Javier|Francis Xavier",
+"Santa Lucia|Lucy",
+"St. Anne|Ana|Anne",
+"Santa Monica|Monica",
+"St. Therese of the Child Jesus|Therese|Teresita",
+"St. Dominic|Domingo",
+"St. Andrew|Andres",
+"Holy Cross|Santa Cruz"
+],
+"D": [
+"San Ildefonso|Ildefonso",
+"Santa Barbara|Barbara",
+"San Rafael|Raphael",
+"San Bartolome|Bartholomew",
+"Santa Cecilia|Cecilia",
+"St. Paul|Pablo",
+"St. Rose of Lima|Rosa de Lima|Rose",
+"St. Mary Magdalene|Magdalena|Mary Magdalene",
+"Santo Entierro|Dead Christ",
+"St. John Bosco|Don Bosco",
+"St. Martin de Porres|Martin",
+"St. Catherine of Alexandria|Catalina|Catherine"
+],
+"K": [
+"San Guillermo|William",
+"San Ramon Nonato|Ramon",
+"San Diego de Alcala|Diego",
+"St. Gregory the Great|Gregorio|Gregory",
+"St. Ferdinand|Fernando",
+"San Joaquin|Joachim",
+"St. Thomas|Tomas",
+"St. Matthew|Mateo",
+"St. Philip|Felipe",
+"St. Louis|Luis",
+"St. Charles Borromeo|Carlos Borromeo"
+]
+},
+"close": {
+"Our Lady of Manaoag|Mama Mary|Virgin Mary": "Titles of Mary have their own category."
+},
+"src": [
+"https://en.wikipedia.org/wiki/Obando_Dance",
+"https://mb.com.ph/2022/8/16/feast-of-san-roque-on-august-16",
+"https://www.globe.com.ph/blog/religious-festivals-philippines"
+]
+},
+{
+"id": "ph_holiday_special_day",
+"diff": 1,
+"g": "culture",
+"cat": "Pinoy Holidays",
+"q": "Name a holiday or special day observed in the Philippines",
+"hint": "Official holidays, religious feasts and yearly observances all count.",
+"strip": [
+"day",
+"araw",
+"ng",
+"feast"
+],
+"tiers": {
+"P": [
+"Christmas|Pasko",
+"New Year's Day|New Year|Bagong Taon",
+"Independence Day|Araw ng Kalayaan|Kalayaan",
+"Good Friday|Biyernes Santo",
+"All Saints' Day|Undas|All Saints|Todos los Santos",
+"Valentine's Day|Valentines",
+"Rizal Day",
+"Labor Day"
+],
+"S": [
+"Maundy Thursday|Huwebes Santo",
+"Bonifacio Day",
+"National Heroes Day|Heroes Day|Araw ng mga Bayani",
+"All Souls' Day|All Souls",
+"Christmas Eve|Noche Buena",
+"New Year's Eve|Last Day of the Year",
+"Araw ng Kagitingan|Day of Valor|Bataan Day",
+"Mother's Day",
+"Father's Day",
+"Black Saturday|Sabado de Gloria",
+"Easter Sunday|Easter|Pasko ng Pagkabuhay"
+],
+"R": [
+"Chinese New Year",
+"Eid al-Fitr|Eid'l Fitr|Eidul Fitr|Hari Raya Puasa",
+"Eid al-Adha|Eid'l Adha|Eidul Adha",
+"Immaculate Conception|December 8",
+"Palm Sunday|Linggo ng Palaspas",
+"Teachers' Day",
+"Three Kings|Epiphany|Tatlong Hari",
+"Buwan ng Wika|Linggo ng Wika",
+"Halloween",
+"Santo Niño|Sto. Nino",
+"Ash Wednesday",
+"Flores de Mayo|Santacruzan"
+],
+"D": [
+"Flag Day|National Flag Day",
+"Children's Day",
+"Grandparents' Day",
+"Black Nazarene|Traslacion",
+"Ramadan",
+"Assumption",
+"Nutrition Month",
+"Women's Day",
+"Earth Day",
+"United Nations Day|UN Day"
+],
+"K": [
+"Amun Jadid|Islamic New Year",
+"Maulid un-Nabi|Mawlid|Maulidin Nabi",
+"Isra wal Miraj|Isra Miraj",
+"Filipino American History Month",
+"Christ the King",
+"Corpus Christi"
+]
+},
+"close": {},
+"src": [
+"https://newsinfo.inquirer.net/2104754/list-2026-regular-holidays-special-non-working-days"
+]
+},
+{
+"id": "pinoy_christmas_thing",
+"diff": 1,
+"g": "culture",
+"cat": "Paskong Pinoy",
+"q": "Name a Filipino Christmas tradition, custom or decoration",
+"hint": "Things, activities and symbols of Christmas in the Philippines. Food items are not counted here.",
+"strip": [
+"christmas",
+"ang",
+"mga"
+],
+"tiers": {
+"P": [
+"Parol|Lantern",
+"Simbang Gabi|Misa de Gallo",
+"Karoling|Caroling|Pangangaroling",
+"Aguinaldo|Pamasko",
+"Christmas Tree",
+"Monito Monita|Exchange Gift|Kris Kringle",
+"Noche Buena"
+],
+"S": [
+"Belen|Nativity Scene",
+"Christmas Lights",
+"Christmas Party",
+"Ninong and Ninang Visits|Pamamasko|Visiting Godparents",
+"Santa Claus|Santa",
+"Family Reunion|Reunion",
+"13th Month Pay|13th Month|Christmas Bonus",
+"Gift Giving|Gifts|Regalo",
+"Jose Mari Chan"
+],
+"R": [
+"Panunuluyan",
+"Ber Months|Countdown to Christmas",
+"Raffle",
+"Misa de Aguinaldo|Midnight Mass|Christmas Eve Mass",
+"Christmas Station ID|Station ID",
+"Giant Lantern Festival",
+"Media Noche",
+"Feast of the Three Kings|Three Kings",
+"Christmas Basket|Grocery Package",
+"Christmas Balls|Baubles",
+"Poinsettia",
+"Christmas Songs|Carols"
+],
+"D": [
+"Christmas Socks|Stockings",
+"Wreath",
+"Christmas Star|Star",
+"Tansan Tambourine|Tambourine|Tansan",
+"Christmas Village",
+"Christmas Bazaar|Bazaar|Tiangge",
+"Metro Manila Film Festival|MMFF",
+"Gift Wrapping",
+"Tinsel|Garland"
+],
+"K": [
+"Snowman",
+"Reindeer",
+"Candy Cane",
+"Paskuhan",
+"COD Animated Display|COD Christmas Display",
+"Sleigh"
+]
+},
+"close": {
+"Puto Bumbong|Bibingka|Hamon|Ham|Queso de Bola": "Food isn't counted in this one."
+},
+"src": [
+"https://gulfnews.com/world/asia/philippines/8-filipino-christmas-traditions-that-make-the-season-unforgettable-1.500794597",
+"https://www.remitly.com/blog/lifestyle-culture/christmas-traditions-philippines/"
+]
+},
+{
+"id": "pinoy_new_year_custom",
+"diff": 2,
+"g": "culture",
+"cat": "Pinoy New Year's Eve",
+"q": "Name a thing Filipinos do or prepare to welcome the New Year",
+"hint": "Customs, lucky beliefs, noisemakers, firecrackers and Media Noche items count.",
+"strip": [],
+"tiers": {
+"P": [
+"Fireworks|Paputok|Firecrackers",
+"12 Round Fruits|Round Fruits|12 Fruits|Fruits",
+"Torotot|Party Horn",
+"Jumping|Jump|Talon",
+"Polka Dots|Wearing Polka Dots",
+"Media Noche"
+],
+"S": [
+"Coins in Pockets|Coins|Barya|Jingling Coins",
+"Banging Pots and Pans|Pots and Pans|Kaldero|Banging Pots",
+"Opening Doors and Windows|Open Windows|Open Doors",
+"Turning On All Lights|Lights On",
+"Pancit|Long Noodles",
+"Countdown",
+"Lusis|Sparklers",
+"Watusi",
+"Car Horns|Revving Engines|Busina",
+"New Year's Resolution|Resolution"
+],
+"R": [
+"Kwitis|Skyrocket",
+"Sinturon ni Hudas|Judas Belt",
+"Fountain",
+"Trompillo",
+"Sticky Food|Malagkit|Biko|Kakanin",
+"Scattering Coins|Throwing Coins",
+"Filling the Rice Container|Full Rice Bin|Rice",
+"Wearing Red|Red",
+"No Chicken|Avoid Chicken",
+"Loud Music|Karaoke|Videoke",
+"Paying Debts|Pay Debts",
+"Cleaning the House|General Cleaning"
+],
+"D": [
+"Money in Wallet|Full Wallet",
+"No Sweeping|Don't Sweep",
+"No Spending|Don't Spend Money",
+"12 Grapes|Grapes",
+"No Fish|Avoid Fish",
+"Boga|Bamboo Cannon|Kawayang Kanyon",
+"Five Star|5 Star",
+"Piccolo",
+"Family Prayer|Prayer"
+],
+"K": [
+"Goodbye Philippines",
+"Super Lolo",
+"Pla-pla",
+"Whistle Bomb",
+"Baby Rocket"
+]
+},
+"close": {},
+"src": [
+"https://usa.inquirer.net/162935/10-filipino-traditions-to-bring-luck-and-prosperity-for-the-new-year",
+"https://gulfnews.com/lifestyle/community/13-quirky-filipino-new-year-traditions-1.1546005499753",
+"https://mb.com.ph/2023/12/27/what-to-eat-and-not-to-eat-on-new-year-s-eve"
+]
+},
+{
+"id": "pinoy_holy_week_practice",
+"diff": 2,
+"g": "faith",
+"cat": "Semana Santa",
+"q": "Name a Holy Week tradition, ritual or observance in the Philippines",
+"hint": "Church rites, folk customs and Lenten practices Filipinos associate with Semana Santa.",
+"strip": [
+"ng",
+"ang",
+"mga"
+],
+"tiers": {
+"P": [
+"Visita Iglesia",
+"Pabasa|Pasyon",
+"Penitensya|Penance",
+"Senakulo|Sinakulo|Passion Play",
+"Fasting|Ayuno",
+"Procession|Prusisyon"
+],
+"S": [
+"Stations of the Cross|Way of the Cross|Via Crucis",
+"Siete Palabras|Seven Last Words",
+"Salubong|Encuentro",
+"Palaspas|Palm Sunday|Blessing of Palms",
+"Good Friday|Biyernes Santo",
+"Easter Sunday|Easter",
+"Abstaining from Meat|Abstinence|No Meat",
+"Crucifixion Reenactment|Crucifixion|Pagpapako sa Krus",
+"Washing of the Feet|Washing of Feet|Paghuhugas ng Paa"
+],
+"R": [
+"Moriones|Morion",
+"Maundy Thursday|Huwebes Santo",
+"Black Saturday|Sabado de Gloria",
+"Self-Flagellation|Flagellation|Magdarame",
+"Confession|Kumpisal",
+"Santo Entierro",
+"Easter Egg Hunt",
+"Alay Lakad",
+"Binignit|Ginataang Halo-halo",
+"Silence|No Noise|Bawal Mag-ingay",
+"Ash Wednesday",
+"Easter Vigil"
+],
+"D": [
+"No Bathing on Good Friday|Bawal Maligo",
+"Antipolo Pilgrimage|Pilgrimage",
+"Last Supper",
+"Retreat|Recollection",
+"Beach Outing|Vacation",
+"Sugat",
+"Burning of Judas",
+"Chrism Mass"
+],
+"K": [
+"Hugos",
+"Kalbaryo|Calvary",
+"Karo",
+"Cutud Lenten Rites|Cutud"
+]
+},
+"close": {
+"Simbang Gabi": "That's a Christmas tradition."
+},
+"src": [
+"https://www.gmanetwork.com/news/lifestyle/artandculture/981888/holy-week-practices-explained/story/",
+"https://www.philstar.com/news-commentary/2015/04/03/1440221/will-these-10-traditional-holy-week-practices-survive",
+"https://abs-cbn.com/news/2024/3/26/lenten-traditions-how-filipinos-observe-holy-week-1758",
+"https://newsinfo.inquirer.net/2207204/boholanos-welcome-easter-sunday-with-colorful-hugos-tradition"
+]
+},
+{
+"id": "ofw_destination_country",
+"diff": 1,
+"g": "diaspora",
+"cat": "Where OFWs Are",
+"q": "Name a country or territory where many Filipinos work or live",
+"hint": "Places abroad with a sizable OFW or Filipino migrant community (Hong Kong and similar territories count).",
+"strip": [],
+"tiers": {
+"P": [
+"Saudi Arabia|Saudi|KSA",
+"United States|USA|US|America",
+"Hong Kong|HK",
+"United Arab Emirates|UAE|Dubai|Abu Dhabi|Emirates",
+"Japan",
+"Canada",
+"Qatar",
+"Kuwait",
+"Singapore"
+],
+"S": [
+"Italy",
+"Taiwan",
+"Australia",
+"United Kingdom|UK|England|Great Britain",
+"South Korea|Korea",
+"Malaysia",
+"Israel",
+"Bahrain",
+"Oman",
+"New Zealand",
+"Spain"
+],
+"R": [
+"China",
+"Germany",
+"Brunei",
+"Macau|Macao",
+"Norway",
+"Jordan",
+"Lebanon",
+"France",
+"Greece",
+"Netherlands|Holland",
+"Austria",
+"Switzerland",
+"Guam",
+"Papua New Guinea|PNG"
+],
+"D": [
+"Cyprus",
+"Ireland",
+"Sweden",
+"Libya",
+"Iraq",
+"Thailand",
+"Vietnam",
+"Indonesia",
+"Cambodia",
+"Poland",
+"Belgium",
+"Denmark",
+"Malta"
+],
+"K": [
+"Palau",
+"Northern Mariana Islands|Saipan|Marianas",
+"Nigeria",
+"Angola",
+"Algeria",
+"Kazakhstan",
+"Russia",
+"Turkey|Türkiye",
+"Czech Republic|Czechia",
+"South Africa",
+"Finland",
+"Maldives"
+]
+},
+"close": {
+"Philippines": "The question is about Filipinos abroad.",
+"Europe|Middle East|Asia": "Name a specific country or territory."
+},
+"src": [
+"https://psa.gov.ph/content/2023-overseas-filipino-workers-final-results",
+"https://dfa.gov.ph/distribution-of-filipinos-overseas"
+]
+}
+]

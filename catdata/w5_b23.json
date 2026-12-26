@@ -1,0 +1,667 @@
+[
+{
+"id": "eat_bulaga_segment",
+"diff": 2,
+"g": "tv",
+"cat": "Eat Bulaga Segments",
+"q": "Name a segment or contest from Eat Bulaga!",
+"hint": "Any segment, game or contest aired on Eat Bulaga! in any era.",
+"strip": [
+"segment",
+"contest",
+"dance",
+"singing",
+"acting"
+],
+"tiers": {
+"P": [
+"Pinoy Henyo",
+"Kalyeserye|AlDub",
+"Juan for All All for Juan|Juan for All|Sugod Bahay",
+"Little Miss Philippines",
+"Bulagaan",
+"Bawal Judgmental|Bawal Judgemental"
+],
+"S": [
+"Mr. Pogi|Mister Pogi",
+"Super Sireyna",
+"Laban o Bawi",
+"Problem Solving",
+"That's My Bae",
+"Jackpot En Poy|Jack En Poy",
+"Miss Millennial Philippines|Millennial Philippines",
+"Trip to Jerusalem"
+],
+"R": [
+"Doble Cara|Doble Kara",
+"That's My Boy",
+"Gaya-Gaya Puto Maya|Gaya Gaya",
+"Beautiful Girl",
+"Maid in the Philippines",
+"Lenten Special",
+"Pinoy Rap|Flip Eat",
+"BakClash|Bak Clash",
+"Barangay Olympics",
+"EB Babes",
+"Ikaw at Echo",
+"Kakaibang Bida",
+"Itaktak Mo"
+],
+"D": [
+"Bulaga High",
+"EB Heroes",
+"Kaserola ng Kabayanan|Kaserola ng Bayan|Kaserola ng Kayamanan",
+"Birit Baby",
+"Birit King",
+"Birit Queen",
+"Guhit Bulaga",
+"Inday Henyo",
+"Isang Lapis Isang Papel Isang Milyong Pangarap|Isang Lapis Isang Papel",
+"Kalde-kaldero",
+"I-Search Na 'Yan",
+"EB Dance Station",
+"Cash in a Flash|Cars n' Cash in a Flash"
+],
+"K": [
+"Aiza's Kiddie Korner",
+"Babylimpics",
+"Bulaga Box",
+"Hakot All You Can",
+"Acting Gulo",
+"Ang Pinakamadaling Gameshow sa Telebisyon",
+"Kabuhayan ni Juan",
+"Istraw ni Juan",
+"Cesta King|Jai Alai",
+"Biogesic Biolympics",
+"Kahit Sino Pwede",
+"EB Gymeoke",
+"English 101 with Jimmy Saints|English 101"
+]
+},
+"close": {
+"Wowowee|Wowowin": "That's a different show.",
+"Tawag ng Tanghalan": "That's from It's Showtime."
+},
+"src": [
+"https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Eat_Bulaga!_segments",
+"https://www.pep.ph/news/local/173830/eat-bulaga-segments-a755-20230615-lfrm"
+]
+},
+{
+"id": "ghost_fighter_character",
+"diff": 1,
+"g": "tv",
+"cat": "Ghost Fighter",
+"q": "Name a character in Ghost Fighter (Yu Yu Hakusho)",
+"hint": "The Tagalog-dubbed favorite; dub names and original names both count.",
+"strip": [],
+"tiers": {
+"P": [
+"Eugene|Yusuke|Yusuke Urameshi",
+"Vincent|Hiei",
+"Dennis|Kurama|Yoko Kurama",
+"Alfred|Kuwabara|Kazuma Kuwabara",
+"Taguro|Toguro|Younger Toguro|Otouto Toguro"
+],
+"S": [
+"Genkai|Master Jeremiah|Jeremiah",
+"Jenny|Keiko|Keiko Yukimura",
+"Charlene|Sharlene|Botan",
+"Jericho|Koenma",
+"Sensui|Shinobu Sensui",
+"Elder Toguro|Older Toguro|Ani Toguro",
+"Puu|Pu",
+"Yukina|Mikaela"
+],
+"R": [
+"Sakyo|Mr. Valdez",
+"Suzaku|Lazarus",
+"Byakko|White Tiger",
+"Seiryu|Blue Dragon",
+"Genbu|Jimbo",
+"Gouki|Goki|Jerry",
+"Karasu",
+"Bui",
+"Chu",
+"Jin",
+"Touya|Toya",
+"Rinku",
+"Itsuki",
+"Atsuko|Atsuko Urameshi",
+"Shizuru|Shizuru Kuwabara",
+"Yomi",
+"Mukuro",
+"Raizen",
+"Shishiwakamaru"
+],
+"D": [
+"Tarukane|Don Paquito",
+"Rando",
+"Koto",
+"Juri|Juri the referee",
+"King Enma|Enma Daio",
+"George|George Saotome|Blue Ogre",
+"Kaito|Yu Kaito",
+"Mitarai|Kiyoshi Mitarai",
+"Hagiri|Kaname Hagiri|Sniper",
+"Dr. Kamiya|Kamiya",
+"Amanuma|Game Master",
+"Suzuki|Beautiful Suzuki"
+],
+"K": [
+"Shiori|Shiori Minamino",
+"Ayame",
+"Hinageshi",
+"Shura",
+"Hokushin",
+"Ichigaki|Dr. Ichigaki",
+"Yanagisawa|Copy",
+"Kido|Asato Kido",
+"Ruka",
+"Gama"
+]
+},
+"close": {
+"Goku|Vegeta": "They're from Dragon Ball.",
+"Sakuragi": "He's from Slam Dunk."
+},
+"src": [
+"https://epicstream.com/article/ghost-fighter-characters-tagalog-names"
+]
+},
+{
+"id": "pinoy_sitcom_title",
+"diff": 1,
+"g": "tv",
+"cat": "Pinoy Sitcoms",
+"q": "Name a Filipino TV sitcom",
+"hint": "Philippine situation comedies from any era or network; sketch gag shows don't count.",
+"strip": [],
+"tiers": {
+"P": [
+"Pepito Manaloto",
+"Home Along Da Riles|Home Along",
+"Okay Ka Fairy Ko|Okey Ka Fairy Ko|OKFK",
+"John en Marsha|John and Marsha",
+"Home Sweetie Home"
+],
+"S": [
+"Palibhasa Lalake",
+"Oki Doki Doc",
+"Iskul Bukol",
+"Toda Max",
+"Daddy Di Do Du",
+"Ang Tanging Ina",
+"Vampire ang Daddy Ko",
+"Ober Da Bakod",
+"Kool Ka Lang",
+"Hay Bahay"
+],
+"R": [
+"Abangan ang Susunod na Kabanata",
+"Chicks to Chicks",
+"Idol Ko si Kap",
+"Beh Bote Nga",
+"OK Fine To Ang Gusto Nyo|OK Fine Whatever|OK Fine",
+"Kaya ni Mister Kaya ni Misis",
+"Richard Loves Lucy",
+"Quizon Avenue",
+"Luv U",
+"Ismol Family",
+"Daboy en Da Girl",
+"Whattamen",
+"All Together Now",
+"Bida si Mister Bida si Misis"
+],
+"D": [
+"Aalog-Alog",
+"George and Cecil",
+"Arriba Arriba",
+"Attagirl",
+"M3 Malay Mo Ma-develop|Malay Mo Ma-develop",
+"My Juan and Only",
+"Parekoy",
+"Pwedeng Pwede",
+"That's My Doc",
+"Dok Ricky Pedia",
+"Mary D' Potter",
+"Show Me da Manny",
+"Lagot Ka Isusumbong Kita|Lagot Ka",
+"Ful Haus",
+"Haybol Rambol",
+"Who's Your Daddy Now"
+],
+"K": [
+"Bora Sons of the Beach",
+"1 for 3|One for Three",
+"A1 Ko Sa 'Yo",
+"Andres de Saya",
+"Bahay Mo Ba 'To",
+"Cafeteria Aroma",
+"Family 3+1|Family Three Plus One",
+"Kate en Boogie",
+"Si Tsong Si Tsang",
+"Sikat Family",
+"Tarajing Potpot",
+"Camera Cafe",
+"Hiwalay Kung Hiwalay Daw",
+"Ariel con Tina"
+]
+},
+"close": {
+"Bubble Gang|Goin' Bulilit|Banana Sundae|Banana Split": "That's a gag show, not a sitcom."
+},
+"src": [
+"https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_ABS-CBN",
+"https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_programs_aired_by_GMA_Network"
+]
+},
+{
+"id": "pinoy_kids_tv_show",
+"diff": 1,
+"g": "kids",
+"cat": "Pinoy Kids' TV Shows",
+"q": "Name a Filipino TV show made for kids",
+"hint": "Locally made children's shows, including educational ones and kids' talent or gag shows.",
+"strip": [
+"show",
+"the"
+],
+"tiers": {
+"P": [
+"Batibot",
+"Sineskwela|Sine'skwela",
+"Goin' Bulilit",
+"Hiraya Manawari",
+"Math-Tinik|Math Tinik",
+"Ang TV"
+],
+"S": [
+"Bayani",
+"Wansapanataym",
+"Art Angel",
+"Epol Apple|Epol/Apple",
+"ATBP|Awit Titik at Bilang na Pambata",
+"The Voice Kids",
+"Little Big Star",
+"Tropang Potchi"
+],
+"R": [
+"Pahina",
+"5 and Up|Five and Up",
+"Jollitown|The Jollitown Kids Show",
+"Team Yey",
+"Daig Kayo ng Lola Ko",
+"Star Circle Kid Quest",
+"StarStruck Kids",
+"Kulilits",
+"Batang Batibot",
+"Tawag ng Tanghalan Kids",
+"Your Face Sounds Familiar Kids"
+],
+"D": [
+"Koko Kwik Kwak",
+"Chikiting Patrol",
+"Uncle Bob's Lucky 7 Club|Lucky 7 Club",
+"Kulit Bulilit",
+"Penpen de Sarapen",
+"Art Jam",
+"Wikaharian",
+"Little Big Shots"
+],
+"K": [
+"Kaluskos Musmos",
+"Kuskos Balungos",
+"Yan ang Bata",
+"Batang Bibbo",
+"Sabadabadog",
+"Zooperstars",
+"Eskwelahang Munti",
+"Sunnyville",
+"Pet Ko",
+"Bayan E-Skwela",
+"Kwentoons",
+"Bubble Gang Jr"
+]
+},
+"close": {
+"Sesame Street": "That's the American show.",
+"Doraemon|Dora": "Foreign cartoons don't count."
+},
+"src": [
+"https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_ABS-CBN",
+"https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_programs_aired_by_GMA_Network",
+"https://filipiknow.net/most-nostalgic-childrens-tv-shows-philippines/",
+"https://www.manillenials.com/10-favorite-90s-philippine-educational-tv-shows/"
+]
+},
+{
+"id": "banana_split_cast",
+"diff": 2,
+"g": "tv",
+"cat": "Banana Split / Sundae",
+"q": "Name a cast member of Banana Split or Banana Sundae",
+"hint": "Regular cast, past or final, of the ABS-CBN gag show under either title.",
+"strip": [],
+"tiers": {
+"P": [
+"Angelica Panganiban|Angelica",
+"John Prats",
+"Pokwang",
+"Jayson Gainza",
+"Melai Cantiveros|Melai",
+"Zanjoe Marudo|Zanjoe"
+],
+"S": [
+"Pooh",
+"Ryan Bang",
+"Jobert Austria|Jobert",
+"Jason Francisco",
+"Alex Gonzaga",
+"Wacky Kiray",
+"Empoy Marquez|Empoy",
+"Jessy Mendiola"
+],
+"R": [
+"Badjie Mortiz|Badjie",
+"Sunshine Garcia",
+"Cristine Reyes",
+"Roxanne Guinoo",
+"Valerie Concepcion",
+"RR Enriquez",
+"Aiko Climaco",
+"Ritz Azul",
+"Barbie Imperial",
+"JC de Vera",
+"Gab Valenciano",
+"Melissa Ricks",
+"Kean Cipriano"
+],
+"D": [
+"Dianne Medina",
+"Nina Jose",
+"Jef Gaitan",
+"Alora Sasam",
+"Jennica Garcia",
+"Mitoy Yonting|Mitoy",
+"Manuel Chua",
+"Boom Labrusca"
+],
+"K": [
+"Princess Ryan",
+"AA Ponce|A.A. Ponce",
+"Rasheed Collado|Rasheed",
+"Le Chazz|LeChazz",
+"Shine Kuk",
+"Saicy Aguila"
+]
+},
+"close": {
+"Michael V|Michael V.": "He's from Bubble Gang."
+},
+"src": [
+"https://en.wikipedia.org/wiki/Banana_Sundae"
+]
+},
+{
+"id": "home_along_da_riles_char",
+"diff": 3,
+"g": "tv",
+"cat": "Home Along Da Riles",
+"q": "Name a character in Home Along Da Riles",
+"hint": "The Dolphy sitcom that aired on ABS-CBN from 1992 to 2003.",
+"strip": [
+"mang",
+"aling"
+],
+"tiers": {
+"P": [
+"Kevin Cosme|Kevin",
+"Azon|Aling Azon",
+"Baldo Cosme|Baldo"
+],
+"S": [
+"Bill Cosme|Bill",
+"Bob Cosme|Bob",
+"Bing Cosme|Bing",
+"Richy Madamba|Ritchie Madamba|Richie|Ritchie",
+"Estong Cosme|Estong",
+"Maybe Madamba|Maybe",
+"Becky Cosme|Becky",
+"Roxanne"
+],
+"R": [
+"Bessie Cosme|Bessie",
+"Hillary Lagdameo|Hillary",
+"Steve Carpio|Steve",
+"Elvis Madamba|Elvis",
+"Lorie Gales-Cosme|Lorie",
+"Bridge Gales|Bridge",
+"Hercules",
+"Paktol",
+"Trisha",
+"Boss Tino|Tino"
+],
+"D": [
+"Linggit",
+"Sheryl",
+"Nonie",
+"Tomas|Mang Tomas",
+"Pikong Madamba|Pikong",
+"Ms. Sion|Sion",
+"Budoy",
+"Liwie",
+"Totoy Buko",
+"ABK Cosme|ABK"
+],
+"K": [
+"Terya Madamba|Terya",
+"Moreen Madamba|Moreen",
+"Moymoy",
+"Lakita|Barbie Doll",
+"Simeon",
+"Darling",
+"Atlas",
+"Annette",
+"Boy Riles",
+"Boy Pepe",
+"Boy Tulis",
+"Boy Salida",
+"Boy Masid",
+"Don Quirante|Quirante",
+"Botlog Yosi",
+"Boy Da'bog",
+"Siopao"
+]
+},
+"close": {
+"Dolphy": "Name the character; Dolphy played Mang Kevin.",
+"Enteng Kabisote": "He's from Okay Ka, Fairy Ko!"
+},
+"src": [
+"https://en.wikipedia.org/wiki/Home_Along_Da_Riles"
+]
+},
+{
+"id": "pinoy_school_supply",
+"diff": 1,
+"g": "school",
+"cat": "School Bag Essentials",
+"q": "Name a school supply a Filipino student brings to class",
+"hint": "Stationery, materials and other things Pinoy students pack or are asked to buy.",
+"strip": [],
+"tiers": {
+"P": [
+"Ballpen|Ball Pen|Pen",
+"Pencil|Lapis|Mongol|Mongol Pencil",
+"Notebook|Kuwaderno",
+"Paper|Pad Paper|Papel",
+"Eraser|Pambura",
+"Ruler",
+"Crayons|Crayola",
+"Sharpener|Pantasa",
+"Bag|School Bag|Backpack"
+],
+"S": [
+"Scissors|Gunting",
+"Glue|Elmer's Glue",
+"Paste",
+"Pencil Case",
+"Coloring Book",
+"Colored Pencils|Color Pencil",
+"Intermediate Paper|One Whole|Yellow Pad",
+"Plastic Cover|Book Cover",
+"Highlighter",
+"Correction Tape",
+"Calculator",
+"Marker|Pentel Pen",
+"Folder",
+"Lunch Box|Baon",
+"Water Jug|Tumbler|Water Bottle"
+],
+"R": [
+"Manila Paper",
+"Cartolina",
+"Construction Paper|Art Paper",
+"Illustration Board",
+"Correction Fluid|Liquid Eraser|Snopake",
+"Stapler",
+"Scotch Tape|Tape",
+"Protractor",
+"Compass",
+"Triangle Ruler|Triangle",
+"Index Card",
+"Clay",
+"Watercolor",
+"Stickers",
+"Envelope|Brown Envelope",
+"Composition Notebook|Theme Book",
+"Oslo Paper|Bond Paper",
+"Sticky Notes|Post-it"
+],
+"D": [
+"Oil Pastel|Craypas",
+"Glitters|Glitter",
+"Crepe Paper|Japanese Paper",
+"Puncher|Hole Puncher",
+"Fastener|Paper Fastener",
+"Paper Clip",
+"Writing Board|Slate",
+"Flash Cards",
+"T-Square",
+"Abacus",
+"Double-Sided Tape",
+"Masking Tape",
+"Paint Brush|Brush",
+"Newsprint",
+"Popsicle Sticks",
+"ID|School ID"
+],
+"K": [
+"Push Pins|Thumbtacks",
+"Stamp Pad",
+"Carbon Paper",
+"Walis Tingting|Walis",
+"Math Set|Geometry Set",
+"Tracing Paper",
+"Graphing Paper",
+"Sign Pen",
+"Fountain Pen",
+"Alcohol|Hand Sanitizer"
+]
+},
+"close": {},
+"src": [
+"https://brandwiki.lazada.com.ph/mongol/",
+"https://mediahub.lazada.com.ph/essential-study-tools-and-stationery-for-elementary-students-in-the-philippines-ph/"
+]
+},
+{
+"id": "pinoy_90s_kid_toy",
+"diff": 1,
+"g": "kids",
+"cat": "Batang 90s Toys",
+"q": "Name a toy or collectible that Filipino 90s kids had",
+"hint": "Toys, gadgets and things kids collected in 1990s Philippines, local or imported.",
+"strip": [
+"cards",
+"card",
+"toy"
+],
+"tiers": {
+"P": [
+"Teks|Texts",
+"Pogs|Pog",
+"Tamiya|Mini 4WD|Tamiya Mini 4WD",
+"Holen|Marbles|Jolens",
+"Brick Game|Tetris",
+"Tamagotchi"
+],
+"S": [
+"Yoyo|Yo-yo",
+"Trumpo|Spinning Top",
+"Game and Watch|Game & Watch",
+"Game Boy|Gameboy",
+"Barbie|Barbie Doll",
+"Lego",
+"Family Computer|Famicom",
+"Voltes V",
+"Water Gun",
+"Paper Dolls|Paper Doll"
+],
+"R": [
+"Beyblade",
+"Polly Pocket",
+"Trolls|Troll Doll",
+"Transformers",
+"Matchbox",
+"Hot Wheels",
+"Jackstone|Jackstones|Jack Stones",
+"Sipa",
+"Rubber Bands|Goma",
+"Slinky",
+"Stickers|Sticker Album",
+"Kite|Saranggola",
+"Lutu-lutuan|Cooking Set",
+"Robot"
+],
+"D": [
+"He-Man|Masters of the Universe",
+"She-Ra|Princess of Power",
+"Gobots",
+"Gundam|Gunpla",
+"Pellet Gun|Baril-barilan",
+"Magic the Gathering",
+"Pokemon",
+"Yu-Gi-Oh",
+"Rubik's Cube",
+"Nintendo|NES",
+"Sega",
+"Walkie Talkie",
+"Slam Book|Slumbook"
+],
+"K": [
+"Legend of the Five Rings",
+"Sumpit",
+"Taching",
+"Elesi|Plastic Propeller",
+"Uglydolls",
+"Furby",
+"My Little Pony",
+"Viewmaster|View-Master",
+"Kisses|Scented Beads",
+"Stationery|Scented Stationery",
+"Pick-up Sticks",
+"Sungka"
+]
+},
+"close": {
+"Patintero|Tumbang Preso|Piko": "That's a game, not a toy.",
+"iPad|Cellphone": "Too new for the 90s."
+},
+"src": [
+"https://lifestyle.inquirer.net/?p=366550",
+"https://yugatech.com/curious/toys-pinoy-kids-play-with-before-smartphones-and-tablets"
+]
+}
+]

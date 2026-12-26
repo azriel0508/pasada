@@ -1,0 +1,676 @@
+[
+{
+"id": "ph_drag_queen",
+"diff": 3,
+"g": "showbiz",
+"cat": "Pinoy Drag Queens",
+"q": "Name a queen from Drag Race Philippines or Drag Den",
+"hint": "Any contestant of Drag Race Philippines (all seasons and Slaysian Royale) or Drag Den, plus Filipino queens abroad.",
+"strip": [],
+"tiers": {
+"P": [
+"Marina Summers",
+"Precious Paula Nicole|Precious Paula|Paula Nicole",
+"Taylor Sheesh",
+"Manila Luzon",
+"Brigiding"
+],
+"S": [
+"Eva Le Queen",
+"Viñas DeLuxe|Vinas",
+"Minty Fresh",
+"Lady Morgana",
+"Captivating Katkat|Katkat",
+"Arizona Brandy",
+"Jiggly Caliente",
+"Ongina",
+"Hana Beshie",
+"Bernie"
+],
+"R": [
+"Xilhouete|Silhouette",
+"Gigi Era",
+"Turing",
+"Corazon",
+"Maxie",
+"Khianna",
+"M1ss Jade So|Miss Jade So|Jade So",
+"DeeDee Marié Holliday|DeeDee",
+"Matilduh",
+"Nicole Pardaux",
+"Tiny DeLuxe",
+"Popstar Bench",
+"Prince",
+"Naia",
+"Deja",
+"Barbie-Q"
+],
+"D": [
+"Astrid Mercury",
+"Veruschka Levels|Veruschka",
+"ØV Cünt|OV Cunt",
+"Versex",
+"Yudipota",
+"J Quinn",
+"John Fedellaga",
+"Myx Chanel",
+"Zymba Ding",
+"Tita Baby",
+"Andy Crocker",
+"Katana",
+"Manza",
+"Maureen Biology",
+"Merckz",
+"Valeria",
+"Shewarma",
+"Maria Cristina",
+"Mrs Tan Moi"
+],
+"K": [
+"Bhorj Gum",
+"Bombalicious Eklaver|Bombalicious",
+"Ghulli Ghush",
+"Dixxxy Decoy",
+"Misua",
+"Marlyn"
+]
+},
+"close": {},
+"src": [
+"https://en.wikipedia.org/wiki/Drag_Race_Philippines",
+"https://en.wikipedia.org/wiki/Drag_Race_Philippines_season_4",
+"https://en.wikipedia.org/wiki/Drag_Den"
+]
+},
+{
+"id": "sexbomb_member",
+"diff": 3,
+"g": "showbiz",
+"cat": "SexBomb Girls",
+"q": "Name a member of the SexBomb Girls",
+"hint": "Any past or present member of the dance and singing group, including SB NewGen.",
+"strip": [],
+"tiers": {
+"P": [
+"Rochelle Pangilinan|Rochelle",
+"Jopay Paguia|Jopay",
+"Aira Bermudez|Aira",
+"Mia Pangyarihan|Mia",
+"Sunshine Garcia|Sunshine"
+],
+"S": [
+"Sugar Mercado|Sugar",
+"Izzy Trazona|Izzy",
+"Che-Che Tolentino",
+"Cheryl Genove",
+"Evette Pabalan|Evette",
+"Jacky Rivas|Jacky",
+"Aifha Medina|Aifha",
+"Mhyca Bautista|Mhyca",
+"Weng Ibarra|Weng",
+"Sandy Tolentino|Sandy"
+],
+"R": [
+"Monic Icban|Monic",
+"Johlan Veluz|Johlan",
+"Grace Nera",
+"Mae Acosta",
+"Louise Bolton",
+"Danielle Ramirez",
+"Jovel Palomo|Jovel",
+"Jhoana Orbeta|Jhoana",
+"Debbie Ignacio|Debbie|Debra Ignacio",
+"Cynthia Yapchingco|CY|CY Yapchingco",
+"Jacque Esteves|Jacquelline Esteves"
+],
+"D": [
+"Janine Ramos",
+"Jayne Lao",
+"Nathalie Imperial|Babat",
+"Michelle Reyes",
+"JB Cifra",
+"Yvette Lopez",
+"Rodellyn Pecho|Joice|Joice Pecho",
+"Sheena Flores",
+"Jomarie Gutierrez|Jomarie",
+"Dona Veliganio",
+"Julie Ann Septimo",
+"Jaja Barro|Jaja",
+"Camille Lazo",
+"Joyce Camino",
+"Michelle Mercado",
+"Shane Gonzales",
+"Danica Gulapa"
+],
+"K": [
+"Cherrie Nhorren Ingal",
+"Aibee Chiongson|Aibee",
+"Mariam Al-Obaidi",
+"Cherry Ann Rufo",
+"Molly Baylon",
+"Hazel Taligatos",
+"Kate Sacay",
+"Kristel Moreno",
+"Charm Saldon",
+"Alice Almocera",
+"Stephanie Lantion",
+"Yui Gutierrez",
+"June Nima Eltanal",
+"Trizia Ramis",
+"Krizia Ramis",
+"Kristine Saludo",
+"Kristine Decena|Joyz",
+"Jane Albarracin",
+"Lea Jane",
+"Julie May Aring",
+"Nikkie Millares",
+"Rei Young"
+]
+},
+"close": {},
+"src": [
+"https://en.wikipedia.org/wiki/SexBomb_Girls"
+]
+},
+{
+"id": "eat_bulaga_host",
+"diff": 2,
+"g": "showbiz",
+"cat": "Eat Bulaga Hosts",
+"q": "Name a host or co-host of Eat Bulaga, past or present",
+"hint": "Anyone who has hosted or co-hosted the noontime show in any era.",
+"strip": [],
+"tiers": {
+"P": [
+"Vic Sotto|Bossing",
+"Joey de Leon",
+"Allan K",
+"Jose Manalo",
+"Wally Bayola|Wally",
+"Maine Mendoza|Yaya Dub|Maine"
+],
+"S": [
+"Paolo Ballesteros",
+"Alden Richards",
+"Ryzza Mae Dizon|Ryzza Mae|Aling Maliit",
+"Pauleen Luna|Pauleen Sotto",
+"Ryan Agoncillo",
+"Jimmy Santos",
+"Ruby Rodriguez",
+"Anjo Yllana",
+"Aiza Seguerra|Ice Seguerra",
+"Michael V|Bitoy"
+],
+"R": [
+"Pia Guanio",
+"Julia Clarete",
+"Toni Rose Gayda|Toni Gayda",
+"Christine Jacob",
+"Francis Magalona|Francis M",
+"Coney Reyes",
+"Keempee de Leon|Keempee",
+"Janno Gibbs",
+"Toni Gonzaga",
+"Miles Ocampo",
+"Atasha Muhlach|Atasha",
+"Ciara Sotto",
+"Marian Rivera",
+"Sebastian Benedict|Baste"
+],
+"D": [
+"Chiqui Hollmann|Chiqui Hollman",
+"Richie D'Horsie|Richie Reyes",
+"Plinky Recto",
+"Luane Dy",
+"Maja Salvador",
+"Carren Eistrup",
+"Betong Sumaya|Betong",
+"Glaiza de Castro",
+"Julia Barretto",
+"Patricia Tumulak",
+"Sam YG",
+"Daiana Menezes"
+],
+"K": [
+"Alexa Miro",
+"Arra San Agustin",
+"R'Bonney Gabriel",
+"Ian Red",
+"Hyeonyul Kim|Hyeonyul",
+"Kenneth Medrano"
+]
+},
+"close": {
+"Tito Sotto|Tito Sen": "Public officials are left out of this game.",
+"Isko Moreno|Yorme": "Public officials are left out of this game.",
+"Vice Ganda": "Vice Ganda hosts It's Showtime, not Eat Bulaga."
+},
+"src": [
+"https://en.wikipedia.org/wiki/Eat_Bulaga!",
+"https://gmanetwork.fandom.com/wiki/List_of_Eat_Bulaga!_hosts"
+]
+},
+{
+"id": "filipino_comedian",
+"diff": 1,
+"g": "showbiz",
+"cat": "Pinoy Comedians",
+"q": "Name a Filipino comedian",
+"hint": "Comedians and comic actors from any era, living or not.",
+"strip": [],
+"tiers": {
+"P": [
+"Vice Ganda|Vice",
+"Dolphy",
+"Vic Sotto",
+"Michael V|Bitoy",
+"Ai-Ai delas Alas|Ai Ai",
+"Jose Manalo",
+"Wally Bayola",
+"Pokwang",
+"Babalu"
+],
+"S": [
+"Ogie Diaz",
+"Eugene Domingo|Uge",
+"Rufa Mae Quinto",
+"Melai Cantiveros|Melai",
+"Joey de Leon",
+"Allan K",
+"Empoy Marquez|Empoy",
+"Redford White",
+"Andrew E",
+"Long Mejia",
+"Pooh",
+"Chokoleit",
+"Jimmy Santos",
+"John Lapus|Sweet",
+"Ramon Bautista",
+"Paolo Contis",
+"Bayani Agbayani",
+"Kakai Bautista",
+"Mr Fu"
+],
+"R": [
+"Rene Requiestas",
+"Panchito",
+"Palito",
+"Chiquito",
+"Tado",
+"Brod Pete|Isko Salvador",
+"Ethel Booba",
+"Negi",
+"Boobsie Wonderland|Boobsie",
+"Boobay",
+"Donita Nose",
+"Tekla|Super Tekla",
+"MC Calaquian|MC Muah",
+"Lassy Marquez|Lassy",
+"K Brosas",
+"Eric Nicolas",
+"Gladys Guevarra|Chuchay",
+"Candy Pangilinan",
+"Caloy Alde",
+"Nova Villa",
+"Dagul",
+"Mahal",
+"Mura"
+],
+"D": [
+"Dely Atay-Atayan",
+"Pugo",
+"Togo",
+"Chichay",
+"Bentot",
+"Cachupoy",
+"Pugak",
+"Tange",
+"Elizabeth Ramsey",
+"Richie D'Horsie",
+"Bert Marcelo",
+"Joey Marquez",
+"Leo Martinez",
+"Jon Santos",
+"Willie Nepomuceno",
+"Rex Navarrete",
+"Jo Koy",
+"Sef Cadayona",
+"Nanette Inventor",
+"Tessie Tomas"
+],
+"K": []
+},
+"close": {
+"Herbert Bautista|Bistek": "Public officials are left out of this game."
+},
+"src": [
+"https://en.wikipedia.org/wiki/List_of_Filipino_comedians",
+"https://www.spot.ph/entertainment/entertainment-peopleparties/82340/classic-pinoy-comedians-names-a4362-20200531-lfrm"
+]
+},
+{
+"id": "pinoy_action_star",
+"diff": 1,
+"g": "showbiz",
+"cat": "Pinoy Action Stars",
+"q": "Name a Filipino action star or movie tough guy",
+"hint": "Action heroes and famous screen villains of Philippine films and TV.",
+"strip": [],
+"tiers": {
+"P": [
+"Fernando Poe Jr|FPJ|Da King",
+"Coco Martin",
+"Rudy Fernandez|Daboy",
+"Cesar Montano"
+],
+"S": [
+"Paquito Diaz",
+"Ronnie Ricketts",
+"Phillip Salvador|Ipe",
+"Ace Vergel",
+"Eddie Garcia",
+"Daniel Padilla",
+"Dingdong Dantes",
+"Gerald Anderson",
+"Jeric Raval",
+"Max Alvarado",
+"Ruru Madrid"
+],
+"R": [
+"Zoren Legaspi",
+"Ian Veneracion",
+"Victor Neri",
+"Monsour del Rosario",
+"Anthony Alonzo",
+"Romy Diaz",
+"Dick Israel",
+"Tony Ferrer",
+"Rez Cortez",
+"Efren Reyes Jr",
+"Sonny Parsons",
+"John Regala",
+"Mark Anthony Fernandez",
+"Baron Geisler",
+"John Estrada",
+"Joko Diaz",
+"George Estregan",
+"Brandon Vera"
+],
+"D": [
+"Dante Varona",
+"Rey Malonzo",
+"Rhene Imperial",
+"Jess Lapid",
+"Leopoldo Salcedo",
+"Jun Aristorenas",
+"Vic Vargas",
+"Bembol Roco",
+"Johnny Delgado",
+"Roi Vinzon",
+"King Gutierrez",
+"Raoul Aragonn",
+"Eddie Fernandez"
+],
+"K": [
+"Ruel Vernal"
+]
+},
+"close": {
+"Robin Padilla|Binoe": "Public officials are left out of this game.",
+"Bong Revilla": "Public officials are left out of this game.",
+"Lito Lapid": "Public officials are left out of this game.",
+"Joseph Estrada|Erap": "Public officials are left out of this game.",
+"Jinggoy Estrada": "Public officials are left out of this game.",
+"Ramon Revilla": "Public officials are left out of this game.",
+"Richard Gomez": "Public officials are left out of this game."
+},
+"src": [
+"https://www.imdb.com/list/ls052147806/",
+"https://en.wikipedia.org/wiki/Paquito_Diaz",
+"https://en.wikipedia.org/wiki/Max_Alvarado"
+]
+},
+{
+"id": "ph_news_anchor",
+"diff": 2,
+"g": "showbiz",
+"cat": "News Anchors",
+"q": "Name a Filipino TV or radio news anchor or reporter",
+"hint": "Journalists only, past or present; anyone who became a public official is left out.",
+"strip": [],
+"tiers": {
+"P": [
+"Jessica Soho",
+"Mike Enriquez",
+"Mel Tiangco",
+"Karen Davila",
+"Korina Sanchez"
+],
+"S": [
+"Bernadette Sembrano",
+"Julius Babao",
+"Vicky Morales",
+"Arnold Clavio|Igan",
+"Kara David",
+"Atom Araullo",
+"Howie Severino",
+"Pia Arcangel",
+"Ivan Mayrina",
+"Doris Bigornia",
+"Gus Abelgas",
+"Henry Omaga-Diaz",
+"Alvin Elchico",
+"Susan Enriquez"
+],
+"R": [
+"Maki Pulido",
+"Sandra Aguinaldo",
+"Pinky Webb",
+"Ces Oreña-Drilon|Ces Drilon",
+"Tina Monzon-Palma",
+"Connie Sison",
+"Raffy Tima",
+"Emil Sumangil",
+"Susan Afan",
+"Jeff Canoy",
+"Chiara Zambrano",
+"Jorge Cariño",
+"Anthony Taberna|Ka Tunying",
+"Gretchen Ho",
+"Cheryl Cosim",
+"Luchi Cruz-Valdes",
+"Ed Lingao",
+"Joseph Morong"
+],
+"D": [
+"Harry Gasser",
+"Frankie Evangelista",
+"Angelique Lazo",
+"Ernie Baron",
+"Bong Lapira",
+"Henry Halasan",
+"Loren Sevilla",
+"Cathy Yang",
+"Ruth Cabal",
+"Mariz Umali",
+"Christian Esguerra",
+"Lynda Jumilla",
+"TJ Manotoc",
+"Zen Hernandez"
+],
+"K": [
+"Jay Sonza"
+]
+},
+"close": {
+"Noli de Castro|Kabayan": "Public officials are left out of this game.",
+"Raffy Tulfo": "Public officials are left out of this game.",
+"Erwin Tulfo": "Public officials are left out of this game.",
+"Ted Failon": "Public officials are left out of this game.",
+"Loren Legarda": "Public officials are left out of this game."
+},
+"src": [
+"https://en.wikipedia.org/wiki/TV_Patrol",
+"https://en.wikipedia.org/wiki/Harry_Gasser",
+"https://en.wikipedia.org/wiki/The_World_Tonight_(Philippine_TV_program)"
+]
+},
+{
+"id": "filipino_child_star",
+"diff": 1,
+"g": "showbiz",
+"cat": "Pinoy Child Stars",
+"q": "Name a Filipino star who started as a child actor",
+"hint": "Anyone who was known on film or TV while still a child, past or present.",
+"strip": [],
+"tiers": {
+"P": [
+"Niño Muhlach",
+"Jiro Manio",
+"Zaijian Jaranilla|Zaijian",
+"Xyriel Manabat|Xyriel",
+"Andrea Brillantes",
+"Ryzza Mae Dizon|Ryzza Mae",
+"Aiza Seguerra|Ice Seguerra",
+"Kathryn Bernardo"
+],
+"S": [
+"Nash Aguas",
+"Sharlene San Pedro",
+"Serena Dalrymple",
+"Camille Prats",
+"John Prats",
+"Angelica Panganiban",
+"Julia Montes",
+"Francine Diaz",
+"Simon Pineda|Onyok",
+"Carlo Aquino",
+"Belle Mariano",
+"Barbie Forteza",
+"Miles Ocampo",
+"Jillian Ward",
+"Judy Ann Santos|Juday"
+],
+"R": [
+"Matet de Leon",
+"Vandolph",
+"BJ Forbes",
+"Kristel Fulgar",
+"Trina Legaspi",
+"Paul Salas",
+"Bugoy Cariño",
+"Izzy Canillo",
+"Alyanna Angeles",
+"Yogo Singh",
+"Makisig Morales",
+"Mutya Orquia",
+"Raikko Mateo",
+"Lyca Gairanod|Lyca",
+"Awra Briguela|Awra",
+"Janella Salvador",
+"Jane Oineza",
+"Nathaniel Britt",
+"Joshua Dionisio",
+"Bea Binene"
+],
+"D": [
+"Boy Alano",
+"Aga Muhlach",
+"Snooky Serna|Snooky",
+"Janice de Belen",
+"Gladys Reyes",
+"Chuckie Dreyfus",
+"Tom Taus",
+"Romnick Sarmenta"
+],
+"K": [
+"Tessie Agana",
+"Cha-Cha Cañete"
+]
+},
+"close": {
+"Herbert Bautista|Bistek": "Public officials are left out of this game.",
+"Vilma Santos|Ate Vi": "Public officials are left out of this game."
+},
+"src": [
+"https://www.pep.ph/lifestyle/13589/most-memorable-child-stars-",
+"https://en.wikipedia.org/wiki/Tessie_Agana",
+"https://www.spot.ph/entertainment/entertainment-peopleparties/70733/child-stars-filipino-a1806-20170713-lfrm2"
+]
+},
+{
+"id": "celeb_with_showbiz_title",
+"diff": 2,
+"g": "showbiz",
+"cat": "Stars with Showbiz Titles",
+"q": "Name a Filipino star known by a showbiz title or monicker",
+"hint": "E.g. Asia's Songbird, Megastar, Comedy King. Type the star's name, not the title.",
+"strip": [],
+"tiers": {
+"P": [
+"Regine Velasquez",
+"Sharon Cuneta",
+"Sarah Geronimo",
+"Nora Aunor|Ate Guy",
+"Dolphy",
+"Gary Valenciano|Gary V"
+],
+"S": [
+"Martin Nievera",
+"Lani Misalucha",
+"Pops Fernandez",
+"Maricel Soriano",
+"Judy Ann Santos|Juday",
+"Vice Ganda",
+"Marian Rivera",
+"Kathryn Bernardo",
+"Piolo Pascual",
+"Fernando Poe Jr|FPJ",
+"John Lloyd Cruz",
+"Jaya"
+],
+"R": [
+"Imelda Papin",
+"Eva Eugenio",
+"Ogie Alcasid",
+"Zsa Zsa Padilla",
+"Kuh Ledesma",
+"Claire de la Fuente",
+"Angeline Quinto",
+"Jed Madela",
+"Erik Santos",
+"Christian Bautista",
+"Kyla",
+"Nina",
+"Jose Mari Chan",
+"Freddie Aguilar",
+"April Boy Regino",
+"Jolina Magdangal"
+],
+"D": [
+"Victor Wood",
+"Eddie Peregrina",
+"Didith Reyes",
+"Pilita Corrales",
+"Sylvia La Torre",
+"Ruben Tagalog",
+"Elizabeth Ramsey",
+"Gloria Romero",
+"Susan Roces",
+"Amalia Fuentes"
+],
+"K": [
+"Nida Blanca",
+"Carmen Rosales"
+]
+},
+"close": {
+"Vilma Santos|Ate Vi": "Public officials are left out of this game.",
+"Manny Pacquiao|Pacman": "Public officials are left out of this game."
+},
+"src": [
+"https://www.wikiwand.com/en/List_of_nicknames_in_Philippine_entertainment",
+"https://en.wikipedia.org/wiki/Jaya_(singer)"
+]
+}
+]

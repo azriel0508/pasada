@@ -113,7 +113,7 @@ const keyOf=n=>{const d=new Date(n*864e5);return d.getUTCFullYear()+"-"+pad(d.ge
 function dayIdx(k){return dnum(k)-dnum(PP_TEPOCH);}
 function daySet(k){const n=dayIdx(k),L=PP_TDAYS.length;const q=PP_TDAYS[((n%L)+L)%L].map(i=>PP_TRIVIA[i]);
   return [...q.filter(x=>x[0]===1),...q.filter(x=>x[0]===2),...q.filter(x=>x[0]===3)];}
-const LV=["","Easy","Medium","Hard"],TOP={food:"Food",geo:"Places",history:"History",culture:"Culture",pop:"Pop culture",life:"Everyday life",mix:"Pinoy life"};
+const LV=["","Easy","Medium","Hard"],TOP={food:"Food",geo:"Places",history:"History",culture:"Culture",pop:"Pop culture",life:"Everyday life",mix:"Pinoy life",sports:"Sports",music:"Music",tv:"TV",film:"Film",nature:"Nature",language:"Language",faith:"Faith and fiestas",science:"Science",brands:"Brands",world:"Pinoy abroad"};
 const fmt=k=>{const [y,m,d]=k.split("-").map(Number);return new Date(Date.UTC(y,m-1,d)).toLocaleDateString("en-PH",{month:"short",day:"numeric",timeZone:"UTC"});};
 const nice=t=>curly(esc(t)).replace(/&quot;([^&]*)&quot;/g,"“$1”");
 const SFX=true; /* 2026-12-11: Tindahan (B) is the live set; the lab can still switch A/B/C */
