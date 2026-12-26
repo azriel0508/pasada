@@ -5,7 +5,7 @@ rarity tiers, selection and arrangement of answer lists, and site text, is the
 original work of the copyright holder.
 
 No licence is granted. You may view this repository and play the game at
-https://pasada.z28.web.core.windows.net/, and you may share links to it and
+https://playpasada.com/, and you may share links to it and
 screenshots of your own results. You may NOT copy, modify, re-host, republish,
 rebrand, distribute or sell any part of Pasada, in whole or in part, without
 prior written permission from the copyright holder.
@@ -16,7 +16,7 @@ under GitHub's Terms of Service; it does not grant any other rights.
 Third-party material is not covered by this notice and keeps its own licence:
 
 - Fonts in fonts/ (Bungee, Archivo, IM Fell English, IM Fell English SC,
-  Noto Sans Tagalog: SIL Open Font License 1.1; Yellowtail: Apache License 2.0).
+  Noto Sans Tagalog, Patrick Hand: SIL Open Font License 1.1; Yellowtail: Apache License 2.0).
   See fonts/LICENSES.txt.
 - PeerJS (MIT) and three.js (MIT), loaded from the jsDelivr CDN, are not
   stored in this repository.

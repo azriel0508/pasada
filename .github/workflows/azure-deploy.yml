@@ -1,5 +1,7 @@
 name: Deploy to Azure
 # Copies the site to the Azure Storage static website ($web container) on every push to main.
+# FORWARD "yes": the Azure address only sends visitors to https://playpasada.com/ (tools/azure_forward.py).
+# FORWARD "no": it serves a full copy of the site.
 # Site: https://pasada.z28.web.core.windows.net/ (storage account "pasada", resource group pasiklabs).
 # Needs the repo secret AZURE_STORAGE_SAS_TOKEN: an account SAS for Blob
 # (service, container, object; read, write, delete, list, add, create).
@@ -18,23 +20,33 @@ jobs:
     runs-on: ubuntu-latest
     env:
       ACCOUNT: pasada
-      SAS: ${{ secrets.AZURE_STORAGE_SAS_TOKEN }}
+      FORWARD: "yes"
     steps:
       - name: Check the deploy secrets are set
         id: gate
+        env:
+          SAS: ${{ secrets.AZURE_STORAGE_SAS_TOKEN }} # only the steps that need the token can see it
         run: |
           if [ -z "$SAS" ]; then echo "AZURE_STORAGE_SAS_TOKEN not set, skipping"; echo "go=no" >> "$GITHUB_OUTPUT"; else echo "go=yes" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/checkout@v4
         if: steps.gate.outputs.go == 'yes'
+        with:
+          persist-credentials: false
       - name: Security check before deploying
         if: steps.gate.outputs.go == 'yes'
         run: python3 tools/harden.py --check index.html
       - name: Upload the site
         if: steps.gate.outputs.go == 'yes'
+        env:
+          SAS: ${{ secrets.AZURE_STORAGE_SAS_TOKEN }}
         run: |
           set -e
           mkdir -p /tmp/site
-          rsync -a --exclude .git --exclude .github --exclude tools --exclude README.md ./ /tmp/site/
+          if [ "$FORWARD" = "yes" ]; then
+            python3 tools/azure_forward.py /tmp/site
+          else
+            rsync -a --exclude .git --exclude .github --exclude tools --exclude README.md --exclude CNAME --exclude .gitignore --exclude catdata --exclude _config.yml ./ /tmp/site/
+          fi
           up() { az storage blob upload-batch --only-show-errors --overwrite \
                    --account-name "$ACCOUNT" --sas-token "${SAS#\?}" -d '$web' -s /tmp/site "$@"; }
           # Assets: cached for 5 minutes (the service worker refreshes them in the background).
@@ -43,5 +55,6 @@ jobs:
           up --pattern "*.html" --content-cache-control "no-cache"
           up --pattern "sw.js" --content-cache-control "no-cache"
           # File types the uploader may not know.
+          if [ "$FORWARD" = "yes" ]; then exit 0; fi
           up --pattern "*.webmanifest" --content-type "application/manifest+json" --content-cache-control "public, max-age=300"
           up --pattern "*.woff2" --content-type "font/woff2" --content-cache-control "public, max-age=86400"

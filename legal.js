@@ -2,7 +2,7 @@
    Kept in its own file so the game build does not need to change for legal text. */
 (function () {
   "use strict";
-  var URL_LEGAL = "legal.html";
+  var URL_LEGAL = "legal.html", URL_GUIDE = "how-to-play/";
   var YEAR = "2026", OWNER = "PasikLabs";
 
   function css() {
@@ -26,7 +26,7 @@
     if (document.querySelector(".lgfoot")) return;
     var f = document.createElement("footer");
     f.className = "lgfoot";
-    f.innerHTML = '<div>&copy; ' + YEAR + ' ' + OWNER + ' &middot; <a href="' + URL_LEGAL + '#about">About</a> &middot; <a href="' + URL_LEGAL + '#privacy">Privacy</a> &middot; <a href="' + URL_LEGAL + '#terms">Terms</a> &middot; <a href="' + URL_LEGAL + '#credits">Credits</a></div>';
+    f.innerHTML = '<div>&copy; ' + YEAR + ' ' + OWNER + ' &middot; <a href="' + URL_GUIDE + '">How to play</a> &middot; <a href="' + URL_LEGAL + '#about">About</a> &middot; <a href="' + URL_LEGAL + '#privacy">Privacy</a> &middot; <a href="' + URL_LEGAL + '#terms">Terms</a> &middot; <a href="' + URL_LEGAL + '#credits">Credits</a></div>';
     var main = document.getElementById("app");
     if (main && main.parentNode) main.parentNode.insertBefore(f, main.nextSibling);
     else document.body.appendChild(f);
@@ -47,6 +47,14 @@
         t.addEventListener("click", function (e) { e.stopPropagation(); location.href = URL_LEGAL; });
         line.appendChild(document.createTextNode(" \u00b7 "));
         line.appendChild(t);
+        /* a real SVG link, so search engines can follow it too */
+        var ga = document.createElementNS(line.namespaceURI, "a");
+        ga.setAttribute("href", URL_GUIDE);
+        ga.setAttribute("class", "hw-legal hw-guide");
+        ga.textContent = "How to play";
+        ga.addEventListener("click", function (e) { e.stopPropagation(); });
+        line.appendChild(document.createTextNode(" \u00b7 "));
+        line.appendChild(ga);
         return;
       }
       var a = document.createElement("a");
@@ -57,6 +65,12 @@
       a.addEventListener("click", function (e) { e.stopPropagation(); });
       line.appendChild(document.createTextNode(" · "));
       line.appendChild(a);
+      var g = a.cloneNode(false);
+      g.href = URL_GUIDE;
+      g.textContent = "How to play";
+      g.addEventListener("click", function (e) { e.stopPropagation(); });
+      line.appendChild(document.createTextNode(" · "));
+      line.appendChild(g);
     });
   }
 

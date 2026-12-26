@@ -50,7 +50,7 @@ function jarSVG(active,w){
   return `<svg class="jar" aria-hidden="true" width="${w}" height="${Math.round(w*1.4)}" viewBox="0 0 100 140"><rect x="26" y="8" width="48" height="13" rx="3" fill="${active?"#C8281F":"#9B8F7E"}" stroke="#2A2118" stroke-width="1.5"/><path d="M18 22h64l4 8v100a8 8 0 0 1-8 8H22a8 8 0 0 1-8-8V30z" fill="#EAF2F0" stroke="#2A2118" stroke-width="1.5"/>${c}<path d="M22 36v80" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".7"/></svg>`;
 }
 function hub(){
-  clearT();document.title="Para Po! · Pasada minigames";
+  clearT();document.title="Para Po! Filipino minigames and daily trivia | Pasada";
   const t=S.trivia||{},td=t[today];
   main.innerHTML=`<div class="jstore"><div class="jhead"><div><h1 class="jt">PARA PO!</h1><div class="js">SARI-SARI STOP · PICK A JAR</div></div><div class="jnote">Bawal ang utang ngayon. Trivia lang muna.</div></div>
 <div class="jshelf">
@@ -100,7 +100,7 @@ ${st.done?`<div class="reveal">${won?`<div class="kick" style="color:var(--green
       if(m.every(x=>x===3)){st.done=true;st.won=true;}else if(st.g.length>=6){st.done=true;st.won=false;}
       if(st.done)played();if(!practice)save();draw();});
     on("again",()=>pantig(true));
-    on("share",()=>{const t=`Pantig ${today} ${st.won?st.g.length:"X"}/6\n`+st.g.map(g=>score(g).map(x=>x===3?"●":x===2?"◐":"○").join("")).join("\n")+"\npasada.z28.web.core.windows.net/parapo.html";
+    on("share",()=>{const t=`Pantig ${today} ${st.won?st.g.length:"X"}/6\n`+st.g.map(g=>score(g).map(x=>x===3?"●":x===2?"◐":"○").join("")).join("\n")+"\nplaypasada.com/parapo.html";
       (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{$("#msg").textContent="Copied. Paste it in your group chat!";},()=>{$("#msg").textContent=t;});});
   }
   draw();
@@ -111,7 +111,8 @@ const LAB=window.PP_LAB===true;
 let labOff=0;
 const keyOf=n=>{const d=new Date(n*864e5);return d.getUTCFullYear()+"-"+pad(d.getUTCMonth()+1)+"-"+pad(d.getUTCDate());};
 function dayIdx(k){return dnum(k)-dnum(PP_TEPOCH);}
-function daySet(k){const n=dayIdx(k),L=PP_TDAYS.length;const q=PP_TDAYS[((n%L)+L)%L].map(i=>PP_TRIVIA[i]);
+function dayIds(k){const n=dayIdx(k),L=PP_TDAYS.length;return PP_TDAYS[((n%L)+L)%L];}
+function daySet(k,ids){const q=(ids||dayIds(k)).map(i=>PP_TRIVIA[i]);
   return [...q.filter(x=>x[0]===1),...q.filter(x=>x[0]===2),...q.filter(x=>x[0]===3)];}
 const LV=["","Easy","Medium","Hard"],TOP={food:"Food",geo:"Places",history:"History",culture:"Culture",pop:"Pop culture",life:"Everyday life",mix:"Pinoy life",sports:"Sports",music:"Music",tv:"TV",film:"Film",nature:"Nature",language:"Language",faith:"Faith and fiestas",science:"Science",brands:"Brands",world:"Pinoy abroad"};
 const fmt=k=>{const [y,m,d]=k.split("-").map(Number);return new Date(Date.UTC(y,m-1,d)).toLocaleDateString("en-PH",{month:"short",day:"numeric",timeZone:"UTC"});};
@@ -188,16 +189,16 @@ function tanong(k){
   function end(){
     clearT();S.trivia=S.trivia||{};
     const L=qs.map((_,n)=>log[n]||{ok:false,pick:null});
-    if(!S.trivia[k]||LAB){S.trivia[k]={right,log:L};if(k===today)played();if(right>(S.best.trivia||0))S.best.trivia=right;}
+    if(!S.trivia[k]||LAB){S.trivia[k]={right,log:L,q:dayIds(k)};if(k===today)played();if(right>(S.best.trivia||0))S.best.trivia=right;}
     save();snd(right===7?"top":right>=4?"mid":"low");review(k);
   }
   ask();
 }
 function review(k){
-  clearT();const r=S.trivia[k],qs=daySet(k);
+  clearT();const r=S.trivia[k],qs=daySet(k,r.q||PP_TOLD[k]);
   const sq={1:["🟨","⬜"],2:["🟦","⬜"],3:["🟥","⬜"]};
   const grid=qs.map((q,j)=>sq[q[0]][r.log[j]&&r.log[j].ok?0:1]);
-  const share=`Filipino Trivia · ${fmt(k)}\n${grid.slice(0,3).join("")} ${grid.slice(3,6).join("")} ${grid[6]}  ${r.right}/7\npasada.z28.web.core.windows.net/parapo.html#tanong`;
+  const share=`Filipino Trivia · ${fmt(k)}\n${grid.slice(0,3).join("")} ${grid.slice(3,6).join("")} ${grid[6]}  ${r.right}/7\nplaypasada.com/parapo.html#tanong`;
   const cds=qs.map((x,n)=>`<span class="cd t${x[0]} ${r.log[n]&&r.log[n].ok?"ok":"no"}"></span>`).join("");
   main.innerHTML=`<div class="awn" aria-hidden="true"></div><div class="tv">
 <div class="tvbar"><button type="button" class="lnk" data-home>← Store</button><span class="tvtitle">FILIPINO TRIVIA</span><span style="font-size:14px;font-weight:700">${esc(fmt(k))}</span></div>

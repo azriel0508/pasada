@@ -1,0 +1,33 @@
+name: Tell search engines about page changes
+# IndexNow (indexnow.org) is a free way to tell Bing and other search engines that pages changed.
+# Google does not use it. The key is public by design: it only proves we control the site (1488d3e3cb12e297f9e7a27418e60905.txt).
+on:
+  push:
+    branches: [main]
+    paths: ["**.html", "sitemap.xml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Send the sitemap's pages to IndexNow
+        env:
+          INDEXNOW_KEY: 1488d3e3cb12e297f9e7a27418e60905
+        run: |
+          sleep 150 # let GitHub Pages finish publishing
+          python3 - <<'PY'
+          import json, os, re, urllib.request
+          key = os.environ["INDEXNOW_KEY"]
+          host = open("CNAME").read().strip()
+          urls = re.findall(r"<loc>(.*?)</loc>", open("sitemap.xml").read())
+          body = {"host": host, "key": key, "keyLocation": f"https://{host}/{key}.txt", "urlList": urls}
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", json.dumps(body).encode(),
+                                       {"Content-Type": "application/json; charset=utf-8"})
+          with urllib.request.urlopen(req, timeout=30) as r:
+              print("IndexNow answered", r.status, "for", len(urls), "pages")
+          PY
