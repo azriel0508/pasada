@@ -1,0 +1,444 @@
+[
+{
+"id": "pinoy_youtuber_vlogger",
+"diff": 1,
+"g": "internet",
+"cat": "Pinoy YouTubers",
+"q": "Name a Filipino YouTuber or vlogger",
+"hint": "A Filipino creator or channel known for YouTube videos or vlogs.",
+"strip": [],
+"tiers": {
+"P": [
+"Cong TV|Cong|Lincoln Velasquez",
+"Ivana Alawi|Ivana",
+"Zeinab Harake|Zeinab",
+"Viy Cortez|Viy",
+"Niana Guerrero|Niana",
+"Alex Gonzaga|Alex G",
+"Mimiyuuuh|Mimiyuh|Mimiyuuh"
+],
+"S": [
+"Junnie Boy|Junnie",
+"Donnalyn Bartolome|Donnalyn",
+"Toni Gonzaga|Toni Gonzaga Studio",
+"Ranz Kyle|Ranz",
+"Jelai Andres|Jelai",
+"Boss Keng",
+"Lloyd Cadena|Kween LC",
+"Wil Dasovich",
+"Ninong Ry",
+"Jamill|JaMill",
+"Kimpoy Feliciano|Kimpoy"
+],
+"R": [
+"Janina Vela",
+"Raiza Contawi",
+"Hungry Syrian Wanderer|The Hungry Syrian Wanderer|Basel Manadil",
+"Geo Ong",
+"Erwan Heussaff|FEATR",
+"Panlasang Pinoy|Vanjo Merano",
+"Neneng Lamig|Pat Velasquez",
+"Michelle Dy",
+"Anne Clutz",
+"Sassa Gurl",
+"Bretman Rock",
+"Judy Ann's Kitchen|Judy Ann Santos",
+"Vice Ganda"
+],
+"D": [
+"Dudut Lang|Dudut",
+"Burong|Aaron Macacua",
+"Yow Andrada|Yow|Yoh|Yoh Andrada",
+"Vien Iligan|Vien",
+"Team Lyqa|Lyqa Maravilla",
+"Krypto Trekker",
+"Jc Fabuleux|JC Fabian",
+"Haley Dasovich",
+"Say Tioco",
+"Kaycee and Rachel|Kaycee & Rachel"
+],
+"K": [
+"Junell Dominic",
+"DaTwo|Marvin Velasquez",
+"Mentos|Michael Magnata",
+"RogerRaker|Roger Raker|Pau Sepagan",
+"Karen Davila"
+]
+},
+"close": {},
+"src": [
+"https://www.rappler.com/technology/internet-culture/biggest-filipino-youtubers-most-subscribers",
+"https://www.spiralytics.com/blog/vloggers-in-the-philippines/",
+"https://thesmartlocal.ph/filipino-youtubers/",
+"https://en.wikipedia.org/wiki/Team_Payaman"
+]
+},
+{
+"id": "pinoy_tiktok_creator",
+"diff": 2,
+"g": "internet",
+"cat": "Pinoy TikTok Creators",
+"q": "Name a Filipino TikTok creator",
+"hint": "A Filipino (or Filipino-born) creator known for TikTok videos; real name or handle.",
+"strip": [],
+"tiers": {
+"P": [
+"Sassa Gurl|Sassa",
+"Niana Guerrero|Niana",
+"Esnyr|Esnyr Ranollo",
+"Bretman Rock|Bretman",
+"Bella Poarch"
+],
+"S": [
+"Queenay Mercado|Queenay",
+"Davao Conyo|DavaoConyo",
+"Mimiyuuuh|Mimiyuh",
+"Zeinab Harake|Zeinab",
+"AC Bonifacio",
+"AC Soriano",
+"Abi Marquez|Lumpia Queen",
+"Donnalyn Bartolome|Donnalyn",
+"Andrea Brillantes"
+],
+"R": [
+"Kween Yasmin|Yasmin Asistido",
+"Jai Asuncion",
+"Brent Manalo|isaiditsbrent",
+"Ser Geybin|Geybin Capinpin",
+"Spencer Serafica",
+"Pau Pelaez",
+"Ayn Bernos",
+"Arshie Larga",
+"Christopher Diwata|Cristopher Diwata",
+"Grace Tanfelix",
+"Mika Salamanca",
+"Kimpoy Feliciano|Kimpoy"
+],
+"D": [
+"Jefferson Vergara|jepjep",
+"JaxIsBoring|Jax|Jaxpena",
+"Jejemonvines|Jejemon Vines",
+"Shan Vesagas|svesagas",
+"Charlize Ruth",
+"Weindeer|Angela Aberdeen",
+"Dani Barretto",
+"Lyqa Maravilla|Team Lyqa"
+],
+"K": [
+"Simxmargo|Seamoan",
+"Foodie Fred|foodiefred",
+"philiptanasas|Philip Tanasas"
+]
+},
+"close": {},
+"src": [
+"https://whatalife.ph/top-30-tiktok-influencers-in-the-philippines/",
+"https://interaksyon.philstar.com/trends-spotlights/2026/10/12/320401/tiktok-awards-2026-filipino-nominees-how-vote-favorites/",
+"https://en.wikipedia.org/wiki/Sassa_Gurl"
+]
+},
+{
+"id": "pinoy_viral_catchphrase",
+"diff": 1,
+"g": "internet",
+"cat": "Pinoy Catchphrases",
+"q": "Name a famous Filipino catchphrase or viral line",
+"hint": "A phrase or line Filipinos quote from the internet, TV or movies; no political lines.",
+"strip": [],
+"tiers": {
+"P": [
+"Sana all|Sanaol|Sana ol",
+"Edi wow|E di wow",
+"Charot|Char|Charing|Charot lang",
+"Walang forever",
+"Ikaw na|Ikaw na talaga",
+"Walang himala"
+],
+"S": [
+"Push mo yan|Push mo yan te",
+"What haffen Vella|What happen Vella|What haffen Vela|What happened Vela",
+"I love chicken nuggets|Chicken nuggets",
+"My brother is not a pig|My brodir is not a pig",
+"Don't me",
+"Second rate trying hard copycat|You're nothing but a second rate trying hard copycat|Copycat",
+"Anyare|Anyari",
+"Hugot pa more|More pa",
+"Awit",
+"Bawal judgmental",
+"Pak ganern|Ganern|Pak"
+],
+"R": [
+"Papunta pa lang tayo sa exciting part|Exciting part",
+"Ang sakit mo sa bangs|Sakit sa bangs",
+"Ikaw na ang maganda",
+"Huwag ako|Wag ako",
+"Di ako na-inform|Hindi ako na inform",
+"Ay wow|Wow ha",
+"OK na to|Okay na to",
+"Forda ferson|Forda",
+"Amaccana accla|Amaccana",
+"Eme|Eme lang|Eme eme",
+"Nakakaloka|Kaloka",
+"Korek|Korek ka diyan",
+"Ang tanong",
+"Havey o waley|Havey|Waley"
+],
+"D": [
+"Magandang gabi bayan",
+"Hindi namin kayo tatantanan|Di namin kayo tatantanan",
+"Hep hep hooray|Hep hep",
+"Pasok mga suki|Mga suki",
+"Walang tulugan",
+"Excuse me po",
+"Hoy gising",
+"Ang init init|Ang init",
+"Wag kang ano"
+],
+"K": [
+"Ang taray|Taray",
+"May ganon|May ganun",
+"Bongga ka day|Bongga"
+]
+},
+"close": {},
+"src": [
+"https://interaksyon.philstar.com/trends-spotlights/2022/12/30/238592/rundown-buzzwords-catchphrases-in-philippines-that-defined-2022/",
+"https://www.gmanetwork.com/news/lifestyle/content/970321/from-what-haffen-vela-to-nepo-babies-here-are-viral-moments-that-caught-our-attention-in-2025/story"
+]
+},
+{
+"id": "opm_hit_song_2020s",
+"diff": 1,
+"g": "music",
+"cat": "OPM Hits of the 2020s",
+"q": "Name an OPM song that became a hit in the 2020s",
+"hint": "A Filipino song that was a big hit from 2020 to 2026; type the song title only.",
+"strip": [],
+"tiers": {
+"P": [
+"Pantropiko",
+"Salamin Salamin|Salamin",
+"Multo",
+"Pasilyo",
+"Gento",
+"Palagi",
+"Raining in Manila",
+"Uhaw|Uhaw Tayong Lahat",
+"Dilaw"
+],
+"S": [
+"Binibini",
+"Sining",
+"Karera",
+"Cherry on Top",
+"Mapa",
+"Paraluman",
+"Mahika",
+"Ere",
+"Selos",
+"Paubaya",
+"Pagsamo",
+"Marikit",
+"Museo",
+"Misteryoso"
+],
+"R": [
+"Kalapastangan",
+"Babaero",
+"Tingin",
+"Marilag",
+"Saan",
+"Isa Lang",
+"Bazinga",
+"Kumpas",
+"Lifetime",
+"Miss Miss",
+"Dungka",
+"Blink Twice",
+"Lagi",
+"Ikaw Lang",
+"Kabisado",
+"Pano"
+],
+"D": [
+"Alam Mo Ba Girl",
+"Oksihina",
+"Musika",
+"Estranghero",
+"Nangangamba",
+"Huwag Muna Tayong Umuwi",
+"Shagidi",
+"RomCom",
+"Tahanan"
+],
+"K": []
+},
+"close": {},
+"src": [
+"https://en.wikipedia.org/wiki/Multo_(song)",
+"https://x.com/allchartsPH/status/2128128053117424127",
+"https://www.sunstar.com.ph/davao/tatak-noypi-10-opm-songs-that-defined-2024"
+]
+},
+{
+"id": "pinoy_web_series",
+"diff": 3,
+"g": "internet",
+"cat": "Pinoy Web Series",
+"q": "Name a Filipino web series",
+"hint": "A Philippine series made for YouTube or online release, including BL series.",
+"strip": [],
+"tiers": {
+"P": [
+"Gameboys",
+"Hello Stranger",
+"Gaya sa Pelikula"
+],
+"S": [
+"Oh Mando",
+"Ben x Jim|Ben and Jim",
+"Boys Lockdown|Boys' Lockdown",
+"My Day|My Day the Series",
+"Sakristan",
+"Quaranthings",
+"In Between",
+"Like in the Movies",
+"Ang Babae sa Likod ng Face Mask"
+],
+"R": [
+"Simula sa Gitna",
+"My Extraordinary",
+"Unexpected",
+"Meet Me Outside",
+"Happenstance",
+"Stuck On You",
+"Boyband Love",
+"Better Days",
+"Kumusta Bro",
+"Win Jaime's Heart",
+"My Toxic Lover",
+"Why Love Why",
+"Oh My Sexual",
+"Hook Up|Hook Up A Homemade Series"
+],
+"D": [
+"Truly Very Yours",
+"Even After",
+"Safe Haven",
+"Swap Test",
+"Strange Heart",
+"Art of Love",
+"Influencers",
+"Unguarded",
+"Got'chu Fam|Gotchu Fam",
+"Kamisetang Papel",
+"One Day Pag-ibig",
+"My Chinito Prince",
+"Jojowain o Totropahin"
+],
+"K": [
+"Padayon",
+"DanDanSoy",
+"Unchanged Melody",
+"In This Kaleidoscope World",
+"Love Beneath the Stars",
+"Saan Sana Tayo sa Himig ng Musika",
+"Paano Kaya Kung Tayo",
+"How I Let You Go",
+"Worth the Wait",
+"Lakan",
+"Serpiente",
+"Herma",
+"BOSO|BO:SO"
+]
+},
+"close": {},
+"src": [
+"https://mydramalist.com/list/1xrP8Gd3",
+"https://en.wikipedia.org/wiki/Gaya_sa_Pelikula",
+"https://en.wikipedia.org/wiki/Simula_sa_Gitna",
+"https://www.bworldonline.com/arts-and-leisure/2022/06/07/453010/puregold-channel-premieres-ang-babae-sa-likod-ng-face-mask/"
+]
+},
+{
+"id": "pinoy_online_selling_term",
+"diff": 2,
+"g": "internet",
+"cat": "Online Selling Lingo",
+"q": "Name a term Pinoy online sellers or buyers use",
+"hint": "Words and abbreviations used in Filipino online selling, live selling and shopping.",
+"strip": [],
+"tiers": {
+"P": [
+"Mine",
+"COD|Cash on delivery",
+"PM|PM is the key|PM is key|Private message",
+"HM|How much|Magkano",
+"Budol|Nabudol",
+"Sold",
+"Check out|Checkout|CO"
+],
+"S": [
+"Steal",
+"Add to cart",
+"Shipping fee|SF",
+"Meet up|MU",
+"LP|Last price|Lowest price",
+"Nego|Negotiable|NP",
+"Sis|Sizt|Siszt",
+"Up|UP po",
+"Legit|Legit check|Legit seller",
+"Bogus buyer|Bogus",
+"Parcel",
+"Voucher"
+],
+"R": [
+"Grab",
+"LF|Looking for",
+"Pre-order|PO",
+"On hand|Onhand|OH",
+"RFS|Reason for selling",
+"Preloved|Pre-loved",
+"Suki",
+"Joy reserver|Joy reserve",
+"Miner",
+"Reserved|Reserve",
+"DP|Down payment",
+"Free shipping|Free ship",
+"Scammer|Scam"
+],
+"D": [
+"MOP|Mode of payment",
+"MOD|Mode of delivery",
+"Fast fingers|FF",
+"CF|Confirm",
+"BNew|Brand new",
+"SRP",
+"Firm",
+"OOS|Out of stock",
+"Proof of payment|POP",
+"Yellow basket",
+"FS|For sale",
+"Paid"
+],
+"K": [
+"BNIB|Brand new in box",
+"BNWT|Brand new with tags",
+"NBU|Never been used",
+"DOP|Date of purchase",
+"HTF|Hard to find",
+"ISO|In search of",
+"WW|When worn",
+"PAYO|Pay all your own",
+"FT|For trade",
+"BNS|Brand new sealed",
+"OTW|On the way"
+]
+},
+"close": {},
+"src": [
+"https://www.paymongo.com/blog/online-selling-terms-philippines",
+"https://mb.com.ph/2025/10/24/type-fast-or-go-home-from-suki-to-mine-sis"
+]
+}
+]

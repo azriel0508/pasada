@@ -1,0 +1,810 @@
+[
+{
+"id": "songs_sb19",
+"diff": 1,
+"g": "music",
+"cat": "SB19 songs",
+"q": "Name a song by SB19",
+"hint": "Any song SB19 has released, including singles, album tracks and promo songs.",
+"strip": [],
+"tiers": {
+"P": [
+"Gento",
+"Mapa",
+"Bazinga",
+"Dam",
+"What?|What",
+"Alab|Burning|Alab Burning"
+],
+"S": [
+"MANA",
+"SLMT",
+"Hanggang sa Huli",
+"Go Up",
+"Tilaluha",
+"Ikako",
+"Moonlight",
+"Dungka!|Dungka",
+"Crimzone",
+"I Want You",
+"Ilaw"
+],
+"R": [
+"Freedom",
+"Liham",
+"Nyebe",
+"WYAT|Where You At",
+"Ligaya",
+"Time",
+"8TonBall|8 Ton Ball",
+"Quit",
+"Shooting for the Stars",
+"Umaaligid",
+"Visa",
+"Kalakal",
+"Ready",
+"Love Goes",
+"Wag Mong Ikunot ang Iyong Noo|Wag Mong Ikunot"
+],
+"D": [
+"Emoji",
+"Toyfriend",
+"Wakas",
+"Everblack",
+"Memories",
+"The One",
+"Kapangyarihan",
+"Win Your Heart",
+"No Stopping You",
+"Kabataang Pinoy",
+"Tahanan",
+"Love Yours"
+],
+"K": [
+"Ace Your World",
+"Live It Up",
+"Ready Set G|Ready Set Go",
+"Reset",
+"Team Tayo",
+"Tara Summer Na",
+"Burn the Flame",
+"Firestarter",
+"In the Zone",
+"Mga Kababayan",
+"Together in Motion",
+"Make Your Green Mark",
+"Golden Hour"
+]
+},
+"close": {},
+"src": [
+"https://en.wikipedia.org/wiki/List_of_songs_recorded_by_SB19"
+]
+},
+{
+"id": "songs_bini",
+"diff": 1,
+"g": "music",
+"cat": "BINI songs",
+"q": "Name a song by BINI",
+"hint": "Any song BINI has released, including collabs, promo songs and album tracks.",
+"strip": [],
+"tiers": {
+"P": [
+"Pantropiko",
+"Salamin Salamin|Salamin",
+"Karera",
+"Cherry on Top",
+"Lagi",
+"Born to Win"
+],
+"S": [
+"Blooming",
+"Pit a Pat|Pitapat",
+"Na Na Na",
+"Huwag Muna Tayong Umuwi|Huwag Muna",
+"Kapit Lang",
+"Da Coconut Nut|Coconut Nut",
+"Blink Twice",
+"Shagidi",
+"Golden Arrow"
+],
+"R": [
+"Love Yourself",
+"Paruparo|Paro Paro",
+"First Luv|First Love",
+"Sweet Tooth",
+"Blush",
+"Unang Kilig",
+"Dahil Sa'yo",
+"Oxygen"
+],
+"D": [
+"Honey Honey",
+"A Parallel World|Parallel World",
+"Super Crush",
+"Bata Kaya Mo",
+"Kabataang Pinoy",
+"B HU U R|Be Who You Are"
+],
+"K": [
+"Made for All",
+"Icon",
+"Top",
+"Up!|Up",
+"Gandang Vitakeratin|Vitakeratin",
+"Hairkada Ilugay Mo|Hairkada",
+"Laging Fudgee Fudgee Lagi|Fudgee",
+"Joy to the World"
+]
+},
+"close": {},
+"src": [
+"https://en.wikipedia.org/wiki/Bini_discography"
+]
+},
+{
+"id": "songs_ben_and_ben",
+"diff": 1,
+"g": "music",
+"cat": "Ben&Ben songs",
+"q": "Name a song by Ben&Ben",
+"hint": "Any song recorded by the Filipino band Ben&Ben, including collabs.",
+"strip": [],
+"tiers": {
+"P": [
+"Kathang Isip",
+"Pagtingin",
+"Araw-Araw",
+"Maybe the Night",
+"Leaves",
+"Sa Susunod na Habang Buhay|Sa Susunod Na Habambuhay"
+],
+"S": [
+"Ride Home",
+"Lifetime",
+"Di Ka Sayang",
+"Hummingbird",
+"Susi",
+"Sunrise",
+"Kasayaw",
+"Paalam",
+"Upuan",
+"Elyu"
+],
+"R": [
+"Doors",
+"Fall",
+"Balik-Balikan",
+"Branches",
+"Lunod",
+"Magpahinga",
+"Masyado Pang Maaga",
+"Dati",
+"War",
+"Mitsa|Salamat|Mitsa Salamat",
+"Langyang Pag-ibig",
+"Nakikinig Ka Ba sa Akin|Nakikinig Ka Ba",
+"The Ones We Once Loved",
+"Make It with You",
+"Kuwaderno",
+"Ilang Tulog Na Lang"
+],
+"D": [
+"Bibingka",
+"Dahilan",
+"Kadena",
+"Tinatangi",
+"Strange",
+"Ours",
+"Sabel",
+"Sugat",
+"Pasalubong",
+"Swimming Pool",
+"Kayumanggi",
+"Limasawa Street",
+"Lucena",
+"Sampaguita",
+"Talaarawan",
+"Di Na Muli"
+],
+"K": [
+"Autumn",
+"Baka Sakali",
+"Beautiful Girl",
+"Cheap Love",
+"Could Be Something",
+"Courage",
+"Dear",
+"Godsent",
+"Inevitable",
+"Kapangyarihan",
+"Mag-Ingat",
+"Mapa",
+"Roots",
+"The Way You Look at Me"
+]
+},
+"close": {},
+"src": [
+"https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Ben%26Ben"
+]
+},
+{
+"id": "songs_parokya_ni_edgar",
+"diff": 1,
+"g": "music",
+"cat": "Parokya ni Edgar songs",
+"q": "Name a song by Parokya ni Edgar",
+"hint": "Singles and other songs recorded by the band, including covers and parodies.",
+"strip": [],
+"tiers": {
+"P": [
+"Harana",
+"Gitara",
+"Your Song|My One and Only You|Your Song My One and Only You",
+"Inuman Na",
+"Halaga",
+"Mr. Suave",
+"Buloy",
+"Pangarap Lang Kita"
+],
+"S": [
+"Bagsakan",
+"Mang Jose",
+"This Guy's in Love with You Pare|This Guys in Love with You|This Guy Is In Love With You Pare",
+"Silvertoes",
+"Para Sa 'Yo",
+"Picha Pie",
+"The Yes Yes Show|Yes Yes Show",
+"Chikinini",
+"Sorry Na",
+"Swimming Beach",
+"Lutong Bahay|Cooking ng Ina Mo"
+],
+"R": [
+"Maniwala Ka Sana",
+"Wag Mo Na Sana",
+"Alumni Homecoming",
+"Papa Cologne",
+"The Ordertaker|Order Taker",
+"First Day Funk",
+"Pakiusap Lang|Lasingin Nyo Ako|Pakiusap Lang Lasingin Nyo Ako",
+"Akala",
+"One Hit Combo",
+"Don't Touch My Birdie",
+"Wag Ka Na",
+"It's Masarap",
+"Borbolen",
+"Macho"
+],
+"D": [
+"Tatlong Araw",
+"Sayang",
+"Sampip",
+"Beh Buti Nga",
+"Kaleidoscope World",
+"Pumapatak ang Ulan",
+"Nescafe",
+"Lastikman|Walang Susuko",
+"Salamat Po",
+"Friendzone Mo Mukha Mo",
+"Ang Parokya",
+"Panday Kids",
+"Lagi Mong Tatandaan"
+],
+"K": [
+"Oka Tokat",
+"Madapaka",
+"American Junk",
+"Boys Do Falling Love",
+"Reunion",
+"I-Bulsarap",
+"Sing",
+"Beautiful Girl",
+"Wala Lang Yun",
+"Pati Pato",
+"Smile",
+"Rosas",
+"Until Now",
+"San Ka Na",
+"Hamon Ng Buhay"
+]
+},
+"close": {},
+"src": [
+"https://en.wikipedia.org/wiki/Parokya_ni_Edgar"
+]
+},
+{
+"id": "songs_moira_dela_torre",
+"diff": 1,
+"g": "music",
+"cat": "Moira Dela Torre songs",
+"q": "Name a song recorded by Moira Dela Torre",
+"hint": "Originals, soundtrack songs, duets and covers she has released.",
+"strip": [],
+"tiers": {
+"P": [
+"Tagpuan",
+"Paubaya",
+"Malaya",
+"Torete",
+"Titibo-tibo|Titibo",
+"Kumpas"
+],
+"S": [
+"Ikaw at Ako",
+"Patawad",
+"Huling Gabi",
+"Sundo",
+"Mabagal",
+"Paalam",
+"Pabilin",
+"Patawad Paalam",
+"Yakap",
+"Babalik Sa'yo"
+],
+"R": [
+"Ikaw Pa Rin",
+"Huli na Ba Ang Lahat",
+"We Could Happen",
+"You Are My Sunshine",
+"Ipanalo Natin 'To|Ipanalo Natin",
+"Hanggang sa Huli",
+"Pasalubong",
+"Before It Sinks In",
+"Kahit Maputi Na Ang Buhok Ko",
+"Eme",
+"Kailangan Kita",
+"Dito Ka Lang",
+"Love Me Instead",
+"Home"
+],
+"D": [
+"Planes",
+"Be My Fairytale",
+"Knots",
+"My Sweet Escape",
+"Tell Nobody",
+"Distance",
+"Unbreakable",
+"Iba",
+"Ikaw at Sila",
+"Hilom",
+"You'll Be Safe Here",
+"Maria Clara",
+"San Ka Na",
+"Di Panghabang-buhay|Di Panghabambuhay"
+],
+"K": [
+"May Pag-Asa",
+"Beautiful",
+"Kahit Kunwari Man Lang",
+"Pagitan",
+"Things You Said",
+"Papahiram",
+"Your Universe",
+"Aking Habang Buhay",
+"Saglit|Marco's Theme",
+"Anong Nangyari Sa Ating Dalawa",
+"It Came Upon a Midnight Clear",
+"Silent Night"
+]
+},
+"close": {},
+"src": [
+"https://en.wikipedia.org/wiki/Moira_Dela_Torre_discography"
+]
+},
+{
+"id": "songs_sponge_cola",
+"diff": 2,
+"g": "music",
+"cat": "Sponge Cola songs",
+"q": "Name a song by Sponge Cola",
+"hint": "Any song the band Sponge Cola has released or covered.",
+"strip": [],
+"tiers": {
+"P": [
+"Jeepney",
+"Bitiw",
+"Tuliro",
+"KLSP",
+"Gemini"
+],
+"S": [
+"Tuloy Pa Rin",
+"Nakapagtataka",
+"Puso",
+"Di Na Mababawi",
+"Pasubali",
+"Makapiling Ka",
+"Tambay",
+"Kay Tagal Kitang Hinintay",
+"Saan Na Nga Ba'ng Barkada",
+"Pare Ko"
+],
+"R": [
+"XGF",
+"Lunes",
+"Una",
+"Wala Kang Katulad",
+"Movie",
+"Araw Oras Tagpuan",
+"Regal",
+"Crazy for You",
+"Kailangan Kita",
+"Anting-Anting",
+"Singapore Sling|Dahil Kilala Na Kita",
+"Bahaghari"
+],
+"D": [
+"Ayt!|Ayt",
+"Stargazer",
+"She Wants You To",
+"Mahaba Pa ang Gabi",
+"Pick Your Poison",
+"Move On",
+"Segundo",
+"Iyong-Iyong-Iyo",
+"Pag-Ibig",
+"Butterflies",
+"Kunwari",
+"Manila Bay",
+"Closer You and I",
+"Walk Away"
+],
+"K": [
+"+63|Plus 63",
+"Coda",
+"Tempura",
+"Phantoms",
+"Paliyabin Na Ang Lahat",
+"Lumipas Ang Tag-Araw",
+"Siguro Nga",
+"Labis-Labis",
+"JAIRAH",
+"Alamat",
+"Kung Ako Ang Pumiling Tapusin Ito",
+"Laman Ng Panaginip",
+"Hometown",
+"Tatlong Buwan",
+"Isang Tugon",
+"Kelly",
+"Liwanag",
+"So Close",
+"Dragonfly",
+"Intercept"
+]
+},
+"close": {},
+"src": [
+"https://en.wikipedia.org/wiki/Sponge_Cola"
+]
+},
+{
+"id": "songs_december_avenue",
+"diff": 2,
+"g": "music",
+"cat": "December Avenue songs",
+"q": "Name a song by December Avenue",
+"hint": "Any song the band December Avenue has released, including collabs.",
+"strip": [],
+"tiers": {
+"P": [
+"Sa Ngalan Ng Pag-Ibig",
+"Kahit 'Di Mo Alam",
+"Huling Sandali",
+"Kung 'Di Rin Lang Ikaw",
+"Bulong"
+],
+"S": [
+"Magkunwari|Di Man Tayo|Magkunwari Di Man Tayo",
+"Dahan",
+"Sleep Tonight",
+"Kahit Sa Panaginip",
+"Sa Panaginip Mo",
+"Eroplanong Papel",
+"Muling Magbabalik",
+"Bakas Ng Talampakan",
+"Saksi Ang Langit"
+],
+"R": [
+"Ilang Beses Kita Mamahalin",
+"Wala Nang Iba",
+"Breathe Again",
+"Fallin'",
+"City Lights",
+"Dive",
+"Time To Go",
+"Sa Paghimig Mo",
+"Isang Himala"
+],
+"D": [
+"Ears and Rhymes",
+"I'll Be Watching You",
+"Back to Love",
+"Forever",
+"Kung Ako Nalang Sana",
+"Tadhana",
+"Polaris",
+"Drive",
+"Unfamiliar",
+"Ahon",
+"Paraya"
+],
+"K": [
+"Candles",
+"World On My Shoulder",
+"Moon Song",
+"I Don't Wanna Wait",
+"Summer Song",
+"In My Arms Is Where I'll Keep You|In My Arms",
+"Face of God",
+"Umaaraw Umuulan"
+]
+},
+"close": {},
+"src": [
+"https://en.wikipedia.org/wiki/December_Avenue_discography"
+]
+},
+{
+"id": "songs_gloc9",
+"diff": 2,
+"g": "music",
+"cat": "Gloc-9 songs",
+"q": "Name a song by Gloc-9",
+"hint": "Songs where Gloc-9 is the lead or a credited performer.",
+"strip": [],
+"tiers": {
+"P": [
+"Sirena",
+"Upuan",
+"Magda",
+"Simpleng Tao",
+"Hari ng Tondo"
+],
+"S": [
+"Lando",
+"Walang Natira",
+"Bagsakan",
+"Sumayaw Ka",
+"Elmer",
+"Torpedo",
+"Martilyo",
+"Hindi Mo Nadinig",
+"Bakit Hindi",
+"Liwanag"
+],
+"R": [
+"Balita",
+"Kung Tama Siya",
+"Alalay ng Hari",
+"Salarin",
+"Pison",
+"Inday",
+"Sayang",
+"Kunwari",
+"Kaibigan Ko",
+"Love Story Ko",
+"Ipagpatawad Mo",
+"Tula",
+"Halik",
+"Hinahanap ng Puso",
+"Ang Parokya",
+"Lagi",
+"Tugo-Tugo-Pak"
+],
+"D": [
+"Isang Araw",
+"Jologs",
+"Get 2 Know You",
+"Ako Si",
+"Balak ni Syke",
+"Apatnapungbara",
+"Silup",
+"Thankful",
+"One Hit Combo",
+"Bituwin",
+"Tinta",
+"Siga",
+"Takipsilim",
+"Anting-Anting",
+"Ang Probinsyano",
+"Industriya",
+"Sagwan",
+"Saranggola",
+"Halimaw"
+],
+"K": [
+"Laban Krystala",
+"Bakit",
+"Ayoko Na",
+"Masama Yan",
+"Nag-iisang Mundo",
+"Nginig",
+"B.I.",
+"Buti Na Lang",
+"Dapat Tama",
+"Katulad ng Iba",
+"Sikat na si Pepe",
+"Hindi Sapat",
+"Ipaglaban Mo",
+"Bayad Ko",
+"Bugtong",
+"Guitarero",
+"Booster C One Shot",
+"Kasalanan",
+"The Bobo Song",
+"Lapis at Papel",
+"Businessman",
+"Para Sa Bayan",
+"Basta't Kasama Ka",
+"Maleta",
+"Abakada",
+"Tamang Panahon",
+"Kahit Malayo",
+"Bente Kwatro",
+"Langit Lupa",
+"Maulit Man",
+"Bisekleta sa America",
+"Ambag",
+"Ice Tubig",
+"Pareho Tayo",
+"Usap Tayo"
+]
+},
+"close": {},
+"src": [
+"https://en.wikipedia.org/wiki/Gloc9",
+"https://en.wikipedia.org/wiki/MKNM:_Mga_Kwento_ng_Makata"
+]
+},
+{
+"id": "songs_apo_hiking_society",
+"diff": 1,
+"g": "music",
+"cat": "APO Hiking Society songs",
+"q": "Name a song by the APO Hiking Society",
+"hint": "Songs recorded by the APO trio (or its earlier lineup).",
+"strip": [],
+"tiers": {
+"P": [
+"Panalangin",
+"Ewan",
+"Pumapatak ang Ulan",
+"Batang-Bata Ka Pa",
+"Awit ng Barkada",
+"When I Met You"
+],
+"S": [
+"Nakapagtataka",
+"Blue Jeans",
+"Anna",
+"Yakap sa Dilim",
+"Mahirap Magmahal ng Syota ng Iba|Syota ng Iba",
+"Saan Na Nga Ba'ng Barkada",
+"Kaibigan",
+"Salawikain",
+"Tuyo Na'ng Damdamin"
+],
+"R": [
+"Di Na Natuto",
+"Show Me a Smile",
+"Lumang Tugtugin",
+"Kabilugan ng Buwan",
+"Paano",
+"Pag-Ibig",
+"Bawat Bata",
+"Just a Smile Away",
+"American Junk",
+"Heto Na",
+"Syotang Pa-Class"
+],
+"D": [
+"Love Is for Singing",
+"Prinsesa",
+"Softly",
+"Sa Bawat Umaga",
+"Magkikita Rin Tayo",
+"Mamahalin Kita",
+"Kumot at Unan",
+"Isang Dangkal",
+"Hanggang May Pag-Ibig",
+"Ayoko Sana",
+"Mamang Kutsero",
+"Tuloy ang Ikot ng Mundo",
+"Pagsubok",
+"Paglisan"
+],
+"K": [
+"Araw",
+"Bakit ang Babae",
+"Dito Sa Kanto",
+"Kung Gusto Mo Gusto Ko Pa",
+"Nakakagigil",
+"Sasaya Ang Pilipinas",
+"Minamahal Kong Pilipinas",
+"Suntok sa Buwan",
+"Wala Nang Hahanapin Pa",
+"Telephone Pal",
+"Lata Ang Aming Tambol"
+]
+},
+"close": {},
+"src": [
+"https://en.wikipedia.org/wiki/APO_Hiking_Society"
+]
+},
+{
+"id": "songs_kamikazee",
+"diff": 3,
+"g": "music",
+"cat": "Kamikazee songs",
+"q": "Name a song by Kamikazee",
+"hint": "Songs and covers recorded by the rock band Kamikazee.",
+"strip": [],
+"tiers": {
+"P": [
+"Narda",
+"Huling Sayaw",
+"Halik",
+"Chiksilog",
+"Martyr Nyebera|Martir Nyebera"
+],
+"S": [
+"Tagpuan",
+"Director's Cut",
+"Hanggang Tingin",
+"Ambisyoso",
+"First Day High",
+"Sobrang Init",
+"Unang Tikim",
+"Wala"
+],
+"R": [
+"Chismosa",
+"Petix",
+"Meron Akong Ano",
+"Alay",
+"Shoot Dat Bol",
+"Tamis",
+"Sana"
+],
+"D": [
+"My Tender Bear",
+"Apir Day",
+"Diskoskwela",
+"Mundo Ng Komiks",
+"Ikaw",
+"Eschoos Me|Excuse Me",
+"Lalandiin",
+"Hot Mami"
+],
+"K": [
+"K.K.K.|KKK",
+"Pepeng Maghapon",
+"MMK|M.M.K.",
+"Teyk Awts|Take Outs",
+"Me Na Me",
+"Isplakitengtenks",
+"Balutin Mo Ako",
+"TNT|T.N.T.",
+"Kislap",
+"Wo-Oh",
+"If You're Not Here",
+"Paano",
+"Teka Teka",
+"Sobrang Lungkot"
+]
+},
+"close": {},
+"src": [
+"https://en.wikipedia.org/wiki/Maharot",
+"https://en.wikipedia.org/wiki/Long_Time_Noisy",
+"https://en.wikipedia.org/wiki/Romantico_(Kamikazee_album)"
+]
+}
+]

@@ -1,0 +1,583 @@
+[
+{
+"id": "ph_miss_universe_bet",
+"diff": 2,
+"g": "showbiz",
+"cat": "PH Miss Universe Queens",
+"q": "Name a Filipina crowned as the Philippines' bet to Miss Universe",
+"hint": "Any year from 1952 to 2026, under Miss Philippines, Binibining Pilipinas or Miss Universe Philippines.",
+"strip": [],
+"tiers": {
+"P": [
+"Catriona Gray|Catriona|Cat Gray",
+"Pia Wurtzbach|Pia|Pia Alonzo Wurtzbach",
+"Gloria Diaz",
+"Michelle Dee|Michelle Marquez Dee",
+"Ahtisa Manalo|Maria Ahtisa Manalo|Ahtisa",
+"Rabiya Mateo|Rabiya",
+"Margie Moran|Maria Margarita Moran|Margie Moran Floirendo"
+],
+"S": [
+"Venus Raj|Maria Venus Raj",
+"Shamcey Supsup|Shamcey|Shamcey Supsup Lee",
+"Janine Tugonon",
+"Ariella Arida|Ara Arida",
+"Maxine Medina|Maria Mika Maxine Medina",
+"Rachel Peters|Rachel Louise Peters",
+"Gazini Ganados|Gazini",
+"Chelsea Manalo",
+"Celeste Cortesi",
+"Beatrice Gomez|Beatrice Luigi Gomez|Bea Gomez",
+"Miriam Quiambao",
+"Mary Jean Lastimosa|MJ Lastimosa"
+],
+"R": [
+"Bea Millan-Windorski|Bea Windorski",
+"Charlene Gonzales|Charlene Gonzalez|Charlene Gonzales-Muhlach",
+"Pilar Pilapil|Pilar Delilah Pilapil",
+"Abbygale Arenas|Abby Arenas",
+"Desiree Verdadero|Maria Desiree Verdadero",
+"Bianca Manalo|Pamela Bianca Manalo",
+"Maricar Balagtas",
+"Gionna Cabrera",
+"Lia Andrea Ramos|Lia Ramos",
+"Anna Theresa Licaros|Theresa Licaros",
+"Jennifer Barrientos",
+"Maria Isabel Lopez",
+"Rosario Silayan|Maria Rosario Silayan|Chat Silayan"
+],
+"D": [
+"Jewel May Lobaton|Jewel Lobaton",
+"Nina Ricci Alagao",
+"Carla Gay Balingit|Carla Balingit",
+"Karen Agustin|Karen Loren Agustin",
+"Zorayda Andam|Zorayda Ruth Andam",
+"Rose Marie Brosas|Chiqui Brosas",
+"Lalaine Bennett",
+"Teresita Sanchez",
+"Armi Crespo|Armi Barbara Crespo",
+"Joanne Santos",
+"Aileen Damiles",
+"Joyce Ann Burton"
+],
+"K": [
+"Cristina Pacheco",
+"Blesilda Ocampo|Bessie Ocampo",
+"Yvonne de los Reyes|Yvonne Berenguer de los Reyes",
+"Isabel Rodriguez",
+"Mary Ann Corrales",
+"Carmen Tuason",
+"Cristina Matias",
+"Josephine Estrada",
+"Myrna Panlilio",
+"Louise Vail",
+"Clarinda Soriano",
+"Rosario Zaragoza",
+"Simonette de los Reyes",
+"Vida Doria",
+"Guadalupe Sanchez",
+"Elizabeth de Padua",
+"Anna Lorraine Kier",
+"Jennifer Cortes",
+"Criselda Cecilio",
+"Caroline Mendoza",
+"Rosita Capuyon",
+"Violeta Naluz",
+"Geraldine Asis",
+"Perfida Limpin",
+"Sara Jane Paez",
+"Germelina Padilla",
+"Lourdes Gonzales",
+"Elizabeth Berroya",
+"Melinda Gallardo"
+]
+},
+"close": {},
+"src": [
+"https://en.wikipedia.org/wiki/List_of_Binibining_Pilipinas_titleholders",
+"https://www.philstar.com/entertainment/2010/02/12/548556/misses-rp-miss-u-pageant-1952-63",
+"https://mb.com.ph/2026/05/03/bea-millan-windorski-is-miss-universe-philippines-2026"
+]
+},
+{
+"id": "ph_intl_beauty_queen_placers",
+"diff": 2,
+"g": "showbiz",
+"cat": "Pinay Global Beauty Queens",
+"q": "Name a Filipina who won or was a runner-up at a world beauty pageant",
+"hint": "Winners and runners-up (including Miss Earth Air, Water, Fire) of international pageants; national titles alone do not count.",
+"strip": [],
+"tiers": {
+"P": [
+"Catriona Gray|Catriona",
+"Pia Wurtzbach|Pia",
+"Megan Young",
+"Gloria Diaz",
+"Margie Moran",
+"Venus Raj"
+],
+"S": [
+"Kylie Verzosa",
+"Shamcey Supsup|Shamcey",
+"Janine Tugonon",
+"Ariella Arida",
+"Melanie Marquez",
+"Ruffa Gutierrez",
+"Ahtisa Manalo|Ahtisa",
+"Gwendoline Ruais|Gwen Ruais",
+"Miriam Quiambao",
+"Lara Quigaman|Precious Lara Quigaman",
+"Emma Tiglao|Emma Mary Tiglao",
+"Katrina Llegado|Kat Llegado"
+],
+"R": [
+"Bea Rose Santiago|Bea Santiago",
+"Karen Ibasco",
+"Jamie Herrell",
+"Karla Henry",
+"Angelia Ong",
+"Mutya Datul|Mutya Johanna Datul",
+"Winwyn Marquez|Teresita Marquez|Teresita Ssen Marquez",
+"CJ Opiaza|Christine Juliane Opiaza",
+"Nicole Cordoves",
+"Samantha Bernardo",
+"Gemma Cruz|Gemma Cruz-Araneta",
+"Aurora Pijuan",
+"Karen Gallman",
+"Nicole Borromeo",
+"Pauline Amelinckx"
+],
+"D": [
+"Cindy Obeñita|Cinderella Obeñita",
+"Maureen Montagne",
+"Ann Colis",
+"Alexie Brooks",
+"Yllana Aduana|Yllana Marie Aduana",
+"Evangeline Pascual",
+"Sandra Seifert",
+"Catherine Untalan",
+"Stephany Stefanowitz",
+"Athena Imperial",
+"Roberta Tamondong",
+"Parul Shah",
+"Desiree Verdadero",
+"Rosario Silayan|Chat Silayan",
+"Dia Mate"
+],
+"K": [
+"Lalaine Bennett",
+"Rose Marie Brosas|Chiqui Brosas",
+"Evelyn Camus",
+"Yolanda Dominguez",
+"Elena Ojeda|Maria Elena Ojeda",
+"Roxanne Baeyens",
+"Sophia Senoron",
+"Leren Bautista|Leren Mae Bautista",
+"Niki Buenafe",
+"Rina Delos Santos|Rina Andrea Delos Santos",
+"Joy Barcoma",
+"Lorraine Schuck",
+"Annabelle McDonnell|Annabelle Mae McDonnell",
+"Jasmin Bungay",
+"Anna Lakrini|Annalena Lakrini",
+"Emmanuelle Camcam",
+"Cynthia Thomalla"
+]
+},
+"close": {},
+"src": [
+"https://en.wikipedia.org/wiki/List_of_Filipino_beauty_pageant_winners",
+"https://list.fandom.com/wiki/Philippines_at_major_beauty_pageants",
+"https://www.gmanetwork.com/news/lifestyle/content/970262/8-filipinos-who-brought-glory-to-the-philippines-in-2025/story",
+"https://www.philstar.com/headlines/2026/12/17/2577438/australia-miss-earth-2026-philippines-wins-water-title"
+]
+},
+{
+"id": "ph_clothing_brand",
+"diff": 1,
+"g": "brands",
+"cat": "Pinoy Clothing Brands",
+"q": "Name a Filipino clothing or apparel brand",
+"hint": "Homegrown Philippine clothing, underwear or streetwear labels; foreign brands sold locally do not count.",
+"strip": [
+"clothing",
+"apparel",
+"brand"
+],
+"tiers": {
+"P": [
+"Bench",
+"Penshoppe",
+"Folded & Hung|F&H|Folded and Hung",
+"Oxygen",
+"Kamiseta",
+"Bayo"
+],
+"S": [
+"Human|Human Nature Apparel",
+"Plains & Prints|Plains and Prints",
+"Maldita",
+"ForMe|For Me",
+"SO-EN|Soen",
+"Hanford",
+"Kultura|Kultura Filipino",
+"DBTK|Don't Blame The Kids",
+"Team Manila",
+"Crispa",
+"Gingersnaps"
+],
+"R": [
+"RRJ",
+"Regatta",
+"Lee Pipes",
+"Freego",
+"Guitar|Guitar Apparel",
+"Herbench|Her Bench",
+"Kashieca",
+"Island Souvenirs",
+"FMCC|Francis M Clothing Co|FrancisM Clothing",
+"Natasha",
+"Darlington",
+"Biofresh",
+"Bobson",
+"Blued"
+],
+"D": [
+"Loalde",
+"Onesimus",
+"Karimadon",
+"Crissa"
+],
+"K": [
+"Michel André|Michel Andre"
+]
+},
+"close": {
+"Uniqlo": "That's a Japanese brand.",
+"H&M|Zara": "Those are European brands.",
+"Levi's|Levis": "That's an American brand.",
+"Mossimo": "An American brand, only licensed here.",
+"Giordano": "That's a Hong Kong brand."
+},
+"src": [
+"https://en.wikipedia.org/wiki/Fashion_and_clothing_in_the_Philippines",
+"https://primer.com.ph/tips-guides/?p=2772"
+]
+},
+{
+"id": "ph_makeup_skincare_brand",
+"diff": 2,
+"g": "brands",
+"cat": "Pinoy Beauty Brands",
+"q": "Name a Filipino makeup or skincare brand",
+"hint": "Philippine-made or Filipino-founded cosmetics and skincare labels.",
+"strip": [
+"cosmetics",
+"beauty",
+"brand"
+],
+"tiers": {
+"P": [
+"Ever Bilena",
+"BLK|BLK Cosmetics",
+"Sunnies Face|Sunnies",
+"Vice Cosmetics|Vice",
+"Careline",
+"Happy Skin|Happy Skin Cosmetics"
+],
+"S": [
+"Colourette|Colourette Cosmetics",
+"GRWM|GRWM Cosmetics",
+"Belo|Belo Essentials",
+"Brilliant Skin|Brilliant",
+"Rosmar",
+"Issy|Issy and Co",
+"Human Nature",
+"Maxi-Peel|Maxipeel",
+"RDL",
+"Silka",
+"Likas Papaya|Likas",
+"Eskinol",
+"Kojie San|Kojie",
+"Nichido"
+],
+"R": [
+"Teviant",
+"Strokes|Strokes Beauty Lab",
+"Luxe Organix",
+"Ellana|Ellana Mineral Cosmetics",
+"Fresh Skinlab|Fresh",
+"Celeteque",
+"Snoe",
+"Beautederm",
+"Skin Magical",
+"SkinWhite|Skin White",
+"Block & White|Block and White",
+"GT Cosmetics",
+"Detail|Detail Cosmetics",
+"Frontrow"
+],
+"D": [
+"Dermorepubliq",
+"Quickfx|Quick FX",
+"Skin Hero",
+"Hello Glow"
+],
+"K": [
+"Soul Apothecary",
+"Dr. Sensitive",
+"Smoochkins",
+"Camou"
+]
+},
+"close": {
+"Maybelline": "That's an American brand.",
+"Cathy Doll": "That's a Thai brand."
+},
+"src": [
+"https://skinsort.com/brands/filipino-skincare-brands",
+"https://www.smsupermalls.com/features/best-makeup-brands-in-the-philippines/",
+"https://shopee.ph/blog/best-local-makeup-brands-philippines/"
+]
+},
+{
+"id": "ph_fashion_designer",
+"diff": 3,
+"g": "culture",
+"cat": "Filipino Fashion Designers",
+"q": "Name a Filipino fashion designer",
+"hint": "Designers of clothes or accessories, Philippine-based or of Filipino heritage, past or present.",
+"strip": [],
+"tiers": {
+"P": [
+"Michael Cinco",
+"Rajo Laurel",
+"Francis Libiran",
+"Monique Lhuillier",
+"Pitoy Moreno|Jose Moreno"
+],
+"S": [
+"Michael Leyva",
+"Mak Tumang",
+"Inno Sotto",
+"Furne One|Furne Amato",
+"Josie Natori",
+"Randy Ortiz",
+"Ben Farrales",
+"Oliver Tolentino",
+"Veejay Floresca"
+],
+"R": [
+"Mich Dulce",
+"Auggie Cordero",
+"Patis Tesoro|Beatriz Tesoro",
+"Ramon Valera",
+"Cary Santiago",
+"Lesley Mobo",
+"Rhett Eala",
+"Avel Bacudio",
+"Ezra Santos",
+"Joe Salazar",
+"Puey Quiñones|Puey Quinones",
+"Jojie Lloren",
+"Lulu Tan-Gan",
+"Kermit Tesoro",
+"Rafé Totengco|Rafe Totengco|Rafe"
+],
+"D": [
+"Salvacion Lim Higgins|Slim|Slim Higgins",
+"Joey Samson",
+"Dennis Lustico",
+"Frederick Peralta",
+"JC Buendia",
+"Ivarluski Aseron",
+"Christian Espiritu",
+"Ito Curata",
+"Martin Bautista",
+"Amina Aranaz|Amina Aranaz-Alunan",
+"Patty Eustaquio",
+"Jun Escario"
+],
+"K": [
+"Pacita Longos",
+"Aureo Alonzo",
+"Juanita Mina Roa",
+"OJ Hofer",
+"Arcy Gayatin",
+"Philip Rodriguez",
+"James Reyes",
+"PJ Arañador|PJ Aranador",
+"Tippi Ocampo",
+"Kate Torralba",
+"John Herrera",
+"Jerome Lorico",
+"Gerry Katigbak",
+"Dong Omaga-Diaz",
+"Hindy Weber-Tantoco",
+"Vittorio Barba",
+"Philip Tampus",
+"Protacio|Protacio Empaces",
+"Edgar San Diego",
+"Fanny Serrano"
+]
+},
+"close": {},
+"src": [
+"https://en.wikipedia.org/wiki/Fashion_and_clothing_in_the_Philippines",
+"https://philstar.com/lifestyle/fashion-and-beauty/2009/05/13/466561/metro-pays-tribute-100-filipino-designers",
+"https://old.preview.ph/fashion/fashion-designers-old-manila-lfrm3-sa00208-20180925-src-tcph"
+]
+},
+{
+"id": "ph_traditional_attire",
+"diff": 1,
+"g": "culture",
+"cat": "Traditional Pinoy Attire",
+"q": "Name a traditional Filipino garment, footwear or headwear",
+"hint": "Traditional or historical Filipino clothing, footwear, hats and worn accessories.",
+"strip": [
+"traditional"
+],
+"tiers": {
+"P": [
+"Barong Tagalog|Barong",
+"Baro't Saya|Baro at Saya",
+"Terno",
+"Bahag",
+"Salakot",
+"Bakya",
+"Malong"
+],
+"S": [
+"Saya",
+"Baro",
+"Kimona",
+"Filipiniana|Filipiniana dress",
+"Maria Clara|Maria Clara gown|Traje de Mestiza",
+"Tapis",
+"Camisa de Chino",
+"Pañuelo|Panyuelo",
+"Abaniko|Abanico",
+"Patadyong"
+],
+"R": [
+"Alampay",
+"Balintawak",
+"Camisa|Camiseta|Camison",
+"Salawal|Salaual",
+"Putong",
+"Tubao",
+"Barong mahaba",
+"Amerikana|Americana",
+"Payneta|Peineta",
+"Tsinelas",
+"Anahaw hat|Buri hat",
+"Buntal hat"
+],
+"D": [
+"Pudong",
+"Wanes",
+"Lufid",
+"Kangan",
+"Corchos",
+"Rayadillo",
+"Saya de cola",
+"Baro cerrada|Barong cerrada"
+],
+"K": [
+"Magalong",
+"Saplung",
+"Marlota",
+"Baquero",
+"Calombigas|Kalumbiga",
+"Fichu"
+]
+},
+"close": {
+"Kimono": "That's Japanese; the Filipino blouse is the kimona.",
+"Sarong": "A general Southeast Asian term; try the Filipino name."
+},
+"src": [
+"https://en.wikipedia.org/wiki/Fashion_and_clothing_in_the_Philippines",
+"https://en.wikipedia.org/wiki/Barong_tagalog"
+]
+},
+{
+"id": "ph_weave_textile",
+"diff": 3,
+"g": "culture",
+"cat": "Pinoy Weaves & Fabrics",
+"q": "Name a Filipino weave, fabric or textile",
+"hint": "Philippine fibres, fabrics, weaving traditions or named weave designs.",
+"strip": [
+"weave",
+"fabric",
+"cloth"
+],
+"tiers": {
+"P": [
+"Piña|Pina cloth|Pineapple fiber",
+"Abaca|Abaka",
+"T'nalak|Tinalak",
+"Inabel|Abel|Abel Iloco"
+],
+"S": [
+"Jusi|Husi",
+"Hablon",
+"Yakan|Yakan weave",
+"Sinamay",
+"Binakol|Binakul|Binakel",
+"Inaul",
+"Pis Syabit",
+"Cotton",
+"Ifugao weave",
+"Kalinga weave"
+],
+"R": [
+"Pinilian",
+"Patadyong",
+"Dagmay",
+"Mabal Tabih|Mabal",
+"Ramit",
+"Inabal",
+"Langkit",
+"T'boli weave",
+"Maranao weave",
+"Buntal",
+"Piña-seda|Pina silk",
+"Mindanao silk",
+"Bontoc weave"
+],
+"D": [
+"Tabih",
+"Saputangan|Seputangan",
+"Bunga Sama",
+"Ikat",
+"Itneg weave|Tinguian weave",
+"Mandaya weave",
+"Bagobo weave",
+"Blaan weave",
+"Gaddang weave",
+"Nipis"
+],
+"K": [
+"Sinaluan",
+"Peneh Pitumpuh",
+"Kambut",
+"Piña calado|Calado",
+"Banaca",
+"Barkcloth|Bark cloth",
+"Cambaya",
+"Guingon|Guingón"
+]
+},
+"close": {
+"Banig": "That's a woven mat, not a fabric."
+},
+"src": [
+"https://lifestyle.inquirer.net/?p=502164",
+"https://8list.ph/?p=26070",
+"https://en.wikipedia.org/wiki/Fashion_and_clothing_in_the_Philippines"
+]
+}
+]
