@@ -111,7 +111,8 @@ const LAB=window.PP_LAB===true;
 let labOff=0;
 const keyOf=n=>{const d=new Date(n*864e5);return d.getUTCFullYear()+"-"+pad(d.getUTCMonth()+1)+"-"+pad(d.getUTCDate());};
 function dayIdx(k){return dnum(k)-dnum(PP_TEPOCH);}
-function daySet(k){const n=dayIdx(k),L=PP_TDAYS.length;const q=PP_TDAYS[((n%L)+L)%L].map(i=>PP_TRIVIA[i]);
+function dayIds(k){const n=dayIdx(k),L=PP_TDAYS.length;return PP_TDAYS[((n%L)+L)%L];}
+function daySet(k,ids){const q=(ids||dayIds(k)).map(i=>PP_TRIVIA[i]);
   return [...q.filter(x=>x[0]===1),...q.filter(x=>x[0]===2),...q.filter(x=>x[0]===3)];}
 const LV=["","Easy","Medium","Hard"],TOP={food:"Food",geo:"Places",history:"History",culture:"Culture",pop:"Pop culture",life:"Everyday life",mix:"Pinoy life"};
 const fmt=k=>{const [y,m,d]=k.split("-").map(Number);return new Date(Date.UTC(y,m-1,d)).toLocaleDateString("en-PH",{month:"short",day:"numeric",timeZone:"UTC"});};
@@ -188,13 +189,13 @@ function tanong(k){
   function end(){
     clearT();S.trivia=S.trivia||{};
     const L=qs.map((_,n)=>log[n]||{ok:false,pick:null});
-    if(!S.trivia[k]||LAB){S.trivia[k]={right,log:L};if(k===today)played();if(right>(S.best.trivia||0))S.best.trivia=right;}
+    if(!S.trivia[k]||LAB){S.trivia[k]={right,log:L,q:dayIds(k)};if(k===today)played();if(right>(S.best.trivia||0))S.best.trivia=right;}
     save();snd(right===7?"top":right>=4?"mid":"low");review(k);
   }
   ask();
 }
 function review(k){
-  clearT();const r=S.trivia[k],qs=daySet(k);
+  clearT();const r=S.trivia[k],qs=daySet(k,r.q||PP_TOLD[k]);
   const sq={1:["🟨","⬜"],2:["🟦","⬜"],3:["🟥","⬜"]};
   const grid=qs.map((q,j)=>sq[q[0]][r.log[j]&&r.log[j].ok?0:1]);
   const share=`Filipino Trivia · ${fmt(k)}\n${grid.slice(0,3).join("")} ${grid.slice(3,6).join("")} ${grid[6]}  ${r.right}/7\npasada.z28.web.core.windows.net/parapo.html#tanong`;
