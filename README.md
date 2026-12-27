@@ -19,3 +19,7 @@ About, privacy, terms and credits: https://playpasada.com/legal.html
 ## Visit counter
 
 `stats/stats.js` counts page views with [GoatCounter](https://www.goatcounter.com/) (no cookies). It loads the self-hosted `stats/count.js` (GoatCounter's script, ISC licence) after the page has loaded. Share links with `?ref=tiktok`, `?ref=ig` and so on to see which app sent visitors. The GoatCounter site address is in `stats/stats.js` (ENDPOINT) and in the CSPs of `tools/harden.py` (STATS), `legal.html` and `parapo.html`: change all four together.
+
+## What is public
+
+GitHub Pages publishes everything in this repository except the folders and files listed under `exclude` in `_config.yml`. Add new working files there. Two files in the root must stay: `CNAME` (the site address) and the long-named `.txt` file, which is the public IndexNow key used by `.github/workflows/indexnow.yml` to tell Bing about page changes.
