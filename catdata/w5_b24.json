@@ -403,7 +403,8 @@
 "https://en.wikipedia.org/wiki/Obando_Dance",
 "https://mb.com.ph/2022/8/16/feast-of-san-roque-on-august-16",
 "https://www.globe.com.ph/blog/religious-festivals-philippines"
-]
+],
+"off": true
 },
 {
 "id": "ph_holiday_special_day",
@@ -555,7 +556,8 @@
 "src": [
 "https://gulfnews.com/world/asia/philippines/8-filipino-christmas-traditions-that-make-the-season-unforgettable-1.500794597",
 "https://www.remitly.com/blog/lifestyle-culture/christmas-traditions-philippines/"
-]
+],
+"off": true
 },
 {
 "id": "pinoy_new_year_custom",
@@ -624,7 +626,8 @@
 "https://usa.inquirer.net/162935/10-filipino-traditions-to-bring-luck-and-prosperity-for-the-new-year",
 "https://gulfnews.com/lifestyle/community/13-quirky-filipino-new-year-traditions-1.1546005499753",
 "https://mb.com.ph/2023/12/27/what-to-eat-and-not-to-eat-on-new-year-s-eve"
-]
+],
+"off": true
 },
 {
 "id": "pinoy_holy_week_practice",
