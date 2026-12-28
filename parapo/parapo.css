@@ -328,3 +328,18 @@ html.pp-sunin.pp-sunout::after{opacity:0}
 @media(max-width:760px) and (max-height:780px){.mkpad{grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}.mkpad button{min-height:44px}.mkphoto{width:min(100%,calc((100svh - 505px)*4/3))}.mkw{gap:9px;padding-top:0}.mkgrid{gap:10px}#play,#res{gap:8px}.mkside{gap:8px}.mktag span{padding-block:8px}.mkgo{min-height:46px}}
 @media(max-height:480px) and (orientation:landscape){.mkgrid{grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:20px}.mkpad{grid-template-columns:repeat(6,minmax(0,1fr))}.mkside{gap:8px}.mkname h2{font-size:22px}#play{gap:8px}.mkw{gap:8px}.mkin{font-size:28px}.mkin input{padding:4px 0}.mkw .tvhint{display:none}}
 @media(max-width:760px) and (max-height:620px){.mkphoto,.mkw.done .mkphoto{min-width:130px;width:min(100%,calc((100svh - 455px)*4/3))}.awn:has(+ .mkw){height:30px}.mhcard .mkimg{height:84px}}
+/* Magkano? spacing: the counter closes the page, the game sits evenly between the title and the counter */
+.mkw{padding-bottom:24px}.mkw+.counter2{margin-top:0}
+.mhsub{display:flex;justify-content:center;align-items:center;gap:10px;margin-top:8px}.mkw .lvl{font-size:13px;font-weight:800;line-height:1.5}.mkname .lvl{display:inline-block;margin-bottom:8px}.mkw .help{justify-content:center}.mhres .mkgo,.mhres .help{white-space:nowrap}
+.mhres{min-height:52px;justify-content:center}.mhres .mkrow:empty{display:none}
+@media(min-width:761px){
+ body:has(.mkw){min-height:100vh;display:flex;flex-direction:column}
+ body:has(.mkw) main{flex:1;width:100%;display:flex;flex-direction:column;padding-bottom:0}
+ body:has(.mkw) .foot{margin:0;padding:14px 0}
+ .mkw{flex:1;width:100%;padding-top:18px}.mkw .mkgrid{margin-block:auto;padding:0}
+ .mkw.mh{gap:22px}.mhq{margin-top:auto}.mhres{margin-bottom:auto;flex-direction:row;gap:22px;min-height:56px}
+ .mhres .tvmsg{min-height:0;font-size:18px}.mhn{padding:12px 4px 4px;min-height:0}.mhn small{display:block;margin-top:3px}
+ .mhpair{gap:20px}
+}
+@media(max-width:760px){.mhres{min-height:92px;justify-content:flex-start}.mhres .mkrow{gap:10px}.mhres .mkgo{padding-inline:12px}.mhsub{margin-top:4px}
+ .mkname{position:relative}.mkname .lvl{position:absolute;left:0;top:2px;margin:0}.mkname h2{font-size:20px;padding:0 66px}}

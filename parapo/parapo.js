@@ -218,7 +218,7 @@ function review(k){
 /* ---------- Magkano?: photo price games. Prices, photos and daily sets are in prices.js ----------
    magkano = Today's 7: type the price, one guess each. mahal = Which costs more?: endless streak. */
 const MK_OPEN=LAB; /* set to true to open both games on the live site */
-const MKI=Object.fromEntries((typeof PP_MK==="undefined"?[]:PP_MK).map(([id,n,u,p,note,g,conf,src,url])=>[id,{id,n,u,p,note,g,conf,src,url}]));
+const MKI=Object.fromEntries((typeof PP_MK==="undefined"?[]:PP_MK).map(([id,n,u,p,note,g,conf,src,url,lv])=>[id,{id,n,u,p,note,g,conf,src,url,lv}]));
 const peso=n=>"₱"+Number(n).toLocaleString("en-PH");
 let mkOff=0;
 const mkKey=()=>LAB?keyOf(dnum(today)+mkOff):today;
@@ -231,7 +231,7 @@ const mkDot=(v,now)=>`<span class="cd ${v===undefined?(now?"mknow":"mknext"):"m"
 const mkBar=right=>`<div class="tvbar mkbar"><button type="button" class="lnk" data-home>← Store</button><h1 class="tvtitle">MAGKANO?</h1><span class="mkright">${right}</span></div>`;
 const mkTag=(t,cls)=>`<div class="mktag ${cls||""}"><span>${t}</span></div>`;
 /* a day in progress is kept, so a reload carries on from the same item. Prices are saved with the guess, so old results never change. */
-function mkDay(k){S.mk=S.mk||{};return S.mk[k]=S.mk[k]||{ids:PP_MKDAYS[mkIdx(k)].slice(),g:[],p:[]};}
+function mkDay(k){S.mk=S.mk||{};if(S.mk[k]&&!S.mk[k].g.length)delete S.mk[k];return S.mk[k]=S.mk[k]||{ids:PP_MKDAYS[mkIdx(k)].slice(),g:[],p:[]};}
 function magkano(){
   clearT();document.title="Magkano? Guess the price · Para Po!";
   const k=mkKey(),D=mkDay(k);
@@ -243,7 +243,7 @@ function magkano(){
   main.innerHTML=`<div class="awn" aria-hidden="true"></div><div class="tv mkw">${mkBar(esc(fmt(k)))}
 <div class="candies mkdots" id="dots" role="img" aria-label="Item ${i+1} of ${n}">${dots()}</div>
 <div class="mkgrid"><div class="mkphoto">${mkPic(it)}</div>
-<div class="mkside"><div class="mkname"><h2>${esc(it.n)}</h2><p>${esc(it.u)}</p></div>
+<div class="mkside"><div class="mkname"><span class="lvl l${it.lv}">${LV[it.lv]}</span><h2>${esc(it.n)}</h2><p>${esc(it.u)}</p></div>
 <div id="play"><label class="mkfield"><span class="mklab">Your price</span><span class="mkin"><b>₱</b><input id="pr" type="text" inputmode="numeric" autocomplete="off" placeholder="0" aria-describedby="mkh"></span></label>
 <div class="mkpad" aria-label="Number pad">${["1","2","3","4","5","6","7","8","9","00","0","del"].map(d=>`<button type="button" data-k="${d}"${d==="del"?' aria-label="Delete"':""}>${d==="del"?'<svg width="26" height="20" viewBox="0 0 26 20" aria-hidden="true"><path d="M8 2h16v16H8L1.5 10z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M13 7l6 6M19 7l-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>':d}</button>`).join("")}</div>
 <button type="button" class="tvnext mkgo" id="lock" disabled>Lock in my price</button><p class="tvhint" id="mkh">One guess per item. The closer you are, the more you score.</p></div>
@@ -302,32 +302,34 @@ function mkLab(k){
 }
 function mkWireLab(){main.querySelectorAll("[data-md]").forEach(b=>b.addEventListener("click",()=>{mkOff+=+b.dataset.md;magkano();scrollTo(0,0);}));}
 
-/* Which costs more? Pairs start far apart and get closer as the streak grows. One miss ends the run. */
+/* Which costs more? Easy, medium and hard pairs are mixed; hard ones come more often as the streak grows. One miss ends the run. */
 function mahal(){
   clearT();document.title="Which costs more? · Para Po!";
   const k=mkKey(),D=mkDay(k),hide=D.g.length<D.ids.length?D.ids:[]; /* don't give away today's 7 before they are played */
   const pool=PP_MK.map(x=>MKI[x[0]]).filter(x=>!hide.includes(x.id));
   let run=0,recent=[],over=false;
   const best=()=>S.best.mahal||0,start=best();
-  function pair(){
-    const lo=run<3?2.5:run<7?1.6:run<12?1.3:1.12,hi=run<3?30:run<7?8:run<12?4:2.2;
-    let c=[];
-    for(const relax of [0,1,2]){
+  /* price gap of a pair (dearer / cheaper). Hard pairs are close, so they only use measured prices, never street-food estimates. */
+  const GAP={1:[3,30],2:[1.5,3],3:[1.1,1.4]};
+  let bag=[1];const level=()=>{if(!bag.length)bag=shuffle(run<6?[1,2,3]:run<15?[1,2,2,3,3]:[2,3,3],Math.random);return bag.pop();};
+  function pair(lv){
+    const [lo,hi]=GAP[lv];let c=[];
+    for(const relax of [0,1]){
       for(let a=0;a<pool.length;a++)for(let b=a+1;b<pool.length;b++){const A=pool[a],B=pool[b],q=Math.max(A.p,B.p)/Math.min(A.p,B.p);
-        if(q<lo||q>hi*(relax?3:1)||relax<2&&(recent.includes(A.id)||recent.includes(B.id)))continue;c.push([A,B]);}
+        if(q<lo||q>hi||lv===3&&(A.conf==="soft"||B.conf==="soft")||!relax&&(recent.includes(A.id)||recent.includes(B.id)))continue;c.push([A,B]);}
       if(c.length>3)break;
     }
-    /* pick the item first so market goods, which are most of the pool, don't take over */
+    /* pick the kind of item first so market goods, which are most of the pool, don't take over */
     const gs=[...new Set(c.map(x=>x[0].g+"|"+x[1].g))],g=gs[Math.floor(Math.random()*gs.length)];c=c.filter(x=>x[0].g+"|"+x[1].g===g);
     const p=c[Math.floor(Math.random()*c.length)];return Math.random()<.5?p:[p[1],p[0]];
   }
   function ask(){
-    const P=pair();recent=[P[0].id,P[1].id,...recent].slice(0,10);
+    const lv=level(),P=pair(lv);recent=[P[0].id,P[1].id,...recent].slice(0,10);
     const win=P[0].p>P[1].p?0:1;
     main.innerHTML=`<div class="awn" aria-hidden="true"></div><div class="tv mkw mh">${mkBar(`Best ${best()}`)}
-<div class="mhq"><h2>Which costs more?</h2><span class="mhrun">${run?`${run} in a row`:"Tap the pricier one"}</span></div>
+<div class="mhq"><h2>Which costs more?</h2><div class="mhsub"><span class="lvl l${lv}">${LV[lv]}</span><span class="mhrun">${run} in a row</span></div></div>
 <div class="mhpair">${P.map((it,j)=>`${j?'<span class="mhor" aria-hidden="true">OR</span>':""}<button type="button" class="mhcard" data-j="${j}">${mkPic(it)}<span class="mhn"><b>${esc(it.n)}</b><small>${esc(it.u)}</small></span><span class="mhp" hidden></span></button>`).join("")}</div>
-<div class="mhres"><div class="tvmsg" id="msg" aria-live="polite"></div><div class="mkrow" id="act"></div></div></div><div class="counter2" aria-hidden="true"></div>`;
+<div class="mhres"><div class="tvmsg" id="msg" aria-live="polite">Tap the one you think costs more.</div><div class="mkrow" id="act"></div></div></div><div class="counter2" aria-hidden="true"></div>`;
     wireHome();awnDraw();
     const C=[...main.querySelectorAll(".mhcard")];
     C.forEach(b=>b.addEventListener("click",()=>{
@@ -338,7 +340,7 @@ function mahal(){
       main.querySelector(".mhrun").textContent=`${run} in a row`;main.querySelector(".mkright").textContent=`Best ${best()}`;
       $("#msg").innerHTML=ok?`<b>Tama!</b> The difference is ${peso(W.p-L.p)}.`:`<b>Mali.</b> The difference is ${peso(W.p-L.p)}. ${run?`You got ${run} in a row${run>start?", your new best!":"."}`:"Try again!"}`;
       $("#act").innerHTML=ok?`<button type="button" class="tvnext mkgo" id="nx">Next pair</button>`:`<button type="button" class="tvnext mkgo" id="nx">Play again</button>${run?`<button type="button" class="help" id="share"><b>Copy result</b></button>`:""}`;
-      const nx=$("#nx");nx.focus({preventScroll:true});nx.addEventListener("click",()=>{if(over){run=0;recent=[];return mahal();}snd("next");ask();});
+      const nx=$("#nx");nx.focus({preventScroll:true});nx.addEventListener("click",()=>{if(over){return mahal();}snd("next");ask();});
       const sh=$("#share");if(sh)sh.addEventListener("click",()=>{const t=`Magkano? Which costs more?\n${run} in a row\nplaypasada.com/parapo.html#mahal`;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{$("#msg").textContent="Copied. Paste it in your group chat!";},()=>{$("#msg").textContent=t;});});
     }));
   }
