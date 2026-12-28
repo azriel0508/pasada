@@ -54,7 +54,7 @@ function hub(){
   const t=S.trivia||{},td=t[today],mkd=S.mk&&S.mk[today]&&S.mk[today].t!==undefined?S.mk[today]:null;
   main.innerHTML=`<div class="jstore"><div class="jhead"><div><h1 class="jt">PARA PO!</h1><div class="js">SARI-SARI STOP · PICK A JAR</div></div><div class="jnote">${MK_OPEN?"Bagong dating: Magkano?":"Bawal ang utang ngayon. Trivia lang muna."}</div></div>
 <div class="jshelf${MK_OPEN?" two":""}">
- <div class="jslot big"><button type="button" class="jarbtn" data-go="tanong" aria-label="Open Filipino Trivia">${jarSVG(true,190)}</button>
+ <div class="jslot big"><button type="button" class="jarbtn" data-go="tanong" aria-label="Open Filipino Trivia">${jarSVG(true,190,MK_OPEN?"?":"")}</button>
   <div class="jcard"><div class="jct">FILIPINO TRIVIA</div><p>${esc(GAMES.tanong.d)}</p><div class="chips"><span class="c1">3 easy</span><span class="c2">3 medium</span><span class="c3">1 hard</span></div><button type="button" class="btn" data-go="tanong">${td?`See today's answers · ${td.right} of 7`:"Open the jar"}</button></div></div>
  ${MK_OPEN?`<div class="jslot big"><button type="button" class="jarbtn" data-go="magkano" aria-label="Open Magkano?">${jarSVG(true,190,"₱")}</button>
   <div class="jcard"><div class="jct">MAGKANO?</div><p>${esc(GAMES.magkano.d)}</p><button type="button" class="btn" data-go="magkano">${mkd?`See today's prices · ${mkd.t} of 700`:"Guess today's 7 prices"}</button><button type="button" class="btn alt jmore" data-go="mahal">Which costs more?</button></div></div>`:""}
