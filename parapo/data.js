@@ -131,14 +131,3 @@ const PP_QS=[
 [3,"Sipa is played by kicking…","A rattan ball","A coconut","A slipper","A can","Keep it in the air without using your hands."],
 [3,"Which region is Mount Pulag's \"sea of clouds\" in?","Cordillera","Bicol","Western Visayas","Davao","It is the highest peak in Luzon."]
 ];
-/* Magkano?: checked prices and fees. [question, answer in pesos, slider max, note, source label, source url] */
-const PP_PRICES=[
-["Traditional jeepney minimum fare in Metro Manila (first 4 km)",14,60,"Up from ₱13 after the 2026 fare hike.","Daily Tribune, Sep 2026","https://tribune.net.ph/2026/09/27/ltfrb-drivers-may-collect-fare-hike-without-physical-matrix"],
-["Modern jeepney minimum fare in Metro Manila (first 4 km)",17,60,"Up from ₱15 after the 2026 fare hike.","Daily Tribune, Sep 2026","https://tribune.net.ph/2026/09/27/ltfrb-drivers-may-collect-fare-hike-without-physical-matrix"],
-["Daily minimum wage in Metro Manila (non-farm work)",755,1500,"Up from ₱695 since 26 Sep 2026.","GMA News, Sep 2026","https://www.gmanetwork.com/news/money/economy/1003769/dole-p60-wage-hike-in-ncr-takes-effect-sept-26/story/"],
-["A Philippine National ID (PhilSys) card",0,500,"It is free.","PhilSys","https://philsys.gov.ph/"],
-["A new Philippine passport, regular processing",950,3000,"Expedited processing costs more.","DFA","https://consular.dfa.gov.ph/"],
-["A PSA birth certificate copy, walk-in",155,600,"Ordering online costs more because of delivery.","PSA","https://www.psa.gov.ph/"],
-["The biggest Philippine banknote you can carry",1000,2000,"The ₱1,000 note, now also in polymer.","BSP","https://www.bsp.gov.ph/"],
-["The jeepney fare hike for traditional jeeps in 2026",1,10,"From ₱13 to ₱14.","Daily Tribune, Sep 2026","https://tribune.net.ph/2026/09/27/ltfrb-drivers-may-collect-fare-hike-without-physical-matrix"]
-];

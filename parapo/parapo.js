@@ -33,7 +33,7 @@ const MKTXT={3:"right spot",2:"in the word, wrong spot",1:"not in the word"};
 const GAMES={
 pantig:{n:"Pantig",d:"We hide a Filipino word. You guess it one syllable at a time, with an English clue to help.",t:"3 min · Daily word"},
 tanong:{n:"Filipino Trivia",d:"Seven quick questions about the Philippines, new every day. The first few are easy. The last one is a real test.",t:"2 min · 7 questions a day"},
-magkano:{n:"Magkano?",d:"How much is a jeepney ride these days? Or a new passport? Guess real prices and see how close you get.",t:"2 min · 5 prices"},
+magkano:{n:"Magkano?",d:"How much is a kilo of mangoes these days? Or a new passport? Look at the photo, guess the real price and see how close you get.",t:"2 min · 7 prices a day"},
 sukli:{n:"Sukli Rush",d:"You're driving the jeep and the fares keep coming. Hand back the right change before the next \"Bayad po!\"",t:"1 min · Beat your best"},
 sungka:{n:"Sungka",d:"The shell game your lola probably always won. Play against Bata, Kuya, or Lola herself.",t:"Soon"}};
 const OPEN=["tanong"], SOON=["pantig","magkano","sukli","sungka"];
@@ -41,22 +41,24 @@ const ORDER=["pantig","tanong","magkano","sukli"];
 const PICK=ORDER[((DAY%4)+4)%4];
 
 /* ---------- hub: candy-jar counter (Dec 11). Only Filipino Trivia is open. ---------- */
-function jarSVG(active,w){
+function jarSVG(active,w,sign){
   const r=rng(active?7:w);let c="";
   const cols=active?["#F2CD4A","#F2CD4A","#2B4A94","#2B4A94","#C8281F"]:["#C9A24A","#A8743F","#2F6B4F","#C9B8A0","#C8281F","#2B4A94"];
   const n=active?30:18;
   for(let i=0;i<n;i++){const x=26+(i%6)*9.3+((i/6|0)%2?4.5:0),y=124-(i/6|0)*10;c+=`<circle cx="${x.toFixed(1)}" cy="${y}" r="5.4" fill="${cols[Math.floor(r()*cols.length)]}"/>`;}
   if(!active)c=`<g style="filter:blur(3px)">${c}</g><rect x="15" y="27" width="70" height="105" fill="#F4F1EA" opacity=".55"/>`;
-  return `<svg class="jar" aria-hidden="true" width="${w}" height="${Math.round(w*1.4)}" viewBox="0 0 100 140"><rect x="26" y="8" width="48" height="13" rx="3" fill="${active?"#C8281F":"#9B8F7E"}" stroke="#2A2118" stroke-width="1.5"/><path d="M18 22h64l4 8v100a8 8 0 0 1-8 8H22a8 8 0 0 1-8-8V30z" fill="#EAF2F0" stroke="#2A2118" stroke-width="1.5"/>${c}<path d="M22 36v80" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".7"/></svg>`;
+  return `<svg class="jar" aria-hidden="true" width="${w}" height="${Math.round(w*1.4)}" viewBox="0 0 100 140"><rect x="26" y="8" width="48" height="13" rx="3" fill="${active?"#C8281F":"#9B8F7E"}" stroke="#2A2118" stroke-width="1.5"/><path d="M18 22h64l4 8v100a8 8 0 0 1-8 8H22a8 8 0 0 1-8-8V30z" fill="#EAF2F0" stroke="#2A2118" stroke-width="1.5"/>${c}<path d="M22 36v80" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".7"/>${sign?`<path d="M30 58h34l12 17-12 17H30z" fill="#F3E3B0" stroke="#2A2118" stroke-width="1.5" stroke-linejoin="round"/><circle cx="66" cy="75" r="2.6" fill="#2A2118"/><text x="46" y="83" font-size="22" text-anchor="middle" font-family="Bungee" fill="#C8281F">${sign}</text>`:""}</svg>`;
 }
 function hub(){
   clearT();document.title="Para Po! Filipino minigames and daily trivia | Pasada";
-  const t=S.trivia||{},td=t[today];
-  main.innerHTML=`<div class="jstore"><div class="jhead"><div><h1 class="jt">PARA PO!</h1><div class="js">SARI-SARI STOP · PICK A JAR</div></div><div class="jnote">Bawal ang utang ngayon. Trivia lang muna.</div></div>
-<div class="jshelf">
+  const t=S.trivia||{},td=t[today],mkd=S.mk&&S.mk[today]&&S.mk[today].t!==undefined?S.mk[today]:null;
+  main.innerHTML=`<div class="jstore"><div class="jhead"><div><h1 class="jt">PARA PO!</h1><div class="js">SARI-SARI STOP · PICK A JAR</div></div><div class="jnote">${MK_OPEN?"Bagong dating: Magkano?":"Bawal ang utang ngayon. Trivia lang muna."}</div></div>
+<div class="jshelf${MK_OPEN?" two":""}">
  <div class="jslot big"><button type="button" class="jarbtn" data-go="tanong" aria-label="Open Filipino Trivia">${jarSVG(true,190)}</button>
   <div class="jcard"><div class="jct">FILIPINO TRIVIA</div><p>${esc(GAMES.tanong.d)}</p><div class="chips"><span class="c1">3 easy</span><span class="c2">3 medium</span><span class="c3">1 hard</span></div><button type="button" class="btn" data-go="tanong">${td?`See today's answers · ${td.right} of 7`:"Open the jar"}</button></div></div>
- ${SOON.map((k,i)=>`<div class="jslot"><div class="jarwrap">${jarSVG(false,110)}</div><div class="jtag" style="--r:${[-1.5,1,-1,1.5][i]}deg"><div class="jtn"><b>${GAMES[k].n}</b><span class="soonb">SOON</span></div><p>${esc(curly(GAMES[k].d))}</p></div></div>`).join("")}
+ ${MK_OPEN?`<div class="jslot big"><button type="button" class="jarbtn" data-go="magkano" aria-label="Open Magkano?">${jarSVG(true,190,"₱")}</button>
+  <div class="jcard"><div class="jct">MAGKANO?</div><p>${esc(GAMES.magkano.d)}</p><button type="button" class="btn" data-go="magkano">${mkd?`See today's prices · ${mkd.t} of 700`:"Guess today's 7 prices"}</button><button type="button" class="btn alt jmore" data-go="mahal">Which costs more?</button></div></div>`:""}
+ ${SOON.filter(k=>!(MK_OPEN&&k==="magkano")).map((k,i)=>`<div class="jslot"><div class="jarwrap">${jarSVG(false,110)}</div><div class="jtag" style="--r:${[-1.5,1,-1,1.5][i]}deg"><div class="jtn"><b>${GAMES[k].n}</b><span class="soonb">SOON</span></div><p>${esc(curly(GAMES[k].d))}</p></div></div>`).join("")}
 </div></div>`;
   main.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>{snd("jar");location.hash=b.dataset.go;}));
 }
@@ -118,10 +120,11 @@ const LV=["","Easy","Medium","Hard"],TOP={food:"Food",geo:"Places",history:"Hist
 const fmt=k=>{const [y,m,d]=k.split("-").map(Number);return new Date(Date.UTC(y,m-1,d)).toLocaleDateString("en-PH",{month:"short",day:"numeric",timeZone:"UTC"});};
 const nice=t=>curly(esc(t)).replace(/&quot;([^&]*)&quot;/g,"“$1”");
 const SFX=true; /* 2026-12-11: Tindahan (B) is the live set; the lab can still switch A/B/C */
-const snd=k=>{if(SFX&&window.PPSND)PPSND.play(k,LAB?undefined:"B");};
+const PICKS=LAB&&!window.PP_LIVESND; /* lab sound picker */
+const snd=k=>{if(SFX&&window.PPSND)PPSND.play(k,PICKS?undefined:"B");};
 function sndBar(){ /* lab: pick a sound set + mute, fixed bottom-left */
   if(!SFX||!window.PPSND||document.getElementById("ppsb"))return;
-  if(!LAB){const top=document.querySelector("header.top");if(!top)return;const m=document.createElement("button");m.type="button";m.id="ppsb";m.className="ppmute";
+  if(!PICKS){const top=document.querySelector("header.top");if(!top)return;const m=document.createElement("button");m.type="button";m.id="ppsb";m.className="ppmute";
     const lab=()=>{m.textContent=PPSND.on?"🔊":"🔇";m.setAttribute("aria-label",PPSND.on?"Mute sounds":"Turn sounds on");m.setAttribute("aria-pressed",String(!PPSND.on));};
     m.addEventListener("click",()=>{PPSND.setOn(!PPSND.on);lab();});lab();top.appendChild(m);return;}
   const d=document.createElement("div");d.id="ppsb";d.className="ppsb";
@@ -212,33 +215,133 @@ function review(k){
   $("#share").addEventListener("click",()=>{(navigator.clipboard?navigator.clipboard.writeText(share):Promise.reject()).then(()=>{$("#msg").textContent="Copied. Paste it in your group chat!";},()=>{$("#msg").textContent=share;});});
 }
 
-/* ---------- Magkano? ---------- */
+/* ---------- Magkano?: photo price games. Prices, photos and daily sets are in prices.js ----------
+   magkano = Today's 7: type the price, one guess each. mahal = Which costs more?: endless streak. */
+const MK_OPEN=LAB; /* set to true to open both games on the live site */
+const MKI=Object.fromEntries((typeof PP_MK==="undefined"?[]:PP_MK).map(([id,n,u,p,note,g,conf,src,url])=>[id,{id,n,u,p,note,g,conf,src,url}]));
+const peso=n=>"₱"+Number(n).toLocaleString("en-PH");
+let mkOff=0;
+const mkKey=()=>LAB?keyOf(dnum(today)+mkOff):today;
+const mkIdx=k=>{const n=dnum(k)-dnum(PP_MKEPOCH),L=PP_MKDAYS.length;return ((n%L)+L)%L;};
+/* how close: within 5% (or a peso) 100, 10% (₱2) 80, 25% (₱4) 50, 50% 20 */
+function mkScore(g,p){const d=Math.abs(g-p);return d<=Math.max(p*.05,1)?100:d<=Math.max(p*.1,2)?80:d<=Math.max(p*.25,4)?50:d<=p*.5?20:0;}
+const MKW={100:["Sakto!","Spot on."],80:["Ang lapit!","So close."],50:["Medyo malapit","Pretty close."],20:["Malayo-layo","A bit far off."],0:["Ang layo!","Way off."]};
+const mkPic=(it,cls)=>`<img class="${cls||"mkimg"}" src="parapo/prices/${it.id}.jpg" alt="${esc(it.n)}" width="960" height="720" decoding="async">`;
+const mkDot=(v,now)=>`<span class="cd ${v===undefined?(now?"mknow":"mknext"):"m"+v}"></span>`;
+const mkBar=right=>`<div class="tvbar mkbar"><button type="button" class="lnk" data-home>← Store</button><h1 class="tvtitle">MAGKANO?</h1><span class="mkright">${right}</span></div>`;
+const mkTag=(t,cls)=>`<div class="mktag ${cls||""}"><span>${t}</span></div>`;
+/* a day in progress is kept, so a reload carries on from the same item. Prices are saved with the guess, so old results never change. */
+function mkDay(k){S.mk=S.mk||{};return S.mk[k]=S.mk[k]||{ids:PP_MKDAYS[mkIdx(k)].slice(),g:[],p:[]};}
 function magkano(){
-  clearT();document.title="Magkano? · Para Po!";
-  const set=shuffle(PP_PRICES,rng(DAY*17+3)).slice(0,5);let i=0,total=0;
-  const peso=n=>"₱"+n.toLocaleString("en-PH");
-  function ask(){
-    const p=set[i];const mid=Math.round(p[2]/2);
-    main.innerHTML=`<div class="game">${gameHead("Magkano?")}<div class="stat"><span>Price ${i+1} of 5</span><span>${total} pts</span></div>
-<div class="q"><div class="qt">${esc(p[0])}</div><div class="big" id="val" aria-live="polite" style="text-align:center">${peso(mid)}</div>
-<label for="sl" class="src">Slide to your guess (₱0 to ${peso(p[2])})</label><input type="range" class="slider" id="sl" min="0" max="${p[2]}" step="1" value="${mid}">
-<div class="row"><button type="button" class="btn alt" id="mn" aria-label="Lower by one peso">−₱1</button><button type="button" class="btn" id="lock">Lock it in</button><button type="button" class="btn alt" id="pl" aria-label="Raise by one peso">+₱1</button></div><div id="res"></div></div></div>`;
-    wireHome();
-    const sl=$("#sl"),val=$("#val");const upd=()=>{val.textContent=peso(+sl.value);};
-    sl.addEventListener("input",upd);
-    $("#mn").addEventListener("click",()=>{sl.value=Math.max(0,+sl.value-1);upd();});
-    $("#pl").addEventListener("click",()=>{sl.value=Math.min(p[2],+sl.value+1);upd();});
-    $("#lock").addEventListener("click",()=>{
-      const g=+sl.value,off=Math.abs(g-p[1]);const sc=Math.round(100*Math.max(0,1-off/(0.3*p[2])));total+=sc;
-      sl.disabled=true;$("#mn").disabled=true;$("#pl").disabled=true;
-      const lk=$("#lock");lk.textContent=i<4?"Next price":"See my score";
-      $("#res").innerHTML=`<div class="reveal" style="margin:6px auto 0"><div class="kick">${sc>=95?"SAKTO!":sc>=60?"MALAPIT!":"MALAYO!"} · +${sc} PTS</div><div class="w">${peso(p[1])}</div><p style="margin:4px 0;font-size:14px">You guessed ${peso(g)}. ${esc(p[3])}</p><div class="src">Source: <a href="${esc(p[5])}" target="_blank" rel="noopener noreferrer">${esc(p[4])}</a></div></div>`;
-      lk.replaceWith(lk.cloneNode(true));$("#lock").addEventListener("click",()=>{i++;i<5?ask():end();});$("#lock").focus();
-    });
+  clearT();document.title="Magkano? Guess the price · Para Po!";
+  const k=mkKey(),D=mkDay(k);
+  if(D.g.length>=D.ids.length)return mkResults(k);
+  const i=D.g.length,it=MKI[D.ids[i]],n=D.ids.length;
+  if(!it){D.ids.splice(i,1);save();return magkano();}
+  let raw="";
+  const dots=()=>D.ids.map((_,j)=>mkDot(j<D.g.length?mkScore(D.g[j],D.p[j]):undefined,j===i)).join("");
+  main.innerHTML=`<div class="awn" aria-hidden="true"></div><div class="tv mkw">${mkBar(esc(fmt(k)))}
+<div class="candies mkdots" id="dots" role="img" aria-label="Item ${i+1} of ${n}">${dots()}</div>
+<div class="mkgrid"><div class="mkphoto">${mkPic(it)}</div>
+<div class="mkside"><div class="mkname"><h2>${esc(it.n)}</h2><p>${esc(it.u)}</p></div>
+<div id="play"><label class="mkfield"><span class="mklab">Your price</span><span class="mkin"><b>₱</b><input id="pr" type="text" inputmode="numeric" autocomplete="off" placeholder="0" aria-describedby="mkh"></span></label>
+<div class="mkpad" aria-label="Number pad">${["1","2","3","4","5","6","7","8","9","00","0","del"].map(d=>`<button type="button" data-k="${d}"${d==="del"?' aria-label="Delete"':""}>${d==="del"?'<svg width="26" height="20" viewBox="0 0 26 20" aria-hidden="true"><path d="M8 2h16v16H8L1.5 10z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M13 7l6 6M19 7l-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>':d}</button>`).join("")}</div>
+<button type="button" class="tvnext mkgo" id="lock" disabled>Lock in my price</button><p class="tvhint" id="mkh">One guess per item. The closer you are, the more you score.</p></div>
+<div id="res" aria-live="polite"></div></div></div></div><div class="counter2" aria-hidden="true"></div>`;
+  wireHome();awnDraw();
+  if(D.ids[i+1]){const im=new Image();im.src=`parapo/prices/${D.ids[i+1]}.jpg`;}
+  const inp=$("#pr"),lock=$("#lock");
+  const pad=getComputedStyle($(".mkpad")).display!=="none";
+  if(pad)inp.setAttribute("inputmode","none");else inp.focus({preventScroll:true});
+  const set=v=>{raw=v.replace(/\D/g,"").replace(/^0+(?=\d)/,"").slice(0,7);inp.value=raw===""?"":Number(raw).toLocaleString("en-PH");lock.disabled=raw===""||+raw===0;};
+  inp.addEventListener("input",()=>set(inp.value));
+  inp.addEventListener("keydown",e=>{if(e.key==="Enter"&&!lock.disabled){e.preventDefault();lock.click();}});
+  main.querySelectorAll("[data-k]").forEach(b=>b.addEventListener("click",()=>{const d=b.dataset.k;set(d==="del"?raw.slice(0,-1):raw+d);}));
+  lock.addEventListener("click",()=>{
+    if(lock.disabled||D.g.length!==i)return;
+    const g=+raw,sc=mkScore(g,it.p),diff=g-it.p;D.g.push(g);D.p.push(it.p);
+    const last=D.g.length===n;
+    if(last){D.t=D.g.reduce((a,x,j)=>a+mkScore(x,D.p[j]),0);if(k===today)played();if(D.t>(S.best.mk||0))S.best.mk=D.t;}
+    save();snd(sc>=50?"right":"wrong");
+    $("#dots").innerHTML=D.ids.map((_,j)=>mkDot(j<D.g.length?mkScore(D.g[j],D.p[j]):undefined,false)).join("");
+    main.querySelector(".mkw").classList.add("done");$("#play").hidden=true;
+    $("#res").innerHTML=`${mkTag(peso(it.p))}<div class="mkverdict"><b class="v${sc}">${MKW[sc][0]}</b><span>${diff===0?"You got the exact price.":`${MKW[sc][1]} You were ${peso(Math.abs(diff))} too ${diff<0?"low":"high"}.`}</span></div>
+${mkScale(g,it.p)}<div class="mkrow"><button type="button" class="tvnext mkgo" id="nx">${last?"See my score":"Next item"}</button><b class="mkpts">+${sc} points</b></div><p class="tvhint mknote">${esc(it.note)}</p>`;
+    scrollTo(0,0);
+    const nx=$("#nx");nx.focus({preventScroll:true});nx.addEventListener("click",()=>{if(!last)snd("next");magkano();if(last){const t=D.t;snd(t>=600?"top":t>=300?"mid":"low");}scrollTo(0,0);});
+  });
+}
+function mkScale(g,p){
+  if(g===p)return "";
+  const hi=Math.max(g,p),lo=Math.min(g,p),span=Math.max(hi-lo,p*.3),a=Math.max(0,lo-span*.6),b=hi+span*.6,x=v=>(v-a)/(b-a)*100;
+  const l=Math.max(a,p*.95),r=p*1.05;
+  const lab=(v,t,c)=>`<span class="${c} ${v===lo?"lft":"rgt"}" style="${v===lo?`right:${100-x(v)}%`:`left:${x(v)}%`}">${t}</span>`;
+  return `<div class="mkscale" role="img" aria-label="You said ${peso(g)}, the real price is ${peso(p)}"><div class="ln"><i style="left:${x(l)}%;width:${x(r)-x(l)}%"></i><u class="you" style="left:${x(g)}%"></u><u class="real" style="left:${x(p)}%"></u></div><div class="lb">${lab(g,"You "+peso(g),"you")}${lab(p,"Real "+peso(p),"real")}</div></div>`;
+}
+function mkResults(k){
+  const D=S.mk[k],sc=D.g.map((g,j)=>mkScore(g,D.p[j])),t=sc.reduce((a,b)=>a+b,0),max=D.ids.length*100;
+  const sq={100:"🟩",80:"🟨",50:"🟧",20:"🟥",0:"⬜"};
+  const share=`Magkano? · ${fmt(k)}\n${sc.map(x=>sq[x]).join("")}  ${t}/${max}\nplaypasada.com/parapo.html#magkano`;
+  const line=t>=max*.86?"You know your prices!":t>=max*.6?"Smart shopper.":t>=max*.35?"Not bad at all.":"Prices sure change, don't they?";
+  main.innerHTML=`<div class="awn" aria-hidden="true"></div><div class="tv mkw">${mkBar(esc(fmt(k)))}
+<div class="qsign rsign"><div class="qmeta"><span>TODAY'S 7 PRICES</span><span class="candies" role="img" aria-label="${sc.join(", ")} points">${sc.map(x=>mkDot(x)).join("")}</span></div>
+<div class="rscore">${t} <small>OF</small> ${max}</div><div class="rline">${line}</div></div>
+<div class="rbtns"><button type="button" class="tvnext" id="share">Copy result</button><button type="button" class="help" data-more><b>Play Which costs more?</b></button>${LAB?`<button type="button" class="help" id="again"><b>Play again (lab)</b></button>`:""}</div>
+<div class="tvmsg" id="msg" aria-live="polite"></div>
+<ol class="rev3 mklist">${D.ids.map((id,j)=>{const it=MKI[id]||{id:"",n:"Item",u:""};return `<li class="${sc[j]>=80?"ok":"no"}">${it.id?mkPic(it,"mkth"):""}<div class="rbody"><div class="rt">${esc(it.n)}, ${esc(it.u)}</div><div class="ra"><b>${peso(D.p[j])}</b> <span class="ry">· you said ${peso(D.g[j])}</span></div></div><span class="mkp">${mkDot(sc[j])}<b>${sc[j]}</b></span></li>`;}).join("")}</ol>
+<p class="tvhint mkfoot">Seven new prices arrive at midnight. Real prices change by store and by week. <a href="legal.html#photos">Photo credits</a></p>${LAB?mkLab(k):""}</div><div class="counter2" aria-hidden="true"></div>`;
+  wireHome();awnDraw();
+  main.querySelector("[data-more]").addEventListener("click",()=>{snd("jar");location.hash="mahal";});
+  if(LAB){$("#again").addEventListener("click",()=>{delete S.mk[k];save();magkano();scrollTo(0,0);});mkWireLab();}
+  $("#share").addEventListener("click",()=>{(navigator.clipboard?navigator.clipboard.writeText(share):Promise.reject()).then(()=>{$("#msg").textContent="Copied. Paste it in your group chat!";},()=>{$("#msg").textContent=share;});});
+}
+function mkLab(k){
+  return `<details class="lab mklabp"><summary>TEST LAB: other days, prices and sources</summary><div class="row"><button type="button" class="btn alt" data-md="-1">← Day before</button><span>${esc(k)}</span><button type="button" class="btn alt" data-md="1">Day after →</button></div>
+<p>${PP_MK.length} items, ${PP_MKDAYS.length} days planned. "soft" means the middle of a price range from guides, not a measured average.</p>
+<ul>${PP_MK.map(x=>`<li><b>${esc(x[1])}</b>, ${esc(x[2])}: <b>${peso(x[3])}</b>${x[6]==="soft"?" (soft)":""} · <a href="${esc(x[8])}" target="_blank" rel="noopener">${esc(x[7])}</a></li>`).join("")}</ul></details>`;
+}
+function mkWireLab(){main.querySelectorAll("[data-md]").forEach(b=>b.addEventListener("click",()=>{mkOff+=+b.dataset.md;magkano();scrollTo(0,0);}));}
+
+/* Which costs more? Pairs start far apart and get closer as the streak grows. One miss ends the run. */
+function mahal(){
+  clearT();document.title="Which costs more? · Para Po!";
+  const k=mkKey(),D=mkDay(k),hide=D.g.length<D.ids.length?D.ids:[]; /* don't give away today's 7 before they are played */
+  const pool=PP_MK.map(x=>MKI[x[0]]).filter(x=>!hide.includes(x.id));
+  let run=0,recent=[],over=false;
+  const best=()=>S.best.mahal||0,start=best();
+  function pair(){
+    const lo=run<3?2.5:run<7?1.6:run<12?1.3:1.12,hi=run<3?30:run<7?8:run<12?4:2.2;
+    let c=[];
+    for(const relax of [0,1,2]){
+      for(let a=0;a<pool.length;a++)for(let b=a+1;b<pool.length;b++){const A=pool[a],B=pool[b],q=Math.max(A.p,B.p)/Math.min(A.p,B.p);
+        if(q<lo||q>hi*(relax?3:1)||relax<2&&(recent.includes(A.id)||recent.includes(B.id)))continue;c.push([A,B]);}
+      if(c.length>3)break;
+    }
+    /* pick the item first so market goods, which are most of the pool, don't take over */
+    const gs=[...new Set(c.map(x=>x[0].g+"|"+x[1].g))],g=gs[Math.floor(Math.random()*gs.length)];c=c.filter(x=>x[0].g+"|"+x[1].g===g);
+    const p=c[Math.floor(Math.random()*c.length)];return Math.random()<.5?p:[p[1],p[0]];
   }
-  function end(){played();let note="";if(total>(S.best.magkano||0)){S.best.magkano=total;note=" · <b>New best!</b>";}save();
-    main.innerHTML=`<div class="game">${gameHead("Magkano?")}<div class="reveal"><div class="kick">YOUR SCORE</div><div class="big">${total}</div><div>out of 500${note}</div></div><div class="row"><button type="button" class="btn" id="again">Play again</button></div><p class="src">Prices are checked against the sources shown. Tell us if one changes.</p></div>`;
-    wireHome();$("#again").addEventListener("click",magkano);}
+  function ask(){
+    const P=pair();recent=[P[0].id,P[1].id,...recent].slice(0,10);
+    const win=P[0].p>P[1].p?0:1;
+    main.innerHTML=`<div class="awn" aria-hidden="true"></div><div class="tv mkw mh">${mkBar(`Best ${best()}`)}
+<div class="mhq"><h2>Which costs more?</h2><span class="mhrun">${run?`${run} in a row`:"Tap the pricier one"}</span></div>
+<div class="mhpair">${P.map((it,j)=>`${j?'<span class="mhor" aria-hidden="true">OR</span>':""}<button type="button" class="mhcard" data-j="${j}">${mkPic(it)}<span class="mhn"><b>${esc(it.n)}</b><small>${esc(it.u)}</small></span><span class="mhp" hidden></span></button>`).join("")}</div>
+<div class="mhres"><div class="tvmsg" id="msg" aria-live="polite"></div><div class="mkrow" id="act"></div></div></div><div class="counter2" aria-hidden="true"></div>`;
+    wireHome();awnDraw();
+    const C=[...main.querySelectorAll(".mhcard")];
+    C.forEach(b=>b.addEventListener("click",()=>{
+      const j=+b.dataset.j,ok=j===win,W=P[win],L=P[1-win];
+      C.forEach((x,n)=>{x.disabled=true;x.classList.add(n===win?"win":"lose");if(n===j&&!ok)x.classList.add("miss");const t=x.querySelector(".mhp");t.textContent=peso(P[n].p);t.hidden=false;});
+      if(ok){run++;if(run>best()){S.best.mahal=run;}}else over=true;
+      if(over)played();save();snd(ok?"right":"wrong");
+      main.querySelector(".mhrun").textContent=`${run} in a row`;main.querySelector(".mkright").textContent=`Best ${best()}`;
+      $("#msg").innerHTML=ok?`<b>Tama!</b> The difference is ${peso(W.p-L.p)}.`:`<b>Mali.</b> The difference is ${peso(W.p-L.p)}. ${run?`You got ${run} in a row${run>start?", your new best!":"."}`:"Try again!"}`;
+      $("#act").innerHTML=ok?`<button type="button" class="tvnext mkgo" id="nx">Next pair</button>`:`<button type="button" class="tvnext mkgo" id="nx">Play again</button>${run?`<button type="button" class="help" id="share"><b>Copy result</b></button>`:""}`;
+      const nx=$("#nx");nx.focus({preventScroll:true});nx.addEventListener("click",()=>{if(over){run=0;recent=[];return mahal();}snd("next");ask();});
+      const sh=$("#share");if(sh)sh.addEventListener("click",()=>{const t=`Magkano? Which costs more?\n${run} in a row\nplaypasada.com/parapo.html#mahal`;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{$("#msg").textContent="Copied. Paste it in your group chat!";},()=>{$("#msg").textContent=t;});});
+    }));
+  }
   ask();
 }
 
@@ -282,7 +385,7 @@ const MAINT=false; /* 2026-12-11: live with Filipino Trivia; other games show as
 function route(){
   const h=location.hash.slice(1);window.scrollTo(0,0);
   if(MAINT){clearT();main.innerHTML=`<div class="game" style="padding-top:40px"><div class="reveal"><div class="kick">UNDER MAINTENANCE</div><div class="w">Para Po!</div><p style="line-height:1.5">The minigames are being reworked with new games and a new look. Check back soon.</p></div><a class="btn" style="display:inline-flex;align-items:center;text-decoration:none" href="./">Back to the windshield</a></div>`;return;}
-  if(h==="tanong")tanongMenu();else hub(); /* only Filipino Trivia is open for now */
+  if(h==="tanong")tanongMenu();else if(h==="magkano"&&MK_OPEN)magkano();else if(h==="mahal"&&MK_OPEN)mahal();else hub(); /* Trivia is open; Magkano? opens with MK_OPEN */
 }
 window.addEventListener("hashchange",route);route();sndBar();
 /* arriving from the jeep door: the sunlight (painted before load by sun.js) fades and the store appears */

@@ -45,5 +45,5 @@ self.addEventListener("fetch", e => {
   const u = new URL(r.url);
   if (u.origin !== location.origin) return;           // CDN scripts and PeerJS are left alone
   if (r.mode === "navigate") return e.respondWith(page(e));
-  if (/\.(woff2|css|js|json|png|svg|ico|webmanifest)$/.test(u.pathname)) return e.respondWith(asset(e));
+  if (/\.(woff2|css|js|json|png|jpg|svg|ico|webmanifest)$/.test(u.pathname)) return e.respondWith(asset(e));
 });
