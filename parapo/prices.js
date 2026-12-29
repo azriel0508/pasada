@@ -86,7 +86,7 @@ const PP_MK=[
 ["fortuner","Toyota Fortuner","cheapest version, brand new",1775000,"List price, 2026.","big","ok","Expressway.ph Toyota price list 2026","https://www.expressway.ph/cars/toyota",3]
 ];
 /* one row per day from PP_MKEPOCH; only add rows at the end once live */
-const PP_MKEPOCH="2026-12-28";
+const PP_MKEPOCH="2026-12-29";
 const PP_MKDAYS=[
 ["siopao","turon","cabbage","tomato","wifi","iphone","elnido"],
 ["bcue","fries","latte","grapes","banana","meralco","oil"],

@@ -217,7 +217,7 @@ function review(k){
 
 /* ---------- Magkano?: photo price games. Prices, photos and daily sets are in prices.js ----------
    magkano = Today's 7: type the price, one guess each. mahal = Which costs more?: endless streak. */
-const MK_OPEN=LAB; /* set to true to open both games on the live site */
+const MK_OPEN=true; /* both price games are open on the live site */
 const MKI=Object.fromEntries((typeof PP_MK==="undefined"?[]:PP_MK).map(([id,n,u,p,note,g,conf,src,url,lv])=>[id,{id,n,u,p,note,g,conf,src,url,lv}]));
 const peso=n=>"₱"+Number(n).toLocaleString("en-PH");
 let mkOff=0;
