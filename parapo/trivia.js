@@ -2457,7 +2457,7 @@ const PP_TRIVIA=[
 "Palawan",
 "Samar",
 "Negros",
-"Most survive in Mounts Iglit–Baco National Park.",
+"Most survive in Mounts Iglit-Baco National Park.",
 "geo",
 "https://en.wikipedia.org/wiki/Tamaraw",
 "geo-008"
@@ -3521,7 +3521,7 @@ const PP_TRIVIA=[
 [
 3,
 "In which protected area do most surviving tamaraw live?",
-"Mounts Iglit–Baco National Park",
+"Mounts Iglit-Baco National Park",
 "Mount Kitanglad Natural Park",
 "Mount Isarog Natural Park",
 "Mount Malindang Natural Park",
@@ -6616,7 +6616,7 @@ const PP_TRIVIA=[
 ],
 [
 2,
-"\"Heneral Luna\" (2015) is about which general of the Philippine–American War?",
+"\"Heneral Luna\" (2015) is about which general of the Philippine-American War?",
 "Antonio Luna",
 "Gregorio del Pilar",
 "Emilio Aguinaldo",
