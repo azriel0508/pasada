@@ -25,14 +25,14 @@
 "Maxine Medina|Maria Mika Maxine Medina",
 "Rachel Peters|Rachel Louise Peters",
 "Gazini Ganados|Gazini",
-"Chelsea Manalo",
-"Celeste Cortesi",
+"Chelsea Manalo|Chelsea",
+"Celeste Cortesi|Celeste",
 "Beatrice Gomez|Beatrice Luigi Gomez|Bea Gomez",
 "Miriam Quiambao",
 "Mary Jean Lastimosa|MJ Lastimosa"
 ],
 "R": [
-"Bea Millan-Windorski|Bea Windorski",
+"Bea Millan-Windorski|Bea Windorski|Bea Millan",
 "Charlene Gonzales|Charlene Gonzalez|Charlene Gonzales-Muhlach",
 "Pilar Pilapil|Pilar Delilah Pilapil",
 "Abbygale Arenas|Abby Arenas",
@@ -114,7 +114,8 @@
 "Megan Young",
 "Gloria Diaz",
 "Margie Moran",
-"Venus Raj"
+"Venus Raj",
+"Bea Millan-Windorski|Bea Windorski|Bea Millan"
 ],
 "S": [
 "Kylie Verzosa",
@@ -145,13 +146,14 @@
 "Aurora Pijuan",
 "Karen Gallman",
 "Nicole Borromeo",
-"Pauline Amelinckx"
+"Pauline Amelinckx",
+"Myrna Esguerra"
 ],
 "D": [
 "Cindy Obeñita|Cinderella Obeñita",
 "Maureen Montagne",
 "Ann Colis",
-"Alexie Brooks",
+"Alexie Brooks|Alexie Brookes",
 "Yllana Aduana|Yllana Marie Aduana",
 "Evangeline Pascual",
 "Sandra Seifert",
@@ -162,7 +164,11 @@
 "Parul Shah",
 "Desiree Verdadero",
 "Rosario Silayan|Chat Silayan",
-"Dia Mate"
+"Dia Mate|Deanna Marie Mate",
+"Apriel Smith|Apriel Deguilmo Smith",
+"Chelsea Fernandez",
+"Tarah Valencia",
+"Kathleen Paton"
 ],
 "K": [
 "Lalaine Bennett",
@@ -181,7 +187,18 @@
 "Jasmin Bungay",
 "Anna Lakrini|Annalena Lakrini",
 "Emmanuelle Camcam",
-"Cynthia Thomalla"
+"Cynthia Thomalla",
+"Jamie Casiño",
+"Anita Rose Gomez",
+"Xena Ramos",
+"Alyssa Villariña|Alyssa Mildred Villariña",
+"Alessandra David",
+"Charyzah Esparrago",
+"Paula Vitug",
+"Francine Tajanlangit",
+"Arianna Pantaleon",
+"Christine Eds Enero",
+"Krishan Alerre|Krishan Pauline Alerre"
 ]
 },
 "close": {},
@@ -189,7 +206,10 @@
 "https://en.wikipedia.org/wiki/List_of_Filipino_beauty_pageant_winners",
 "https://list.fandom.com/wiki/Philippines_at_major_beauty_pageants",
 "https://www.gmanetwork.com/news/lifestyle/content/970262/8-filipinos-who-brought-glory-to-the-philippines-in-2025/story",
-"https://www.philstar.com/headlines/2026/12/17/2577438/australia-miss-earth-2026-philippines-wins-water-title"
+"https://www.philstar.com/headlines/2026/12/17/2577438/australia-miss-earth-2026-philippines-wins-water-title",
+"https://tribune.net.ph/2026/12/29/year-ender-a-historic-time-for-international-pageant-victories",
+"https://manilastandard.net/columns/crowning-glory",
+"https://www.sunstar.com.ph/cebu/bea-millan-windorski-finishes-as-3rd-runner-up-at-miss-universe-2026"
 ]
 },
 {
@@ -278,28 +298,32 @@
 ],
 "tiers": {
 "P": [
-"Ever Bilena",
-"BLK|BLK Cosmetics",
+"Ever Bilena|EB",
+"BLK|BLK Cosmetics|BLK by Anne Curtis",
 "Sunnies Face|Sunnies",
 "Vice Cosmetics|Vice",
 "Careline",
-"Happy Skin|Happy Skin Cosmetics"
+"Happy Skin|Happy Skin Cosmetics|Generation Happy Skin"
 ],
 "S": [
 "Colourette|Colourette Cosmetics",
-"GRWM|GRWM Cosmetics",
+"GRWM|GRWM Cosmetics|Get Ready With Me",
 "Belo|Belo Essentials",
 "Brilliant Skin|Brilliant",
 "Rosmar",
 "Issy|Issy and Co",
-"Human Nature",
+"Human Nature|Human Heart Nature",
 "Maxi-Peel|Maxipeel",
 "RDL",
 "Silka",
-"Likas Papaya|Likas",
+"Likas Papaya|Likas|Likas Papaya Soap",
 "Eskinol",
-"Kojie San|Kojie",
-"Nichido"
+"Kojie San|Kojie|Kojiesan Soap",
+"Nichido",
+"iWhite|iWhite Korea",
+"GlutaMAX",
+"Myra|Myra E",
+"Dear Face"
 ],
 "R": [
 "Teviant",
@@ -315,7 +339,21 @@
 "Block & White|Block and White",
 "GT Cosmetics",
 "Detail|Detail Cosmetics",
-"Frontrow"
+"Frontrow",
+"Pink Sugar",
+"Lucky Beauty",
+"Suesh",
+"Seoul White",
+"Royale",
+"Psalmstre|New Placenta",
+"Zenutrients",
+"V&M Naturals",
+"Squad Cosmetics",
+"Pretty Secret",
+"Ryx|Ryx Skincerity",
+"Sereese",
+"Dermplus",
+"Extraderm"
 ],
 "D": [
 "Dermorepubliq",
@@ -337,7 +375,8 @@
 "src": [
 "https://skinsort.com/brands/filipino-skincare-brands",
 "https://www.smsupermalls.com/features/best-makeup-brands-in-the-philippines/",
-"https://shopee.ph/blog/best-local-makeup-brands-philippines/"
+"https://shopee.ph/blog/best-local-makeup-brands-philippines/",
+"https://www.gmanetwork.com/entertainment/showbiznews/list-local-beauty-brands-worth-your-money/78622"
 ]
 },
 {
@@ -350,22 +389,28 @@
 "strip": [],
 "tiers": {
 "P": [
-"Michael Cinco",
-"Rajo Laurel",
-"Francis Libiran",
-"Monique Lhuillier",
-"Pitoy Moreno|Jose Moreno"
+"Michael Cinco|Cinco",
+"Rajo Laurel|Rajo",
+"Francis Libiran|Libiran",
+"Monique Lhuillier|Lhuillier",
+"Pitoy Moreno|Jose Moreno|Pitoy"
 ],
 "S": [
-"Michael Leyva",
-"Mak Tumang",
+"Michael Leyva|Leyva",
+"Mak Tumang|Tumang",
 "Inno Sotto",
-"Furne One|Furne Amato",
-"Josie Natori",
+"Furne One|Furne Amato|Amato",
+"Josie Natori|Natori",
 "Randy Ortiz",
 "Ben Farrales",
 "Oliver Tolentino",
-"Veejay Floresca"
+"Veejay Floresca",
+"Renee Salud",
+"Albert Andrada",
+"Leo Almodal",
+"Vania Romoff",
+"Kenneth Barlis",
+"Rocky Gathercole"
 ],
 "R": [
 "Mich Dulce",
@@ -382,7 +427,16 @@
 "Jojie Lloren",
 "Lulu Tan-Gan",
 "Kermit Tesoro",
-"Rafé Totengco|Rafe Totengco|Rafe"
+"Rafé Totengco|Rafe Totengco|Rafe",
+"Ehrran Montoya",
+"Barge Ramos",
+"Pepito Albert",
+"Cesar Gaupo",
+"Bea Valdes",
+"Happy Andrada",
+"Neric Beltran",
+"Chito Vijandre",
+"Louis Claparols"
 ],
 "D": [
 "Salvacion Lim Higgins|Slim|Slim Higgins",
@@ -396,7 +450,13 @@
 "Martin Bautista",
 "Amina Aranaz|Amina Aranaz-Alunan",
 "Patty Eustaquio",
-"Jun Escario"
+"Jun Escario",
+"Anthony Ramirez",
+"Jeannie Goulbourn",
+"Val Taguba",
+"Benj Leguiab|Benj Leguiab IV",
+"Jaggy Glarino",
+"Len Cabili|Filip+Inna"
 ],
 "K": [
 "Pacita Longos",
@@ -425,7 +485,9 @@
 "src": [
 "https://en.wikipedia.org/wiki/Fashion_and_clothing_in_the_Philippines",
 "https://philstar.com/lifestyle/fashion-and-beauty/2009/05/13/466561/metro-pays-tribute-100-filipino-designers",
-"https://old.preview.ph/fashion/fashion-designers-old-manila-lfrm3-sa00208-20180925-src-tcph"
+"https://old.preview.ph/fashion/fashion-designers-old-manila-lfrm3-sa00208-20180925-src-tcph",
+"https://www.pressreader.com/philippines/philippine-daily-inquirer-1109/20161223/282084866458690",
+"https://www.wikipedia.org/wiki/Category:Filipino_fashion_designers"
 ]
 },
 {
@@ -440,39 +502,45 @@
 ],
 "tiers": {
 "P": [
-"Barong Tagalog|Barong",
+"Barong Tagalog|Barong|Barong Pilipino",
 "Baro't Saya|Baro at Saya",
-"Terno",
-"Bahag",
-"Salakot",
-"Bakya",
+"Terno|Butterfly Sleeves|Butterfly Sleeve Dress",
+"Bahag|G-string|Loincloth",
+"Salakot|Salacot",
+"Bakya|Wooden Clogs|Bakya Clogs",
 "Malong"
 ],
 "S": [
 "Saya",
 "Baro",
 "Kimona",
-"Filipiniana|Filipiniana dress",
+"Filipiniana|Filipiniana dress|Filipiniana Gown",
 "Maria Clara|Maria Clara gown|Traje de Mestiza",
 "Tapis",
-"Camisa de Chino",
+"Camisa de Chino|Kamisa de Chino|Kamiseta de Tsino",
 "Pañuelo|Panyuelo",
-"Abaniko|Abanico",
+"Abaniko|Abanico|Pamaypay",
 "Patadyong"
 ],
 "R": [
 "Alampay",
 "Balintawak",
-"Camisa|Camiseta|Camison",
-"Salawal|Salaual",
+"Camisa|Camiseta|Camison|Kamisa|Kamiseta",
+"Salawal|Salaual|Sawal|Sawwal",
 "Putong",
 "Tubao",
 "Barong mahaba",
 "Amerikana|Americana",
 "Payneta|Peineta",
-"Tsinelas",
+"Tsinelas|Chinelas|Slippers",
 "Anahaw hat|Buri hat",
-"Buntal hat"
+"Buntal hat",
+"Sablay",
+"Alpargatas",
+"Mantilla|Belo",
+"Lingling-o",
+"Tamborin",
+"Pis Syabit"
 ],
 "D": [
 "Pudong",
@@ -516,20 +584,20 @@
 ],
 "tiers": {
 "P": [
-"Piña|Pina cloth|Pineapple fiber",
+"Piña|Pina cloth|Pineapple fiber|Pinya",
 "Abaca|Abaka",
-"T'nalak|Tinalak",
-"Inabel|Abel|Abel Iloco"
+"T'nalak|Tinalak|T'boli T'nalak",
+"Inabel|Abel|Abel Iloco|Abel Iloko"
 ],
 "S": [
 "Jusi|Husi",
 "Hablon",
-"Yakan|Yakan weave",
+"Yakan|Yakan weave|Yakan Cloth Weaving",
 "Sinamay",
 "Binakol|Binakul|Binakel",
 "Inaul",
 "Pis Syabit",
-"Cotton",
+"Cotton|Koton",
 "Ifugao weave",
 "Kalinga weave"
 ],
@@ -546,7 +614,14 @@
 "Buntal",
 "Piña-seda|Pina silk",
 "Mindanao silk",
-"Bontoc weave"
+"Bontoc weave",
+"Silk|Seda",
+"Raffia|Rapia",
+"Ramie",
+"Maguey",
+"Buri|Buri Fiber",
+"Hinabol",
+"Pandan|Pandan Fiber"
 ],
 "D": [
 "Tabih",
@@ -566,7 +641,7 @@
 "Kambut",
 "Piña calado|Calado",
 "Banaca",
-"Barkcloth|Bark cloth",
+"Barkcloth|Bark cloth|Tapa",
 "Cambaya",
 "Guingon|Guingón"
 ]

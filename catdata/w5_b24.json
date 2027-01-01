@@ -9,23 +9,27 @@
 "strip": [],
 "tiers": {
 "P": [
-"Bruno Mars",
+"Bruno Mars|Peter Hernandez",
 "Olivia Rodrigo",
 "Lea Salonga",
 "Arnel Pineda",
-"apl.de.ap|apl|Allan Pineda Lindo",
+"apl.de.ap|apl|Allan Pineda Lindo|Apl de App|Allan Pineda",
 "H.E.R.|HER|Gabriella Wilson"
 ],
 "S": [
 "Jessica Sanchez",
 "Bella Poarch",
-"Jake Zyrus|Charice|Charice Pempengco",
+"Jake Zyrus|Charice|Charice Pempengco|Charisse Pempengco|Charise",
 "Nicole Scherzinger",
 "Vanessa Hudgens",
 "Darren Criss",
-"Sophia Laforteza|Sophia",
+"Sophia Laforteza|Sophia|Sophia Katseye",
 "Billy Crawford",
-"Beabadoobee|Bea Kristi"
+"Beabadoobee|Bea Kristi|Beatrice Laus",
+"Sofronio Vasquez|Sofronio",
+"Marcelito Pomoy",
+"Tia Carrere",
+"Bailey May"
 ],
 "R": [
 "Saweetie",
@@ -39,7 +43,37 @@
 "Steve Lacy",
 "Jasmine Trias",
 "Ruby Ibarra",
-"Rachelle Ann Go"
+"Rachelle Ann Go",
+"Chanty|Chantal Videla",
+"Angelica Hale",
+"Peter Rosalita",
+"Roland Abante",
+"Rose Fostanes",
+"4th Impact|Fourth Impact",
+"Alisah Bonaobra",
+"Isa Briones",
+"Jon Jon Briones",
+"Conrad Ricamora",
+"Jose Llana",
+"Ali Ewoldt",
+"Paolo Montalban",
+"Ashley Argota",
+"Anna Maria Perez de Tagle",
+"Lalaine|Lalaine Vergara",
+"Jasmine V|Jasmine Villegas",
+"AJ Rafael",
+"Jeremy Passion",
+"Gabe Bondoc",
+"Legaci",
+"The Filharmonic",
+"Manila Grey",
+"Bambu",
+"DJ Babu|Babu",
+"June Millington|Fanny",
+"Josephine Banig Roberto|Banig",
+"Rocky Fellers",
+"Charmaine Clamor",
+"Troy Laureta"
 ],
 "D": [
 "Gehlee Dangca|Gehlee",
@@ -81,7 +115,8 @@
 "https://en.wikipedia.org/wiki/List_of_Filipino_Americans",
 "https://en.wikipedia.org/wiki/List_of_Filipino_Canadians",
 "https://en.wikipedia.org/wiki/Filipino_Australian",
-"https://www.abs-cbn.com/entertainment/2024/3/27/more-pinoys-join-k-pop-industry-as-unis-debuts-1637"
+"https://www.abs-cbn.com/entertainment/2024/3/27/more-pinoys-join-k-pop-industry-as-unis-debuts-1637",
+"https://en.wikipedia.org/wiki/Chanty_(singer)"
 ]
 },
 {
@@ -160,22 +195,26 @@
 "strip": [],
 "tiers": {
 "P": [
-"Jordan Clarkson",
+"Jordan Clarkson|JC Clarkson",
 "Jalen Green",
 "Nonito Donaire",
 "Wesley So",
-"Erik Spoelstra"
+"Erik Spoelstra|Spo|Coach Spo"
 ],
 "S": [
 "Dylan Harper",
 "Tim Lincecum",
 "Brandon Vera",
 "Jason Day",
-"Leylah Fernandez|Leylah Annie Fernandez",
+"Leylah Fernandez|Leylah Annie Fernandez|Layla Fernandez",
 "Brian Viloria",
 "J.J. Spaun|Spaun",
 "Jared McCain",
-"Mark Muñoz"
+"Mark Muñoz",
+"Dave Bautista|Batista|Bautista",
+"Yuka Saso",
+"Kai Sotto",
+"Neil Etheridge"
 ],
 "R": [
 "Roman Gabriel",
@@ -187,9 +226,26 @@
 "Doug Baldwin",
 "Natalie Coughlin",
 "Kyla Ross",
-"Allisen Corpuz",
+"Allisen Corpuz|Alison Corpuz",
 "Lee Kiefer",
-"Ron Harper Jr."
+"Ron Harper Jr.",
+"Thirdy Ravena",
+"Kiefer Ravena",
+"Bobby Ray Parks|Ray Parks",
+"Dwight Ramos",
+"AJ Edu",
+"Jaja Santiago|Sachi Minowa",
+"Bryan Bagunas",
+"Marck Espejo",
+"Jimmy Alapag",
+"Gerrit Holtmann",
+"Jefferson Tabinas",
+"Alex Pagulayan",
+"Cecil Mamiit",
+"Treat Huey",
+"Ana Julaton",
+"TJ Perkins|TJP",
+"Jason Bartlett"
 ],
 "D": [
 "J.J. Celski|Celski",
@@ -230,7 +286,9 @@
 "src": [
 "https://en.wikipedia.org/wiki/List_of_Filipino_American_sportspeople",
 "https://en.wikipedia.org/wiki/List_of_Filipino_Canadians",
-"https://en.wikipedia.org/wiki/Filipino_Australian"
+"https://en.wikipedia.org/wiki/Filipino_Australian",
+"https://nba.onesports.ph/read/nba-fil-ams-jordan-clarkson-dylan-harper-jalen-green",
+"https://mb.com.ph/2024/8/17/call-her-sachi-minowa-jaja-santiago-now-a-naturalized-japanese"
 ]
 },
 {
@@ -255,35 +313,53 @@
 "P": [
 "Our Lady of Manaoag|Manaoag",
 "Our Lady of Fatima|Fatima",
-"Our Lady of Perpetual Help|Perpetual Help|Mother of Perpetual Help|Perpetual Succour",
+"Our Lady of Perpetual Help|Perpetual Help|Mother of Perpetual Help|Perpetual Succour|Perpetual Succor|Ina ng Laging Saklolo|Laging Saklolo",
 "Our Lady of Lourdes|Lourdes",
-"Our Lady of Peñafrancia|Peñafrancia|Ina",
+"Our Lady of Peñafrancia|Peñafrancia|Ina|Nuestra Senora de Penafrancia Naga",
 "Our Lady of Guadalupe|Guadalupe"
 ],
 "S": [
-"Our Lady of Peace and Good Voyage|Our Lady of Antipolo|Antipolo|Paz y Buen Viaje",
-"Immaculate Conception|Inmaculada Concepcion",
-"Our Lady of the Rosary|Rosary|Rosario|Santo Rosario",
+"Our Lady of Peace and Good Voyage|Our Lady of Antipolo|Antipolo|Paz y Buen Viaje|Good Voyage",
+"Immaculate Conception|Inmaculada Concepcion|Purisima Concepcion|Purisima",
+"Our Lady of the Rosary|Rosary|Rosario|Santo Rosario|Holy Rosary",
 "Our Lady of Mount Carmel|Mount Carmel|Carmel|Carmen",
-"Our Lady of Sorrows|Sorrows|Dolores|Mater Dolorosa",
+"Our Lady of Sorrows|Sorrows|Dolores|Mater Dolorosa|Seven Sorrows|Hapis",
 "Our Lady of the Pillar|Pillar|Pilar",
 "Our Lady of La Naval|La Naval|Naval",
 "Our Lady of the Assumption|Assumption|Asuncion",
-"Our Lady of the Miraculous Medal|Miraculous Medal"
+"Our Lady of the Miraculous Medal|Miraculous Medal",
+"Immaculate Heart of Mary",
+"Our Lady Undoer of Knots",
+"Rosa Mystica"
 ],
 "R": [
 "Our Lady of Piat|Piat",
 "Our Lady of Caysasay|Caysasay",
-"Our Lady of the Candles|Candelaria",
+"Our Lady of the Candles|Candelaria|Candelaria of Jaro",
 "Our Lady of Consolation|Consolacion|Consolation",
 "Our Lady of Remedies|Remedios|Remedies",
 "Mediatrix of All Grace|Mediatrix|Our Lady of Lipa",
 "Our Lady of Charity|Charity|Caridad",
-"Mary Help of Christians|Help of Christians",
+"Mary Help of Christians|Help of Christians|Auxilium Christianorum",
 "Divine Shepherdess|Divina Pastora",
 "Our Lady of Mercy|Mercy|Merced",
 "Our Lady of the Abandoned|Abandoned|Desamparados",
-"Our Lady of Simala|Simala"
+"Our Lady of Simala|Simala",
+"Our Lady of EDSA|Queen of Peace",
+"Our Lady of Biglang Awa",
+"Our Lady of Montserrat",
+"Our Lady of Grace|Gracia",
+"Our Lady of Hope|Esperanza",
+"Our Lady of Victory|Victories",
+"Stella Maris|Star of the Sea",
+"Our Lady of the Poor|Banneux",
+"Our Lady of La Salette",
+"Our Lady of the Visitation",
+"Our Lady of the Nativity",
+"Our Lady of Cotta",
+"Mother of God|Theotokos",
+"Our Lady of Medjugorje",
+"Our Lady of Schoenstatt"
 ],
 "D": [
 "Our Lady of Turumba|Turumba",
@@ -425,10 +501,11 @@
 "New Year's Day|New Year|Bagong Taon",
 "Independence Day|Araw ng Kalayaan|Kalayaan",
 "Good Friday|Biyernes Santo",
-"All Saints' Day|Undas|All Saints|Todos los Santos",
-"Valentine's Day|Valentines",
+"All Saints' Day|Undas|All Saints|Todos los Santos|Araw ng mga Patay",
+"Valentine's Day|Valentines|Araw ng mga Puso|Hearts Day",
 "Rizal Day",
-"Labor Day"
+"Labor Day|Araw ng Paggawa|Mayo Uno",
+"Holy Week|Semana Santa|Mahal na Araw"
 ],
 "S": [
 "Maundy Thursday|Huwebes Santo",
@@ -438,28 +515,40 @@
 "Christmas Eve|Noche Buena",
 "New Year's Eve|Last Day of the Year",
 "Araw ng Kagitingan|Day of Valor|Bataan Day",
-"Mother's Day",
-"Father's Day",
+"Mother's Day|Araw ng mga Ina",
+"Father's Day|Araw ng mga Ama",
 "Black Saturday|Sabado de Gloria",
-"Easter Sunday|Easter|Pasko ng Pagkabuhay"
+"Easter Sunday|Easter|Pasko ng Pagkabuhay",
+"EDSA People Power Revolution|EDSA|People Power|EDSA Revolution|EDSA People Power"
 ],
 "R": [
 "Chinese New Year",
 "Eid al-Fitr|Eid'l Fitr|Eidul Fitr|Hari Raya Puasa",
 "Eid al-Adha|Eid'l Adha|Eidul Adha",
-"Immaculate Conception|December 8",
+"Immaculate Conception|December 8|Immaculada Concepcion",
 "Palm Sunday|Linggo ng Palaspas",
-"Teachers' Day",
+"Teachers' Day|World Teachers' Day",
 "Three Kings|Epiphany|Tatlong Hari",
 "Buwan ng Wika|Linggo ng Wika",
 "Halloween",
 "Santo Niño|Sto. Nino",
 "Ash Wednesday",
-"Flores de Mayo|Santacruzan"
+"Flores de Mayo|Santacruzan",
+"Lent|Kuwaresma|Cuaresma",
+"Holy Wednesday|Miyerkules Santo",
+"April Fools' Day",
+"Friendship",
+"Family",
+"Lapu-Lapu|Victory at Mactan",
+"Environment|World Environment",
+"Arbor",
+"Youth",
+"Mid-Autumn Festival|Mooncake Festival",
+"San Juan|St. John the Baptist"
 ],
 "D": [
 "Flag Day|National Flag Day",
-"Children's Day",
+"Children's Day|National Children's Month",
 "Grandparents' Day",
 "Black Nazarene|Traslacion",
 "Ramadan",
@@ -467,7 +556,14 @@
 "Nutrition Month",
 "Women's Day",
 "Earth Day",
-"United Nations Day|UN Day"
+"United Nations Day|UN Day",
+"Siblings",
+"Nurses",
+"Doctors",
+"Press Freedom",
+"Water",
+"Women's Month",
+"Pentecost"
 ],
 "K": [
 "Amun Jadid|Islamic New Year",
@@ -569,24 +665,30 @@
 "strip": [],
 "tiers": {
 "P": [
-"Fireworks|Paputok|Firecrackers",
-"12 Round Fruits|Round Fruits|12 Fruits|Fruits",
-"Torotot|Party Horn",
-"Jumping|Jump|Talon",
+"Fireworks|Paputok|Firecrackers|Putok",
+"12 Round Fruits|Round Fruits|12 Fruits|Fruits|Prutas|12 Prutas|Bilog na Prutas",
+"Torotot|Party Horn|Trumpet",
+"Jumping|Jump|Talon|Tumalon|Lundag",
 "Polka Dots|Wearing Polka Dots",
-"Media Noche"
+"Media Noche|Food|Handa|Noche|Prepare Food|Cooking|Salu-salo|Feast",
+"Making Noise|Noise|Mag-ingay|Ingay|Noisemakers"
 ],
 "S": [
-"Coins in Pockets|Coins|Barya|Jingling Coins",
+"Coins in Pockets|Coins|Barya|Jingling Coins|Money|Pera",
 "Banging Pots and Pans|Pots and Pans|Kaldero|Banging Pots",
 "Opening Doors and Windows|Open Windows|Open Doors",
 "Turning On All Lights|Lights On",
 "Pancit|Long Noodles",
 "Countdown",
-"Lusis|Sparklers",
+"Lusis|Sparklers|Luces",
 "Watusi",
 "Car Horns|Revving Engines|Busina",
-"New Year's Resolution|Resolution"
+"New Year's Resolution|Resolution",
+"Ham|Hamon",
+"Queso de Bola|Keso de Bola",
+"Spaghetti",
+"Fruit Salad",
+"Lucky Charms|Charms|Feng Shui"
 ],
 "R": [
 "Kwitis|Skyrocket",
@@ -600,7 +702,18 @@
 "No Chicken|Avoid Chicken",
 "Loud Music|Karaoke|Videoke",
 "Paying Debts|Pay Debts",
-"Cleaning the House|General Cleaning"
+"Cleaning the House|General Cleaning",
+"New Clothes|Wearing New Clothes|Bagong Damit",
+"Going to Mass|Mass|Misa|Church",
+"Greeting Each Other|Greetings|Batian",
+"Party|Celebrate",
+"Drinking|Inuman",
+"Lechon",
+"Barbecue",
+"Lumpia",
+"Leche Flan",
+"Taking Photos|Pictures|Selfie",
+"New Calendar|Calendar"
 ],
 "D": [
 "Money in Wallet|Full Wallet",
@@ -611,7 +724,12 @@
 "Boga|Bamboo Cannon|Kawayang Kanyon",
 "Five Star|5 Star",
 "Piccolo",
-"Family Prayer|Prayer"
+"Family Prayer|Prayer",
+"Party Poppers|Poppers",
+"Confetti",
+"Roman Candle",
+"Rebentador",
+"Hotdogs on Stick|Hotdog"
 ],
 "K": [
 "Goodbye Philippines",
@@ -711,11 +829,11 @@
 "strip": [],
 "tiers": {
 "P": [
-"Saudi Arabia|Saudi|KSA",
-"United States|USA|US|America",
+"Saudi Arabia|Saudi|KSA|Kingdom of Saudi Arabia|Saudi Arab",
+"United States|USA|US|America|United States of America|Estados Unidos",
 "Hong Kong|HK",
 "United Arab Emirates|UAE|Dubai|Abu Dhabi|Emirates",
-"Japan",
+"Japan|Nippon",
 "Canada",
 "Qatar",
 "Kuwait",
@@ -725,8 +843,8 @@
 "Italy",
 "Taiwan",
 "Australia",
-"United Kingdom|UK|England|Great Britain",
-"South Korea|Korea",
+"United Kingdom|UK|England|Great Britain|Britain",
+"South Korea|Korea|SoKor",
 "Malaysia",
 "Israel",
 "Bahrain",
@@ -748,7 +866,37 @@
 "Austria",
 "Switzerland",
 "Guam",
-"Papua New Guinea|PNG"
+"Papua New Guinea|PNG",
+"Hungary",
+"Romania",
+"Croatia",
+"Portugal",
+"Iceland",
+"Slovenia",
+"Slovakia",
+"Lithuania",
+"Luxembourg",
+"India",
+"Egypt",
+"Iran",
+"Yemen",
+"Sudan",
+"Myanmar|Burma",
+"Laos",
+"Timor-Leste|East Timor",
+"Mongolia",
+"Equatorial Guinea",
+"Kenya",
+"Tanzania",
+"Ghana",
+"Morocco",
+"Azerbaijan",
+"Mexico",
+"Brazil",
+"Bahamas",
+"Bermuda",
+"Cayman Islands",
+"Fiji"
 ],
 "D": [
 "Cyprus",

@@ -9,23 +9,24 @@
 "strip": [],
 "tiers": {
 "P": [
-"Marina Summers",
+"Marina Summers|Marina",
 "Precious Paula Nicole|Precious Paula|Paula Nicole",
-"Taylor Sheesh",
-"Manila Luzon",
+"Taylor Sheesh|Taylor",
+"Manila Luzon|Manila",
 "Brigiding"
 ],
 "S": [
-"Eva Le Queen",
+"Eva Le Queen|Eva",
 "Viñas DeLuxe|Vinas",
 "Minty Fresh",
 "Lady Morgana",
 "Captivating Katkat|Katkat",
 "Arizona Brandy",
-"Jiggly Caliente",
+"Jiggly Caliente|Jiggly",
 "Ongina",
 "Hana Beshie",
-"Bernie"
+"Bernie",
+"Pura Luka Vega|Pura"
 ],
 "R": [
 "Xilhouete|Silhouette",
@@ -43,7 +44,10 @@
 "Prince",
 "Naia",
 "Deja",
-"Barbie-Q"
+"Barbie-Q",
+"Angel Galang",
+"Lady Gagita|Gagita",
+"Kyne"
 ],
 "D": [
 "Astrid Mercury",
@@ -61,15 +65,15 @@
 "Manza",
 "Maureen Biology",
 "Merckz",
-"Valeria",
+"Valeria|Valeria Ortega",
 "Shewarma",
 "Maria Cristina",
 "Mrs Tan Moi"
 ],
 "K": [
-"Bhorj Gum",
+"Bhorj Gum|Bhorj",
 "Bombalicious Eklaver|Bombalicious",
-"Ghulli Ghush",
+"Ghulli Ghush|Ghulli",
 "Dixxxy Decoy",
 "Misua",
 "Marlyn"
@@ -79,7 +83,8 @@
 "src": [
 "https://en.wikipedia.org/wiki/Drag_Race_Philippines",
 "https://en.wikipedia.org/wiki/Drag_Race_Philippines_season_4",
-"https://en.wikipedia.org/wiki/Drag_Den"
+"https://en.wikipedia.org/wiki/Drag_Den",
+"https://www.dzrh.com.ph/post/drag-race-ph-season-4-makes-a-splash-reveals-its-12-queens"
 ]
 },
 {
@@ -100,7 +105,7 @@
 ],
 "S": [
 "Sugar Mercado|Sugar",
-"Izzy Trazona|Izzy",
+"Izzy Trazona|Izzy|Izzy Trazona-Aragon",
 "Che-Che Tolentino",
 "Cheryl Genove",
 "Evette Pabalan|Evette",
@@ -182,24 +187,25 @@
 "strip": [],
 "tiers": {
 "P": [
-"Vic Sotto|Bossing",
-"Joey de Leon",
+"Vic Sotto|Bossing|Vic",
+"Joey de Leon|Joey",
 "Allan K",
-"Jose Manalo",
+"Jose Manalo|Jose",
 "Wally Bayola|Wally",
 "Maine Mendoza|Yaya Dub|Maine"
 ],
 "S": [
-"Paolo Ballesteros",
-"Alden Richards",
+"Paolo Ballesteros|Paolo",
+"Alden Richards|Alden",
 "Ryzza Mae Dizon|Ryzza Mae|Aling Maliit",
-"Pauleen Luna|Pauleen Sotto",
-"Ryan Agoncillo",
+"Pauleen Luna|Pauleen Sotto|Pauleen",
+"Ryan Agoncillo|Ryan",
 "Jimmy Santos",
 "Ruby Rodriguez",
 "Anjo Yllana",
 "Aiza Seguerra|Ice Seguerra",
-"Michael V|Bitoy"
+"Michael V|Bitoy",
+"Ai-Ai delas Alas|Ai Ai"
 ],
 "R": [
 "Pia Guanio",
@@ -215,7 +221,10 @@
 "Atasha Muhlach|Atasha",
 "Ciara Sotto",
 "Marian Rivera",
-"Sebastian Benedict|Baste"
+"Sebastian Benedict|Baste",
+"Isabelle Daza",
+"Gladys Guevarra|Chuchay",
+"Rio Diaz"
 ],
 "D": [
 "Chiqui Hollmann|Chiqui Hollman",
@@ -229,7 +238,9 @@
 "Julia Barretto",
 "Patricia Tumulak",
 "Sam YG",
-"Daiana Menezes"
+"Daiana Menezes",
+"Yasser Marta",
+"Winwyn Marquez|Winwyn"
 ],
 "K": [
 "Alexa Miro",
@@ -549,7 +560,13 @@
 "Barbie Forteza",
 "Miles Ocampo",
 "Jillian Ward",
-"Judy Ann Santos|Juday"
+"Judy Ann Santos|Juday",
+"Sarah Geronimo",
+"Miguel Tanfelix",
+"Bianca Umali",
+"Kiray Celis|Kiray",
+"Anne Curtis",
+"Billy Crawford|Billy Joe Crawford"
 ],
 "R": [
 "Matet de Leon",
@@ -571,7 +588,31 @@
 "Jane Oineza",
 "Nathaniel Britt",
 "Joshua Dionisio",
-"Bea Binene"
+"Bea Binene",
+"Lea Salonga",
+"Sheryl Cruz",
+"Kyline Alcantara|Kyline",
+"Isabelle de Leon",
+"Empress Schuck|Empress",
+"Ian Veneracion",
+"Patrick Garcia",
+"Paolo Contis",
+"Stefano Mori",
+"Jana Agoncillo|Ningning",
+"Xia Vigor",
+"Euwenn Mikaell|Euwenn",
+"Raphael Landicho",
+"Marco Masa",
+"Baste|Sebastian Benedict",
+"Grae Fernandez",
+"Louise Abuel",
+"Manilyn Reynes",
+"CJ Navato",
+"Clarence Delgado",
+"Rhed Bustamante",
+"Mona Louise Rey",
+"Eliza Pineda",
+"John Manalo"
 ],
 "D": [
 "Boy Alano",
@@ -627,7 +668,18 @@
 "Piolo Pascual",
 "Fernando Poe Jr|FPJ",
 "John Lloyd Cruz",
-"Jaya"
+"Jaya",
+"Alden Richards",
+"Coco Martin",
+"Dingdong Dantes",
+"Vic Sotto|Bossing",
+"Anne Curtis",
+"Kim Chiu",
+"Daniel Padilla",
+"Francis Magalona|Francis M",
+"Ai-Ai delas Alas|Ai Ai",
+"Julie Anne San Jose",
+"Jennylyn Mercado"
 ],
 "R": [
 "Imelda Papin",
@@ -645,7 +697,25 @@
 "Jose Mari Chan",
 "Freddie Aguilar",
 "April Boy Regino",
-"Jolina Magdangal"
+"Jolina Magdangal",
+"Morissette Amon|Morissette",
+"KZ Tandingan",
+"Jona Viray|Jona",
+"Yeng Constantino",
+"Kris Aquino",
+"Boy Abunda",
+"German Moreno|Kuya Germs",
+"Rico J Puno",
+"Hajji Alejandro",
+"Andrew E",
+"Willie Revillame",
+"Jillian Ward",
+"Sheryn Regis",
+"Dulce",
+"Darren Espanto",
+"Rachelle Ann Go",
+"Vina Morales",
+"Jessa Zaragoza"
 ],
 "D": [
 "Victor Wood",

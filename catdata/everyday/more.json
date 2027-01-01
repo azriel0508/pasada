@@ -1,0 +1,1865 @@
+{
+"province": {
+"add": {},
+"alias": {
+"Negros Occidental": "Occidental Negros|NegOcc",
+"Negros Oriental": "Oriental Negros|NegOr",
+"Davao del Sur": "Davao Sur",
+"Davao del Norte": "Davao Norte",
+"Camarines Sur": "CamSur",
+"Misamis Oriental": "MisOr",
+"Zamboanga del Sur": "Zambo Sur|Zamboanga Sur",
+"South Cotabato": "SoCot",
+"Oriental Mindoro": "Mindoro Oriental|OrMin",
+"Occidental Mindoro": "Mindoro Occidental|OccMin",
+"Camarines Norte": "CamNorte",
+"Northern Samar": "North Samar",
+"Eastern Samar": "East Samar",
+"Lanao del Norte": "Lanao Norte",
+"Lanao del Sur": "Lanao Sur",
+"Misamis Occidental": "MisOcc",
+"Zamboanga del Norte": "Zambo Norte|Zamboanga Norte",
+"Agusan del Norte": "Agusan Norte",
+"Agusan del Sur": "Agusan Sur",
+"Surigao del Norte": "Surigao Norte",
+"Surigao del Sur": "Surigao Sur",
+"Southern Leyte": "South Leyte",
+"Zamboanga Sibugay": "Zambo Sibugay|Sibugay"
+}
+},
+"city": {
+"add": {},
+"alias": {
+"Manila": "Maynila",
+"Quezon City": "Kyusi",
+"Cebu City": "Sugbo",
+"Davao City": "Dabaw",
+"Caloocan": "Kalookan",
+"Zamboanga City": "Zambo",
+"Mandaluyong": "Manda",
+"Parañaque": "Pque",
+"Angeles": "Angeles Pampanga",
+"San Fernando": "San Fernando Pampanga|San Fernando La Union",
+"Olongapo": "Gapo",
+"Naga": "Naga Cebu|Naga Camarines Sur",
+"San Carlos": "San Carlos Pangasinan|San Carlos Negros Occidental",
+"Talisay": "Talisay Cebu|Talisay Negros Occidental"
+}
+},
+"region": {
+"add": {},
+"alias": {
+"NCR": "Kamaynilaan",
+"Central Luzon": "Gitnang Luzon",
+"Ilocos Region": "Ilocandia",
+"Bicol Region": "Bicolandia",
+"Central Visayas": "Gitnang Visayas",
+"Western Visayas": "Kanlurang Visayas",
+"Eastern Visayas": "Silangang Visayas",
+"Davao Region": "Southern Mindanao",
+"CAR": "Cordilleras",
+"Cagayan Valley": "Lambak ng Cagayan",
+"Northern Mindanao": "Hilagang Mindanao",
+"Zamboanga Peninsula": "Zamboanga|Zambo Peninsula|Western Mindanao",
+"SOCCSKSARGEN": "SOX|Central Mindanao"
+}
+},
+"volcano": {
+"add": {},
+"alias": {
+"Hibok-Hibok": "Hibok",
+"Ragang": "Piapayungan|Blue Mountain",
+"Leonard Kniaseff": "Kniaseff",
+"Bud Dajo": "Dajo"
+}
+},
+"olympian": {
+"add": {},
+"alias": {
+"Onyok Velasco": "Onyok Velasco Jr",
+"Aira Villegas": "Aira",
+"Teófilo Yldefonso": "Teofilo",
+"Miguel White": "Miguel S. White"
+}
+},
+"unesco": {
+"add": {},
+"alias": {
+"Rice Terraces of the Philippine Cordilleras": "Ifugao Terraces|Hagdan-Hagdang Palayan|Hagdan-Hagdang Palayan ng Banaue|Philippine Cordilleras|Cordillera Terraces",
+"Puerto Princesa Underground River": "PPUR|St Paul Underground River",
+"Tubbataha Reefs": "Tubbataha Natural Park",
+"Miagao Church": "Miagao Fortress Church"
+}
+},
+"games": {
+"add": {
+"S": [
+"Jackstone|Jackstones|Jakston"
+],
+"R": [
+"Pen Pen de Sarapen|Pen Pen",
+"Agawan Panyo|Agawang Panyo",
+"Baril-Barilan",
+"Tinda-Tindahan",
+"Hampasan ng Unan|Pillow Fight",
+"Open the Basket",
+"Lastiko|Lastikuhan|Rubber Band Game|Goma",
+"Calamansi Relay|Kalamansi Relay|Spoon Relay"
+]
+},
+"alias": {
+"Tumbang Preso": "Hit the Can",
+"Piko": "Saya-saya",
+"Sungka": "Mancala",
+"Trompo": "Spinning Top",
+"Palosebo": "Greased Pole|Greasy Pole",
+"Teks": "Text|Teks Cards",
+"Luksong Lubid": "Jump Rope|Jumping Rope|Skipping Rope",
+"Habulan": "Mataya-taya|Taya-taya",
+"Pukpok Palayok": "Pot Breaking",
+"Kadang-Kadang": "Bamboo Stilts|Stilts",
+"Trip to Jerusalem": "Musical Chairs",
+"Statue Dance": "Stop Dance",
+"Paper Dance": "Newspaper Dance",
+"Juego de Anillo": "Game of Rings",
+"Sintak": "Kuru|Balinsay"
+}
+},
+"dessert": {
+"add": {
+"S": [
+"Ice Candy",
+"Graham Cake|Mango Graham|Mango Graham Cake|Ref Cake",
+"Macaroons|Coconut Macaroons",
+"Coffee Jelly",
+"Leche Puto|Puto Leche|Puto Flan",
+"Peach Mango Pie",
+"Spanish Bread",
+"Choc Nut",
+"Chocolate Crinkles|Crinkles"
+],
+"R": [
+"Graham Balls",
+"Pianono|Pionono",
+"Canonigo",
+"Mango Sago",
+"Buko Lychee",
+"Avocado Graham|Avocado Float",
+"Bread Pudding|Pudding",
+"Cathedral Window|Cathedral Jelly",
+"Mais con Leche",
+"Buko Jelly",
+"Masareal",
+"Suman sa Lihiya|Suman sa Lihia",
+"Suman sa Ibos",
+"Cassava Suman|Sumang Kamoteng Kahoy|Suman Cassava",
+"Bibingkang Cassava|Bibingkang Kamoteng Kahoy",
+"Inutak",
+"Tocino del Cielo|Tocilotes",
+"Ube Pandesal",
+"Mamon Tostado",
+"Yema Caramel"
+]
+},
+"alias": {
+"Halo-Halo": "Haluhalo",
+"Leche Flan": "Custard|Creme Caramel|Egg Custard|Flan de Leche",
+"Puto": "Steamed Rice Cake",
+"Taho": "Soybean Pudding|Tofu Pudding",
+"Turon": "Banana Lumpia|Banana Spring Roll|Banana Roll",
+"Ube Halaya": "Ube|Halaya|Purple Yam Jam",
+"Maja Blanca": "Maha Blanca|Coconut Pudding|Maja",
+"Banana Cue": "Banana Que|Banana Kyu",
+"Polvorón": "Pulburon|Polboron",
+"Pastillas": "Milk Candy|Pastilyas",
+"Kalamay": "Calamay",
+"Ginataang Bilo-Bilo": "Bilubilo|Ginataang Halo-Halo",
+"Sorbetes": "Ice Cream|Sorbets",
+"Gulaman": "Jelly|Gelatin",
+"Mamon": "Sponge Cake",
+"Buchi": "Sesame Balls|Sesame Ball",
+"Shakoy": "Siakoy"
+}
+},
+"dish": {
+"add": {
+"P": [
+"Fried Chicken|Pritong Manok",
+"Pork Chop",
+"Lumpiang Shanghai|Shanghai"
+],
+"S": [
+"Barbecue|BBQ|Pork Barbecue|Inihaw na Baboy Barbecue",
+"Inihaw na Isda|Inihaw na Bangus|Grilled Fish",
+"Inihaw na Manok|Grilled Chicken|Chicken Barbecue",
+"Corned Beef|Ginisang Corned Beef|Carne Norte",
+"Hotdog",
+"Sardinas|Sardines|Ginisang Sardinas",
+"Ginisang Ampalaya|Ampalaya|Ampalaya con Carne",
+"Sweet and Sour|Sweet and Sour Pork|Sweet and Sour Fish",
+"Meatballs|Bola-Bola",
+"Itlog|Fried Egg|Scrambled Egg",
+"Tilapia|Pritong Tilapia",
+"Bangus|Milkfish|Pritong Bangus"
+],
+"R": [
+"Pork Asado|Asado|Chicken Asado",
+"Adobong Sitaw",
+"Adobong Atay|Adobong Atay Balunbalunan",
+"Ginisang Sayote|Sayote",
+"Ginisang Upo|Upo",
+"Ginisang Sitaw",
+"Ginisang Repolyo|Repolyo",
+"Tortang Sardinas",
+"Okoy|Ukoy",
+"Beef Broccoli|Beef with Broccoli",
+"Burger Steak",
+"Meatloaf",
+"Rellenong Manok",
+"Rellenong Talong",
+"Pinaputok na Tilapia",
+"Sizzling Bulalo",
+"Galunggong|GG",
+"Paksiw na Bangus|Paksiw na Isda"
+]
+},
+"alias": {
+"Adobo": "Adobong Baka|Adobong Pork|Adobong Chicken",
+"Sinigang": "Pork Sinigang|Sinigang na Isda|Sinigang na Manok|Shrimp Sinigang",
+"Lechon": "Roast Pig|Lechon Baboy",
+"Kare-Kare": "Peanut Stew",
+"Lumpia": "Spring Roll|Egg Roll",
+"Tinola": "Chicken Tinola|Chicken Ginger Soup",
+"Bulalo": "Beef Marrow Soup",
+"Kaldereta": "Kalderetang Baka|Beef Caldereta",
+"Afritada": "Chicken Afritada|Apritada",
+"Mechado": "Pork Mechado|Beef Mechado",
+"Nilaga": "Pork Nilaga|Beef Nilaga",
+"Dinuguan": "Pork Blood Stew|Dugo-Dugo",
+"Pinakbet": "Pinakbit",
+"Bistek": "Beef Steak|Bistec",
+"Kinilaw": "Ceviche",
+"Ginisang Monggo": "Mongo|Mung Bean Soup|Monggos",
+"Pares": "Beef Pares",
+"Tortang Talong": "Eggplant Omelette",
+"Inihaw na Liempo": "Grilled Liempo|Grilled Pork Belly",
+"Ginataang Kalabasa": "Ginataang Sitaw at Kalabasa|Kalabasa",
+"Utan Bisaya": "Law-uy|Lawoy"
+}
+},
+"street": {
+"add": {
+"S": [
+"Dynamite|Dynamite Lumpia|Dinamita",
+"Kamote Fries|French Fries|Fries",
+"Burger|Hamburger|Buy One Take One Burger",
+"Mani|Peanuts|Nilagang Mani",
+"Balun-Balunan|Gizzard",
+"Samalamig|Fruit Shake|Shake",
+"Bicho-Bicho|Bitso-Bitso|Carioca|Karioka",
+"Hopia"
+],
+"R": [
+"Manggang Hilaw|Green Mango|Mango with Bagoong",
+"Singkamas",
+"Puso ng Manok|Chicken Heart",
+"Leeg ng Manok|Chicken Neck",
+"Potato Spiral|Potato Twirl|Twister Fries",
+"Takoyaki",
+"Waffle|Hotdog Waffle",
+"Footlong",
+"Chicken Nuggets|Nuggets",
+"Cotton Candy",
+"Ihaw-Ihaw|Inihaw",
+"Itlog ng Pugo",
+"Cheese Dog"
+]
+},
+"alias": {
+"Fishball": "Pisbol",
+"Kwek-Kwek": "Kuek Kuek",
+"Isaw": "Bituka|Isaw ng Manok",
+"Balut": "Balot",
+"Adidas": "Chicken Paa|Paa ng Manok",
+"Helmet": "Ulo ng Manok",
+"Walkman": "Pork Ears",
+"Proben": "Proven",
+"Mais": "Boiled Corn|Nilagang Mais|Sweet Corn",
+"Lumpiang Shanghai": "Lumpia",
+"Okoy": "Okoy na Hipon",
+"Hotdog on Stick": "Hotdog"
+}
+},
+"fruit": {
+"add": {
+"S": [
+"Pear|Peras",
+"Kiwi|Kiwifruit",
+"Lime|Limon Lime",
+"Mandarin|Kiat-Kiat|Mandarin Orange",
+"Peach"
+],
+"R": [
+"Cherry|Cherries|Seresa",
+"Persimmon",
+"Plum",
+"Blueberry",
+"Fig",
+"Pomegranate|Granada",
+"Tomato|Kamatis",
+"Cacao|Cocoa",
+"Dates|Date Palm",
+"Mulberry|Amoras",
+"Raspberry",
+"Blackberry",
+"Apricot",
+"Longkong",
+"Buongon|Boongon",
+"Cardava|Cardaba",
+"Golden Kiwi",
+"Fuji Apple"
+]
+},
+"alias": {
+"Coconut": "Lubi",
+"Papaya": "Kapayas",
+"Calamansi": "Lemonsito|Limonsito",
+"Jackfruit": "Nangka",
+"Lanzones": "Lansone",
+"Atis": "Sweetsop",
+"Guyabano": "Guyabana|Labana",
+"Guava": "Bayawas",
+"Chico": "Tsiko",
+"Santol": "Cotton Fruit",
+"Duhat": "Lumboy|Black Plum",
+"Star Apple": "Kaymito",
+"Mangosteen": "Manggis",
+"Avocado": "Abukado",
+"Tamarind": "Sambag",
+"Siniguelas": "Sarguelas|Singuelas|Siniguela",
+"Pomelo": "Pummelo",
+"Grapes": "Grape",
+"Dragon Fruit": "Pitaya",
+"Latundan": "Tundan"
+}
+},
+"fastfood": {
+"add": {
+"S": [
+"Starbucks",
+"Reyes Haus of BBQ",
+"Goto King",
+"Binalot"
+],
+"R": [
+"3M Pizza",
+"Lots'a Pizza",
+"Alberto's Pizza|Albertos",
+"Pizza Pedricos|Pedricos",
+"Tapsi ni Vivian",
+"Rodic's",
+"Marugame Udon|Marugame",
+"Crazy Katsu",
+"bb.q Chicken",
+"Lugaw Republic",
+"Arby's"
+]
+},
+"alias": {
+"Jollibee": "Jabee|Jollibee Foods",
+"McDonald's": "Mickey D's|McDonald",
+"KFC": "Kentucky Fried Chicken|Kentucky",
+"Chowking": "Chow King Fastfood",
+"Burger King": "BK",
+"Chooks-to-Go": "Chooks to Go Chicken"
+}
+},
+"opm": {
+"add": {
+"S": [
+"Freestyle",
+"April Boy Regino|April Boy",
+"Magnus Haven",
+"I Belong to the Zoo",
+"Calein",
+"SB19 Pablo|Pablo Nase",
+"G22",
+"BGYO",
+"Alamat",
+"KAIA"
+],
+"R": [
+"Angela Ken",
+"dwta",
+"Denise Julia",
+"Nateman",
+"Hellmerry",
+"Arthur Miguel",
+"Matthaios",
+"Nik Makino",
+"JRoa",
+"Juan Caoile",
+"Kyle Raphael",
+"El Manu",
+"Will Ashley",
+"The Ridleys",
+"NEW LORE",
+"HEY JUNE!",
+"We Are Imaginary",
+"Maris Racal",
+"Anne Curtis",
+"Geneva Cruz",
+"Roselle Nava",
+"Jamie Rivera",
+"Jovit Baldivino",
+"Marcelito Pomoy",
+"Rachel Alejandro",
+"Mark Bautista",
+"Lyca Gairanod",
+"Zephanie",
+"Kaye Cal",
+"Agsunta",
+"Any Name's Okay",
+"Willie Garte",
+"April Boys",
+"Tootsie Guevara",
+"Faith Cuneta",
+"Aicelle Santos",
+"Kean Cipriano",
+"Buko",
+"Illest Morena",
+"O Side Mafia",
+"Shehyee",
+"Janella Salvador",
+"VXON"
+],
+"D": [
+"Mariah Deborah",
+"Peej",
+"Sam Benwick",
+"Kakie|Kakie Pangilinan",
+"John Sam",
+"Paul Monserrate",
+"Frank Ely",
+"rhodessa",
+"Jenzen Guino",
+"SHANNi",
+"The Red Strings",
+"TONEEJAY",
+"Noah Alejandre",
+"Scottie Doesn't Know",
+"Le John",
+"Da Possibilities",
+"Elhé",
+"gabby parafina",
+"Patrick Kristoffer",
+"Jarea",
+"Jeremy G",
+"kiddotin",
+"One Click Straight",
+"Guddhist Gunatita"
+]
+},
+"alias": {
+"Sarah Geronimo": "Sarah G",
+"Regine Velasquez": "Regine|Regine Velasquez-Alcasid",
+"Gary Valenciano": "Mr Pure Energy",
+"Kamikazee": "Kamikaze",
+"Juan Karlos": "JK Labajo|juan karlos labajo",
+"Zack Tabudlo": "Zack",
+"Yeng Constantino": "Yeng",
+"KZ Tandingan": "KZ",
+"Sharon Cuneta": "Megastar",
+"Francis M": "Kiko Magalona|Master Rapper",
+"Morissette": "Mori",
+"Jake Zyrus": "Jake"
+}
+},
+"hero": {
+"add": {
+"S": [
+"Lorenzo Ruiz|San Lorenzo Ruiz",
+"Pedro Calungsod|San Pedro Calungsod"
+],
+"R": [
+"Maria Orosa",
+"Jesus Villamor|Jesus A Villamor",
+"Pedro Pelaez|Fr Pedro Pelaez",
+"Vicente Alvarez",
+"Guillermo Masangkay",
+"Macli-ing Dulag",
+"Nieves Fernandez",
+"Ruperto Kangleon",
+"Tomas Confesor",
+"Macario Peralta",
+"Yay Panlilio",
+"Magdalena Leones",
+"Cesar Basa",
+"Josephine Bracken",
+"Pedro Serrano Laktaw",
+"Dominador Gomez",
+"Fernando Canon",
+"Faustino Guillermo",
+"Julio Llorente",
+"Espiridiona Bonifacio",
+"Panglima Hassan",
+"Datu Uto"
+]
+},
+"alias": {
+"José Rizal": "Pepe|Dr Jose Rizal|Gat Jose Rizal|Jose P Rizal",
+"Andrés Bonifacio": "Supremo|Gat Andres Bonifacio",
+"Apolinario Mabini": "Dakilang Lumpo|Sublime Paralytic|Utak ng Himagsikan",
+"Emilio Aguinaldo": "Miong",
+"Lapu-Lapu": "Datu Lapu-Lapu|Kalipulako",
+"Gabriela Silang": "Maria Josefa Gabriela Silang",
+"Melchora Aquino": "Melchora",
+"Antonio Luna": "General Luna|Gen Antonio Luna",
+"Gregorio del Pilar": "General Goyo|Heneral Goyo",
+"Marcelo H. del Pilar": "Del Pilar Marcelo",
+"Emilio Jacinto": "Utak ng Katipunan",
+"Mariano Gomez": "Padre Gomez",
+"José Burgos": "Padre Burgos",
+"Jacinto Zamora": "Padre Zamora",
+"Teresa Magbanua": "Nay Isa",
+"Gregoria de Jesús": "Lakambini",
+"Francisco Balagtas": "Francisco Baltasar",
+"Josefa Llanes Escoda": "Josefa Llanes"
+}
+},
+"beach": {
+"add": {
+"S": [
+"Mindoro",
+"Marinduque",
+"Balesin|Balesin Island",
+"Manjuyod Sandbar|Manjuyod",
+"Corregidor|Corregidor Island",
+"Amanpulo",
+"Morong",
+"Lingayen Beach|Lingayen",
+"Bagasbas|Bagasbas Beach"
+],
+"R": [
+"Masbate",
+"Negros",
+"Leyte",
+"Anda|Anda Bohol",
+"Magalawa Island|Magalawa",
+"Limasawa",
+"Gubat",
+"Lambug Beach|Lambug",
+"Basdaku",
+"Bolo Beach",
+"Duli Beach|Duli",
+"Lio Beach|Lio",
+"Corong-Corong",
+"Polillo Island|Polillo",
+"Alibijaban",
+"Kaputian",
+"Pearl Farm",
+"Punta Fuego",
+"Calayan Island|Calayan",
+"Homonhon",
+"Sipaway Island|Sipaway",
+"Malamawi",
+"Nogas Island|Nogas",
+"Olotayan Island|Olotayan",
+"Cabugao Gamay",
+"Lobo",
+"Ternate",
+"Currimao",
+"Bauang",
+"Glan",
+"Vanishing Island",
+"Secret Lagoon",
+"Hidden Beach"
+]
+},
+"alias": {
+"Boracay": "Bora",
+"Siargao": "General Luna",
+"Panglao": "Panglao Island",
+"La Union": "San Juan La Union",
+"Samal": "IGACOS",
+"Hundred Islands": "100 Islands",
+"Baler": "Sabang Baler",
+"White Beach": "White Beach Puerto Galera",
+"Islas de Gigantes": "Gigantes Islands",
+"Las Cabanas": "Marimegmen",
+"Camotes": "Camotes Island"
+}
+},
+"jollibee": {
+"add": {
+"S": [
+"Super Meal|Jollibee Super Meal"
+],
+"R": [
+"Mix and Match",
+"Royal|Royal Tru Orange",
+"Sprite",
+"Softdrinks|Drinks|Soda",
+"Water|Bottled Water|Mineral Water",
+"Breakfast Joy|Breakfast Meal|Jolly Breakfast",
+"Spicy Chicken Sandwich",
+"Garlic Rice|Sinangag",
+"Pistachio Choco Sundae|Dubai Chocolate Sundae"
+]
+},
+"alias": {
+"Chickenjoy": "Fried Chicken|Chicken Joy Meal|Chicken",
+"Jolly Spaghetti": "Spag|Jolly Spag|Spageti",
+"Yumburger": "Burger|Jollibee Burger",
+"Peach Mango Pie": "Peach Mango|Mango Peach Pie|Pie",
+"Burger Steak": "Jolly Burger Steak",
+"Champ": "Champ Hamburger",
+"Jolly Crispy Fries": "French Fries",
+"Sundae": "Ice Cream",
+"Pineapple Juice": "Pineapple",
+"Chickenjoy Bucket": "Bucket Meal|Chicken Bucket",
+"Lumpiang Shanghai": "Lumpia"
+}
+},
+"slang": {
+"add": {
+"P": [
+"Delulu",
+"Rizz",
+"Aura|Aura Points",
+"Beh|Bhie|Bhe",
+"OA|Overacting"
+],
+"S": [
+"Six Seven|67",
+"No Cap",
+"Cap",
+"Aura Farming",
+"Baduy|Badoy",
+"Bossing|Boss",
+"Idol",
+"Bro|Bruh|Brad",
+"KJ|Killjoy",
+"KSP|Kulang sa Pansin",
+"Lowkey",
+"Flex",
+"Ick",
+"Marupok",
+"Red Flag",
+"Green Flag",
+"Ghosting|Ghost",
+"Situationship",
+"Sheesh",
+"Hopia",
+"Lupet|Lupit",
+"Angas|Maangas",
+"Solid",
+"Legit",
+"Ukay|Ukay-Ukay",
+"Gimik|Gimmick",
+"Diskarte",
+"Chicks|Tsiks"
+],
+"R": [
+"Clock It",
+"Mog|Mogged|Mogging",
+"Tuff",
+"Chopped",
+"Moot|Moots",
+"Larp|Larping",
+"Unc",
+"Cracked",
+"Chud",
+"Skibidi",
+"Sigma",
+"Mid",
+"Highkey",
+"Yapping|Yap",
+"Glow Up",
+"Baddie",
+"Main Character",
+"Vibes|Vibe|Vibe Check",
+"Salty",
+"Stan",
+"GOAT",
+"Shems|Shemay",
+"Luh",
+"Amaccana|Amaccana Accla",
+"Ghorl|Ghurl",
+"Trulili|Trulalu",
+"Witit|Wiz",
+"TH|Trying Hard",
+"MU|Mutual Understanding",
+"HHWW",
+"NBSB",
+"NGSB",
+"TOTGA",
+"GV|Good Vibes",
+"BV|Bad Vibes",
+"Matic",
+"Sakto",
+"Lutang",
+"Torpe",
+"Basted",
+"Porma|Pormahan",
+"Sipsip",
+"Basag Trip",
+"Trip|Trip Ko",
+"Banas",
+"Sikyo",
+"Sibat",
+"Eskapo",
+"Tisoy|Tisay",
+"Pogi Points",
+"Ganda Points",
+"Dzuh",
+"Apaka"
+]
+},
+"alias": {
+"Chika": "Chismosa",
+"Ante": "Anteh"
+}
+},
+"silog": {
+"add": {
+"S": [
+"Chickensilog|Manoksilog",
+"Longganisasilog|Longanisasilog",
+"Beefsilog|Beef Tapa Silog"
+],
+"R": [
+"Tilapiasilog",
+"Galunggongsilog|GGsilog",
+"Sardinassilog|Sardinesilog|Sardsilog",
+"Sausagesilog|Sausilog",
+"Inasalsilog",
+"Tortasilog",
+"Babysilog|Baboysilog"
+]
+},
+"alias": {
+"Tapsilog": "Tapasilog",
+"Tosilog": "Tocinosilog",
+"Cornsilog": "Cornbeefsilog|Cornedbeefsilog",
+"Bangsilog": "Bangussilog|Bangosilog",
+"Spamsilog": "Spam and Egg",
+"Adosilog": "Adobosilog",
+"Dangsilog": "Danggitsilog",
+"Liemposilog": "Liempsilog",
+"Embusilog": "Embutidosilog",
+"Chosilog": "Chorizosilog|Chorisilog",
+"Shanghaisilog": "Lumpiang Shanghaisilog",
+"Lumpsilog": "Lumpiasilog"
+}
+},
+"snack": {
+"add": {
+"S": [
+"Candy|Kendi|Candies",
+"Biscuit|Biscuits|Biskwit",
+"Chips|Chichirya|Chicherya|Junk Food|Sitsirya",
+"Chocolate|Tsokolate|Chocolates",
+"Crackers|Cracker",
+"Cupcake",
+"Wafer|Wafers|Barquillos",
+"Bubble Gum|Chewing Gum|Babol Gum",
+"Lollipop|Lollypop",
+"Nano Nano"
+],
+"R": [
+"Bread|Tinapay",
+"Jelly|Gulaman",
+"Marshmallow|Marshmallows|Mallows",
+"Ice Buko|Ice Drop",
+"Potato Chips|Potato Chip",
+"Corn Chips",
+"Fish Crackers",
+"Cookies|Cookie",
+"Iced Gem|Iced Gems|Iced Gem Biscuits",
+"Kisses|Hershey's Kisses",
+"Hershey's",
+"Cadbury",
+"Ferrero|Ferrero Rocher",
+"Green Peas",
+"Growers|Growers Peanuts",
+"Granny Goose",
+"Dowee Donut|Dowee",
+"Inipit|Lemon Square Inipit",
+"Eggnog|Eggnog Cookies",
+"Cry Baby",
+"Ampaw|Ampao"
+]
+},
+"alias": {
+"Piattos": "Piatos Chips",
+"Skyflakes": "Skyflakes Crackers",
+"Choc Nut": "Tsoknat|Choknat",
+"Nagaraya": "Cracker Nuts",
+"Chiz Curls": "Cheese Curls",
+"Mani": "Adobong Mani|Garlic Peanuts|Cornick Mani",
+"Polvoron": "Pulboron",
+"Tamarind Candy": "Sampaloc Candy|Sampaloc"
+}
+},
+"teleserye": {
+"add": {
+"S": [
+"Sigabo|Coco Martin's Sigabo",
+"Sins of the Father",
+"What Lies Beneath",
+"The Alibi",
+"Someone Someday"
+],
+"R": [
+"Blood vs Duty",
+"A Secret in Prague",
+"My Bespren Emman",
+"The Master Cutter",
+"The Secrets of Hotel 88|Hotel 88",
+"House of Lies",
+"Born to Shine",
+"Taskforce Firewall",
+"The Loyalty Game",
+"Ang Mutya ng Section E|Mutya ng Section E",
+"How to Spot a Red Flag",
+"Moon of Desire",
+"The Better Half",
+"Sana Bukas pa ang Kahapon",
+"Dahil May Isang Ikaw",
+"Florinda",
+"My Binondo Girl",
+"Tabing Ilog",
+"G-mik",
+"T.G.I.S.",
+"Daisy Siete",
+"Krystala",
+"Spirits",
+"It Might Be You",
+"Recuerdo de Amor",
+"Leon Guerrero",
+"Lastikman",
+"Niño",
+"Magkaibang Mundo",
+"The Borrowed Wife",
+"Because of You",
+"Sa Ngalan ng Ina",
+"Ang Dalawang Ina",
+"Hiram na Anak",
+"Poor Señorita",
+"Meant to Be",
+"Hanggang Makita Kang Muli",
+"Unforgettable",
+"Bolera",
+"Artikulo 247",
+"Raising Mamay",
+"Widows' Web",
+"He's Into Her",
+"Love You Stranger",
+"Hiram na Mukha",
+"Growing Up",
+"Click"
+]
+},
+"alias": {
+"Ang Probinsyano": "Probinsyano",
+"Batang Quiapo": "BQ",
+"Maria Clara at Ibarra": "Maria Clara and Ibarra",
+"Abot Kamay na Pangarap": "Abot Kamay|AKNP",
+"Can't Buy Me Love": "CBML",
+"Incognito": "Incognito PH",
+"Ang Sa Iyo ay Akin": "ASIAA",
+"The Broken Marriage Vow": "Broken Vow|TBMV",
+"It's Okay to Not Be Okay": "IOTNBO"
+}
+},
+"boxer": {
+"add": {
+"R": [
+"Kenneth Llover|Llover",
+"Vincent Astrolabio|Astrolabio",
+"Regie Suganob|Suganob",
+"Joey Canoy|Canoy",
+"Jade Bornea|Bornea",
+"Jayr Raquinel|Raquinel",
+"Froilan Saludar",
+"Jimuel Pacquiao|Jimuel",
+"Christian Araneta|Araneta",
+"Bobby Pacquiao",
+"Ian Clark Bautista"
+],
+"D": [
+"Edward Heno",
+"ArAr Andales",
+"Al Toyogon",
+"Weljon Mindoro",
+"Warlito Parrenas",
+"Eden Sonsona",
+"Gretchen Abaniel",
+"Dommy Ursua",
+"Andy Ganigan"
+]
+},
+"alias": {
+"Manny Pacquiao": "Pacquio|Emmanuel Pacquiao",
+"Nonito Donaire": "Filipino Flash",
+"John Riel Casimero": "Quadro Alas",
+"Mark Magsayo": "Magnifico",
+"Pedro Taduran": "Taduran",
+"Melvin Jerusalem": "Jerusalem",
+"Charly Suarez": "Charlie Suarez"
+}
+},
+"hoops": {
+"add": {
+"S": [
+"Justine Baltazar|Baltazar",
+"Mike Phillips|Michael Phillips",
+"Quentin Millora-Brown|QMB|Millora Brown",
+"Stephen Holt",
+"Mark Nonoy",
+"Francis Lopez",
+"Lebron Lopez"
+],
+"R": [
+"Jacob Cortez",
+"JD Cagulangan",
+"Joel Cagulangan",
+"Joshua Munzon|Munzon",
+"Justin Arana|Arana",
+"Zavier Lucero|Lucero",
+"Tyler Tio",
+"Schonny Winston|Winston",
+"Evan Nelle|Nelle",
+"Isaac Go",
+"Matt Nieto",
+"Mike Nieto",
+"Nic Cabañero|Cabañero",
+"Forthsky Padrigao|Padrigao",
+"Geo Chiu",
+"Sedrick Barefield|Barefield",
+"Justine Sanchez",
+"Jerrick Ahanmisi",
+"Ken Tuffin|Tuffin",
+"Harold Alarcon|Alarcon",
+"Sonny Estil|Estil",
+"John Abis",
+"Kyt Jimenez|Jimenez",
+"Rey Nambatac|Nambatac",
+"Simon Enciso|Enciso",
+"Allein Maliksi|Maliksi",
+"Mo Tautuaa|Moala Tautuaa|Tautuaa",
+"Von Pessumal|Pessumal",
+"Aljon Mariano|Mariano",
+"Kib Montalbo|Montalbo",
+"Don Trollano|Trollano",
+"JR Quiñahan|Quiñahan",
+"Ryan Reyes",
+"Harvey Carey|Carey",
+"Sean Anthony",
+"Chris Banchero|Banchero",
+"Rome dela Rosa",
+"Mark Cruz",
+"Aldrech Ramos",
+"Justin Melton|Melton",
+"Robbie Herndon|Herndon",
+"Jervy Cruz",
+"Kevin Ferrer|Ferrer",
+"Jeremiah Gray",
+"Nico Salva|Salva",
+"Prince Caperal|Caperal",
+"Mac Baracael|Baracael",
+"Jayvee Gayoso|Gayoso",
+"Billy Mamaril|Mamaril",
+"Doug Kramer|Kramer",
+"Ronald Tubid|Tubid",
+"Gelo Alolino|Alolino",
+"Brian Heruela|Heruela",
+"Mick Pennisi|Pennisi",
+"Nic Belasco|Belasco",
+"Andy Seigle",
+"Rico Maierhofer|Maierhofer",
+"JC Intal|Intal",
+"Niño Canaleta|Canaleta",
+"Joseph Yeo",
+"Chris Lutz",
+"Rabeh Al-Hussaini|Al-Hussaini",
+"Nonoy Baclao|Baclao",
+"Reil Cervantes|Cervantes",
+"Jimbo Aquino",
+"Topex Robinson|Robinson",
+"Roger Yap",
+"Don Allado|Allado",
+"Ali Peek",
+"Vic Pablo|Victor Pablo|Pablo",
+"Chris Javier|Javier",
+"James Laput|Laput",
+"Dylan Ababou|Ababou",
+"Anthony Semerad",
+"David Semerad",
+"Dylan Harper|Harper"
+]
+},
+"alias": {
+"June Mar Fajardo": "Junmar|JMF",
+"Kai Sotto": "Sotto",
+"Robert Jaworski": "Jawo|Sonny Jaworski|Living Legend",
+"Justin Brownlee": "JB",
+"Japeth Aguilar": "Japoy",
+"James Yap": "Big Game James|King James",
+"Alvin Patrimonio": "Captain Lionheart|The Captain",
+"Jayson Castro": "The Blur|Jason Castro|Jayson William",
+"Calvin Abueva": "The Beast",
+"LA Tenorio": "Gineral|Tinyente|Lewis Alfred Tenorio",
+"Mark Caguioa": "The Spark|MC47",
+"Allan Caidic": "Triggerman",
+"Benjie Paras": "Tower of Power|Benjie",
+"Vergel Meneses": "Aerial Voyager",
+"Marc Pingris": "Pinoy Sakuragi|Sakuragi",
+"Jimmy Alapag": "Mighty Mouse",
+"Arwind Santos": "Spiderman",
+"Paul Lee": "Angas ng Tondo",
+"Caloy Loyzaga": "The Big Difference|Caloy",
+"Danny Ildefonso": "Lakay",
+"Johnny Abarrientos": "Flying A",
+"Kenneth Duremdes": "Captain Marbel",
+"Bong Alvarez": "Mr Excitement",
+"Atoy Co": "Fortune Cookie|Fortunato Co",
+"Samboy Lim": "Skywalker|Avelino Lim",
+"Hector Calma": "The Director",
+"Jerry Codiñera": "Defense Minister",
+"Nelson Asaytono": "The Bull",
+"Willie Miller": "The Thriller",
+"Asi Taulava": "The Rock",
+"Marlou Aquino": "Skyscraper",
+"Beau Belga": "Extra Rice",
+"Jayjay Helterbrand": "The Fast|Helterbrand",
+"Ronnie Magsanoc": "Point Laureate",
+"Noli Locsin": "The Tank",
+"Peter June Simon": "Scoring Apostle|PJ Simon",
+"Danny Seigle": "Dynamite Danny",
+"Eric Menk": "Major Pain",
+"Vince Hizon": "The Prince",
+"Rudy Distrito": "The Destroyer"
+}
+},
+"commute": {
+"add": {
+"S": [
+"Truck|Trak",
+"Pickup|Pickup Truck",
+"Green GSM|Xanh SM|Green Taxi",
+"Maxim",
+"Philippine Airlines|PAL",
+"Cebu Pacific|CebPac"
+],
+"R": [
+"SUV",
+"AirAsia",
+"Swimming|Swim|Langoy",
+"Running|Takbo",
+"Yacht|Yate",
+"Jet Ski",
+"Barge",
+"Lalamove",
+"Starlite|Starlite Ferries",
+"Partas",
+"Genesis|Genesis Bus",
+"Five Star|Five Star Bus",
+"DLTB",
+"JoyBus",
+"Roller Skates|Rollerblades",
+"Golf Cart",
+"Hot Air Balloon",
+"Ambulance"
+]
+},
+"alias": {
+"Jeepney": "Jitney|PUJ",
+"Tricycle": "Traysikol|Tryke",
+"Bus": "Provincial Bus|Aircon Bus|Ordinary Bus",
+"MRT": "MRT3|Metro Rail",
+"LRT": "LRT1|LRT2|Light Rail",
+"Taxi": "Cab|Taksi",
+"Grab": "GrabCar|Grab Taxi",
+"Ferry": "Ferry Boat",
+"UV Express": "UV Van|AUV",
+"E-Jeep": "MPUJ|Modern PUV",
+"Pumpboat": "Bangkang Pangisda",
+"RoRo": "Roll-on Roll-off",
+"Car": "Kotse|Auto|Sedan",
+"Motorela": "Motorella"
+}
+},
+"family": {
+"add": {
+"S": [
+"Erpat|Erpats",
+"Ermat|Ermats",
+"Lakay",
+"Baket"
+],
+"R": [
+"Iloy",
+"Amay",
+"Ima|Imang",
+"Ginikanan",
+"Apohan",
+"Iyaan",
+"Uyoan|Uyuan",
+"Kayong",
+"Katugangan",
+"Ipag",
+"Panggitna|Gitna|Pangalawa"
+]
+},
+"alias": {
+"Nanay": "Ilaw ng Tahanan",
+"Tatay": "Haligi ng Tahanan",
+"Tita": "Auntie|Aunty|Anti",
+"Bunso": "Bunsoy",
+"Mama": "Mamang",
+"Papa": "Papang",
+"Kamag-anak": "Kaanak|Kamag-anakan",
+"Siko": "Apo sa Siko"
+}
+},
+"noche": {
+"add": {},
+"alias": {}
+},
+"loveteam": {
+"add": {
+"R": [
+"JuliElmo|Julie Anne and Elmo|Julie Anne San Jose and Elmo Magalona",
+"BaiLona|Bailey and Ylona|Bailey May and Ylona Garcia",
+"MelaSon|Melai and Jason|Melai Cantiveros and Jason Francisco",
+"Sharon and Robin|Sharon Cuneta and Robin Padilla",
+"RuCa|Ruru and Bianca|Ruru Madrid and Bianca Umali",
+"Enchong and Erich|Enchong Dee and Erich Gonzales",
+"Vilma and Christopher|Vi and Boyet|Vilma Santos and Christopher de Leon",
+"Aga and Lea|Aga Muhlach and Lea Salonga",
+"Carla and Geoff|Carla Abellana and Geoff Eigenmann",
+"Jillian and Michael|Jillian Ward and Michael Sager"
+]
+},
+"alias": {}
+},
+"ppop": {
+"add": {
+"R": [
+"Cloud 7|Cloud Seven",
+"DNA",
+"Baby Dolls",
+"FINA",
+"YUMI",
+"AYO",
+"Yes My Love",
+"1621BC"
+]
+},
+"alias": {
+"VXON": "Vixon"
+}
+},
+"tvshow": {
+"add": {
+"S": [
+"Idol Kids Philippines|Idol Kids"
+],
+"R": [
+"The People Have Spoken",
+"Emojination",
+"Time to Dance",
+"MasterChef Pinoy Edition|MasterChef|Masterchef Philippines",
+"Junior MasterChef Pinoy Edition|Junior MasterChef",
+"Dream Maker",
+"Extra Challenge|Extreme Challenge",
+"Picture! Picture!",
+"Be The Next: 9 Dreamers|Be The Next",
+"Ready Get Set Go",
+"Are You the Next Big Star?"
+]
+},
+"alias": {
+"Eat Bulaga": "EB|Bulaga",
+"It's Showtime": "It is Showtime",
+"Wowowee": "Wowowe",
+"Family Feud": "Family Fued",
+"Pinoy Big Brother": "Big Brother|PBB Celebrity Collab Edition|PBB Collab",
+"Deal or No Deal": "DOND",
+"Who Wants to Be a Millionaire": "WWTBAM",
+"ASAP": "ASAP Natin To|ASAP XP",
+"The Voice Philippines": "The Voice|The Voice Kids Philippines",
+"Your Face Sounds Familiar": "Your Face Sounds Familiar Kids",
+"Idol Philippines": "Pinoy Idol Philippines",
+"Wil To Win": "Will To Win",
+"Masked Singer Pilipinas": "Masked Singer",
+"Wilyonaryo": "Willyonaryo"
+}
+},
+"mythic": {
+"add": {
+"R": [
+"Yawa|Demonyo|Devil",
+"Naga",
+"Oryol|Ibong Oryol",
+"Mansisilat",
+"Maria Labo",
+"Pugot Mamu",
+"Libulan",
+"Liadlaw",
+"Lihangin",
+"Lisuga"
+],
+"D": [
+"Kinara|Kinnara"
+]
+},
+"alias": {
+"Diwata": "Fairy|Ada|Nymph|Engkantadang Diwata",
+"Sirena": "Syrena",
+"Sigbin": "Segben",
+"Mangkukulam": "Witch|Bruha|Kulam",
+"Siyokoy": "Shokoy|Syokoy",
+"Santelmo": "Apoy ni San Telmo|St. Elmo's Fire",
+"Ibong Adarna": "Adarna Bird",
+"Multo": "Mumu|Momo|Espiritu",
+"Ungo": "Unggo|Ongo"
+}
+},
+"lang": {
+"add": {
+"R": [
+"Bisakol|Bisacol",
+"Albay Bikol|Albayano",
+"Buhinon",
+"Loocnon|Looknon",
+"Davawenyo|Davaoeño|Davaweño",
+"Suludnon|Panay Bukidnon",
+"Mangyan"
+]
+},
+"alias": {
+"Cebuano": "Bisayan",
+"Waray": "Lineyte-Samarnon|Samarnon|Leyteño",
+"Kapampangan": "Amanung Sisuan",
+"Aklanon": "Akeanon",
+"Surigaonon": "Sinurigaonon",
+"Sangil": "Sangir|Sangirese"
+}
+},
+"apps": {
+"add": {
+"S": [
+"Temu",
+"Google",
+"TikTok Shop",
+"Play Store|Google Play|Google Play Store",
+"App Store",
+"Google Photos",
+"WeChat",
+"Reddit",
+"LinkedIn",
+"Shein",
+"InShot",
+"Google Docs|Docs"
+],
+"R": [
+"Line",
+"Skype",
+"Signal",
+"Kakao Talk",
+"Yahoo Mail|Yahoo",
+"Outlook",
+"inDrive|InDriver",
+"Maxim",
+"Transportify",
+"Flash Express",
+"J&T Express|J&T",
+"LBC",
+"Meralco|MyMeralco",
+"PayPal",
+"Maribank",
+"CIMB",
+"RCBC|RCBC Pulz",
+"DiskarTech",
+"Security Bank",
+"PNB",
+"China Bank",
+"EastWest|EastWest Bank",
+"UNO Digital Bank|UNObank",
+"Remitly",
+"Jollibee",
+"McDonald's|McDo",
+"Starbucks",
+"AirAsia|AirAsia MOVE",
+"Trip.com",
+"Kahoot",
+"WPS Office|WPS",
+"Microsoft Word|MS Word",
+"Meta AI",
+"Copilot|Microsoft Copilot",
+"DeepSeek",
+"Perplexity",
+"Character AI",
+"RedNote|Xiaohongshu",
+"DramaBox",
+"ReelShort",
+"YouTube Kids",
+"Strava",
+"Meitu",
+"BeautyPlus",
+"B612",
+"SNOW",
+"KineMaster",
+"Alight Motion",
+"VN Video Editor|VN",
+"Ibis Paint|Ibis Paint X",
+"CamScanner",
+"Gauth",
+"Google Calendar|Calendar",
+"Likee",
+"Kwai|SnackVideo"
+],
+"D": [
+"Litmatch",
+"SHAREit",
+"Skyro",
+"Salmon",
+"KonsultaMD",
+"NowServing",
+"Cignal Play",
+"2GO",
+"Converge",
+"PLDT Home",
+"Maynilad"
+]
+},
+"alias": {
+"Messenger": "FB Chat",
+"Shopee": "Shoppee",
+"Lazada": "Laz",
+"Grab": "GrabFood|GrabPay",
+"Maya": "Maya Bank",
+"Spotify": "Spotipy",
+"Foodpanda": "Panda",
+"Joyride": "JoyRide MC Taxi",
+"ChatGPT": "GPT"
+}
+},
+"mobgame": {
+"add": {
+"S": [
+"Tongits|Tongits Go",
+"Chess",
+"Uno",
+"Sudoku",
+"Toca Boca|Toca Life World|Toca World",
+"Snake",
+"Avatar World",
+"Magic Chess Go Go|Magic Chess",
+"Five Nights at Freddy's|FNAF",
+"Wordle"
+],
+"R": [
+"Pusoy Dos|Pusoy",
+"Lucky 9",
+"Scrabble",
+"Word Connect",
+"Hago",
+"Werewolf",
+"Heads Up",
+"Gacha Life",
+"Gacha Club",
+"Vector",
+"Bad Piggies",
+"Smash Hit",
+"Zombie Tsunami",
+"Dumb Ways to Die",
+"Tom and Jerry Chase",
+"FarmVille",
+"Boom Beach",
+"Squad Busters",
+"Where Winds Meet",
+"Umamusume",
+"Tower of Fantasy",
+"Diablo Immortal",
+"Crossfire Legends|CrossFire",
+"Sausage Man",
+"Standoff 2",
+"Warzone Mobile|Warzone",
+"Apex Legends Mobile|Apex Legends",
+"NBA 2K Mobile|NBA 2K",
+"NBA Infinite",
+"Car Parking Multiplayer|Car Parking",
+"Traffic Rider",
+"Sniper 3D",
+"Pixel Gun 3D|Pixel Gun",
+"Hello Neighbor",
+"Ice Scream",
+"Vampire Survivors",
+"Balatro",
+"Monument Valley",
+"Soul Knight",
+"Basketball Stars",
+"Score Hero",
+"Head Ball 2",
+"Carrom Pool|Carrom",
+"Dominoes",
+"Bingo",
+"Merge Mansion",
+"Fishdom",
+"Pizza Ready",
+"Persona 5 The Phantom X"
+]
+},
+"alias": {
+"Mobile Legends": "Mobile Legend|MobaLegends",
+"Free Fire": "FF",
+"Genshin Impact": "Genshin Impakt",
+"Pokemon Go": "PoGo",
+"Honor of Kings": "Honour of Kings",
+"Plants vs Zombies": "Plant vs Zombie"
+}
+},
+"drink": {
+"add": {
+"S": [
+"Water|Tubig|Mineral Water|Bottled Water",
+"Juice|Juice Drink|Powdered Juice",
+"Coffee|Kape|3 in 1 Coffee|3-in-1|Instant Coffee",
+"Soft Drink|Softdrinks|Soda",
+"Milk|Gatas",
+"Nido",
+"Alaska|Alaska Milk",
+"Iced Tea|Ice Tea",
+"Ice Tubig|Ice Water|Yelo"
+],
+"R": [
+"Energy Drink",
+"Chocolate Drink|Choco Drink|Tsokolate",
+"Root Beer|Mug Root Beer|Mug",
+"Calamansi Juice|Kalamansi Juice",
+"Orange Juice",
+"Nutri-Boost",
+"Tropicana|Tropicana Twister",
+"Wilkins Delight",
+"Vitamin Water|Vitwater",
+"Magnolia|Magnolia Milk",
+"Milk Tea"
+],
+"D": [
+"Rite n Lite|Rite and Lite"
+]
+},
+"alias": {
+"Coke": "Coke Sakto|Coke Kasalo",
+"Royal": "Royal Tru Grape|Tru Orange",
+"Kopiko": "Kopiko Brown",
+"Sarsi": "Sarsaparilla",
+"Buko Juice": "Coconut Water|Coconut Juice",
+"Sago't Gulaman": "Samalamig|Palamig"
+}
+},
+"sawsawan": {
+"add": {
+"S": [
+"Bawang|Garlic",
+"Sibuyas|Onion",
+"Kamatis|Tomato",
+"Spiced Vinegar|Sukang Maanghang|Suka't Sili|Suka at Sili",
+"Barbecue Sauce|BBQ Sauce",
+"Asukal|Sugar",
+"Chicken Oil|Inasal Oil"
+],
+"R": [
+"Bagoong Terong|Terong",
+"Mustard",
+"Tomato Sauce",
+"Margarine",
+"Butter",
+"Cheese Sauce",
+"Garlic Sauce|Garlic Mayo",
+"Sesame Oil",
+"Hoisin|Hoisin Sauce",
+"Teriyaki|Teriyaki Sauce",
+"Pickles|Pickle Relish",
+"Patismansi|Patis Calamansi",
+"Maggi Savor|Maggi Seasoning",
+"Luya|Ginger",
+"Siling Haba|Siling Pansigang",
+"Kewpie"
+]
+},
+"alias": {
+"Toyomansi": "Toyo at Calamansi|Toyo Calamansi",
+"Bagoong Alamang": "Ginisang Bagoong|Bagoong Guisado|Shrimp Paste",
+"Sweet Chili Sauce": "Tamis Anghang",
+"Fishball Sauce": "Kikiam Sauce|Squidball Sauce|Kwek Kwek Sauce|Sarsa ng Fishball"
+}
+},
+"subject": {
+"add": {
+"S": [
+"Religion|Christian Living|CLE|Christian Living Education|Religious Education",
+"Homeroom|Homeroom Guidance",
+"Language|Language and Literacy",
+"Literature|Panitikan",
+"Accounting|Accountancy"
+],
+"R": [
+"Grammar",
+"Geography|Heograpiya",
+"Arithmetic",
+"Civics|Civics and Culture",
+"Journalism",
+"Science and Technology",
+"Effective Communication|Mabisang Komunikasyon",
+"Life and Career Skills",
+"General Science|Gen Sci",
+"Philippine Politics and Governance|PPG|Politics and Governance",
+"Robotics",
+"Pag-aaral ng Kasaysayan at Lipunang Pilipino|Kasaysayan at Lipunang Pilipino",
+"Principles of Marketing|Marketing",
+"Business Finance",
+"Business Ethics",
+"Welding|SMAW",
+"Electronics",
+"Automotive",
+"Woodworking|Woodwork",
+"Dressmaking",
+"Housekeeping",
+"Food and Beverage Services|FBS",
+"Beauty Care",
+"Speech"
+]
+},
+"alias": {
+"Math": "Matematika|Sipnayan",
+"Science": "Agham",
+"English": "Ingles",
+"Araling Panlipunan": "ArPan|Aral Pan",
+"PE": "Phys Ed",
+"Values Education": "Edukasyon sa Pagpapahalaga",
+"Music": "Musika",
+"Arts": "Sining",
+"Health": "Kalusugan",
+"Computer": "Computer Science|Computer Education",
+"Reading": "Reading and Literacy|Pagbasa at Literasi"
+}
+},
+"animal": {
+"add": {
+"P": [
+"Rabbit|Kuneho"
+],
+"S": [
+"Ant|Langgam",
+"Mosquito|Lamok",
+"Cockroach|Ipis",
+"Butterfly|Paru-paro",
+"Bee|Bubuyog",
+"Spider|Gagamba",
+"Fly|Langaw",
+"Shark|Pating",
+"Whale|Balyena",
+"Octopus|Pugita",
+"Owl|Kuwago",
+"Pigeon|Kalapati|Dove",
+"Sheep|Tupa",
+"Civet|Musang|Alamid|Civet Cat"
+],
+"R": [
+"Turkey|Pabo",
+"Goose|Gansa",
+"Crow|Uwak",
+"Hawk|Lawin",
+"Parrot|Loro",
+"Heron|Tagak|Egret",
+"Quail|Pugo",
+"Squirrel",
+"Otter",
+"Eel|Igat",
+"Catfish|Hito",
+"Mudfish|Dalag",
+"Starfish",
+"Jellyfish|Dikya",
+"Lobster",
+"Snail|Suso|Kuhol",
+"Earthworm|Bulate|Worm",
+"Dragonfly|Tutubi",
+"Toad|Cane Toad",
+"Goldfish",
+"Skink|Bubuli"
+],
+"D": [
+"Treeshrew|Palawan Treeshrew",
+"Mongoose",
+"Stink Badger|Palawan Stink Badger|Pantot"
+]
+},
+"alias": {
+"Philippine Eagle": "Eagle|Agila",
+"Chicken": "Rooster|Hen|Tandang|Inahin",
+"Butiki": "Lizard",
+"Rat": "Mouse|Bubuwit"
+}
+},
+"cafe": {
+"add": {
+"S": [
+"Don Macchiatos|Don Macchiato",
+"Big Brew",
+"Chagee",
+"Compose Coffee|Compose",
+"Krispy Kreme"
+],
+"R": [
+"Kopi Kenangan|Kenangan",
+"Bacha Coffee|Bacha",
+"Milksha",
+"Quickly",
+"Tokyo Bubble Tea",
+"Presotea",
+"Comebuy",
+"Koomi",
+"Kkopi Tea|Kkopi",
+"Harlan and Holden|Harlan + Holden"
+]
+},
+"alias": {
+"Starbucks": "SB|Starbs|Starbuck",
+"Coco": "Coco Milk Tea|CoCo Fresh Tea and Juice",
+"Gong Cha": "Gongcha Tea",
+"Tim Hortons": "Tims",
+"Bo's Coffee": "Bos",
+"Pickup Coffee": "Pickup"
+}
+},
+"anime": {
+"add": {
+"S": [
+"Dr. Slump",
+"Prince of Tennis",
+"Eyeshield 21",
+"Shaman King",
+"Seven Deadly Sins|Nanatsu no Taizai",
+"Sakamoto Days",
+"Delicious in Dungeon|Dungeon Meshi",
+"Cooking Master Boy|Chuka Ichiban",
+"Yakitate Japan",
+"Medabots",
+"Zoids",
+"Bakugan",
+"Inazuma Eleven",
+"Blue Exorcist",
+"Soul Eater",
+"Black Butler",
+"Ouran High School Host Club|Ouran"
+],
+"R": [
+"Gachiakuta",
+"Hell's Paradise|Jigokuraku",
+"Mashle",
+"Wind Breaker",
+"Undead Unluck",
+"Blue Box|Ao no Hako",
+"My Dress-Up Darling",
+"The Dangers in My Heart",
+"Rent-a-Girlfriend",
+"Crush Gear Turbo|Crush Gear",
+"B-Daman",
+"Monster Rancher",
+"Love Hina",
+"School Rumble",
+"Special A",
+"Lovely Complex",
+"Peach Girl",
+"Marmalade Boy",
+"Gakuen Alice|Alice Academy",
+"Mon Colle Knights",
+"Sergeant Keroro|Keroro|Sgt. Frog",
+"Astro Boy",
+"Daddy Long Legs|Judy Abbott",
+"Little Women",
+"Ghost Stories",
+"Magical DoReMi|Ojamajo Doremi",
+"Wedding Peach",
+"Saint Seiya|Knights of the Zodiac",
+"Fist of the North Star|Hokuto no Ken",
+"City Hunter",
+"Parasyte",
+"Erased",
+"Angel Beats",
+"No Game No Life",
+"Overlord",
+"Made in Abyss",
+"Tower of God",
+"Akame ga Kill",
+"Darling in the Franxx",
+"The Quintessential Quintuplets",
+"The Rising of the Shield Hero|Shield Hero",
+"Classroom of the Elite",
+"Record of Ragnarok",
+"Baki",
+"Kengan Ashura",
+"Nana",
+"Gurren Lagann",
+"Samurai Champloo",
+"Future Diary|Mirai Nikki"
+],
+"D": [
+"Nintama Rantaro|Ninja Boy",
+"Air Gear",
+"Blue Dragon",
+"Psycho-Pass",
+"Black Lagoon",
+"Elfen Lied",
+"Durarara",
+"Dororo",
+"Zom 100",
+"Orb",
+"Takopi's Original Sin",
+"Medalist",
+"Lazarus"
+]
+},
+"alias": {
+"Naruto": "Naruto Shippuden|Boruto Naruto Next Generations",
+"Dragon Ball": "Dragon Ball Super|Dragon Ball GT",
+"Demon Slayer": "Kimetsu",
+"Pokemon": "Pocket Monsters",
+"Slam Dunk": "The First Slam Dunk",
+"My Hero Academia": "Hero Academia",
+"Hunter x Hunter": "Hunter Hunter",
+"Detective Conan": "Conan",
+"Hajime no Ippo": "Knock Out"
+}
+},
+"roblox": {
+"add": {
+"P": [
+"Steal an Egg"
+],
+"S": [
+"Plants vs Brainrots",
+"Blue Lock Rivals",
+"Build a Boat for Treasure|Build a Boat",
+"Berry Avenue",
+"Ink Game",
+"All Star Tower Defense|ASTD"
+],
+"R": [
+"The Forge",
+"Violence District",
+"Hunty Zombie",
+"Anime Last Stand",
+"Anime Adventures",
+"Sol's RNG",
+"Basketball Zero",
+"Volleyball Legends",
+"Livetopia",
+"Club Roblox",
+"SharkBite",
+"Prison Life",
+"Barry's Prison Run",
+"Big Paintball",
+"Emergency Response Liberty County|ERLC|Liberty County",
+"Greenville",
+"Ro-Ghoul",
+"Scary Shawarma Kiosk|Shawarma",
+"Catalog Avatar Creator",
+"Legends of Speed",
+"Weird Strict Dad",
+"Fling Things and People",
+"Super Golf"
+],
+"D": [
+"Super Bomb Survival",
+"Vehicle Legends",
+"Color or Die"
+]
+},
+"alias": {
+"Blox Fruits": "Blox Fruit",
+"Grow a Garden": "GAG",
+"Steal a Brainrot": "SAB",
+"Rivals": "Roblox Rivals",
+"Escape Tsunami for Brainrots": "Escape Tsunami"
+}
+},
+"mall": {
+"add": {
+"P": [
+"SM|SM Supermalls|SM Mall"
+],
+"S": [
+"Robinsons Place|Robinsons",
+"Ayala Malls|Ayala Mall",
+"SM City Davao",
+"SM City Bacoor",
+"SM City Dasmarinas|SM Dasma",
+"SM City San Lazaro",
+"SM Sucat",
+"SM East Ortigas",
+"SM Valenzuela",
+"SM Marilao",
+"SM Taytay",
+"SM Calamba",
+"SM Lipa",
+"SM Santa Rosa|SM Sta Rosa",
+"SM Batangas",
+"SM Bacolod",
+"SM CDO|SM Cagayan de Oro|SM CDO Downtown",
+"SM Telabastagan",
+"Newport Mall|Newport",
+"Robinsons Antipolo",
+"Ayala Malls Solenad|Solenad|Nuvali",
+"One Bonifacio|One Bonifacio High Street"
+],
+"R": [
+"SM Novaliches",
+"SM Grand Central",
+"SM BF|SM BF Paranaque",
+"SM Muntinlupa",
+"SM Molino",
+"SM San Mateo",
+"SM San Jose del Monte|SM SJDM",
+"SM Baliwag|SM Baliuag",
+"SM Cabanatuan",
+"SM Tarlac",
+"SM Rosales",
+"SM Urdaneta",
+"SM Olongapo",
+"SM Lucena",
+"SM San Pablo",
+"SM Naga",
+"SM Legazpi",
+"SM General Santos|SM Gensan",
+"SM Consolacion",
+"SM J Mall",
+"Mitsukoshi|Mitsukoshi BGC",
+"Opus Mall|Opus",
+"Parqal",
+"Ayala Malls Cloverleaf|Cloverleaf",
+"Ayala Malls Serin|Serin",
+"Ayala Malls The 30th|The 30th",
+"Ayala Malls Central Bloc|Central Bloc",
+"Greenfield|Greenfield District",
+"SM Cherry|Cherry Foodarama",
+"Ayala Malls Gatewalk|Gatewalk|Gatewalk Central"
+]
+},
+"alias": {
+"SM Mall of Asia": "SM Moa Complex",
+"Glorietta": "Glorieta Mall",
+"Trinoma": "Tri Noma Ayala",
+"Greenhills": "Greenhills Shopping Center|GH",
+"Shangri-La Plaza": "Shangri-La Mall|Shang Mall",
+"SM Aura": "Aura|SM Aura Premier",
+"Gateway Mall": "Araneta|Araneta Center",
+"Venice Grand Canal": "Venice|Venice Mall"
+}
+}
+}

@@ -17,7 +17,7 @@
 "P": [
 "Pinoy Henyo",
 "Kalyeserye|AlDub",
-"Juan for All All for Juan|Juan for All|Sugod Bahay",
+"Juan for All All for Juan|Juan for All|Sugod Bahay|Sugod Bahay Mga Kapatid",
 "Little Miss Philippines",
 "Bulagaan",
 "Bawal Judgmental|Bawal Judgemental"
@@ -30,7 +30,10 @@
 "That's My Bae",
 "Jackpot En Poy|Jack En Poy",
 "Miss Millennial Philippines|Millennial Philippines",
-"Trip to Jerusalem"
+"Trip to Jerusalem",
+"Gimme 5|Gimme 5 Laro ng mga Henyo|Gimme Five",
+"Peraphy",
+"Mr. Macho|Mister Macho"
 ],
 "R": [
 "Doble Cara|Doble Kara",
@@ -41,11 +44,16 @@
 "Lenten Special",
 "Pinoy Rap|Flip Eat",
 "BakClash|Bak Clash",
-"Barangay Olympics",
+"Barangay Olympics|Eat Bulaga Olympics|EB Olympics",
 "EB Babes",
 "Ikaw at Echo",
 "Kakaibang Bida",
-"Itaktak Mo"
+"Itaktak Mo|Taktak Mo|Taktak Mo o Tatakbo",
+"Barangay Bulagaan",
+"EB Centerstage",
+"Dear Eat Bulaga",
+"That's My Boyfriend",
+"EB Happy"
 ],
 "D": [
 "Bulaga High",
@@ -60,7 +68,17 @@
 "Kalde-kaldero",
 "I-Search Na 'Yan",
 "EB Dance Station",
-"Cash in a Flash|Cars n' Cash in a Flash"
+"Cash in a Flash|Cars n' Cash in a Flash",
+"U-Bet",
+"Sige Ano Kaya Mo Sakmo|Sige Ano Kaya Mo|Sakmo",
+"DC 2021: Maja on Stage|Maja on Stage",
+"Bida Next",
+"Word of the Rings",
+"Rewind: The Comeback Stage|Rewind",
+"Eat Na Ta",
+"Hi-Lo Todo Panalo",
+"Music Hero",
+"Suffer Sireyna"
 ],
 "K": [
 "Aiza's Kiddie Korner",
@@ -75,7 +93,11 @@
 "Biogesic Biolympics",
 "Kahit Sino Pwede",
 "EB Gymeoke",
-"English 101 with Jimmy Saints|English 101"
+"English 101 with Jimmy Saints|English 101",
+"Ang Alamat ng Batang Hamog|Batang Hamog",
+"Babala Wag Kayong Ganun|Wag Kayong Ganun",
+"Send in Your Dreams",
+"Bulagaan Olympics"
 ]
 },
 "close": {
@@ -84,7 +106,8 @@
 },
 "src": [
 "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Eat_Bulaga!_segments",
-"https://www.pep.ph/news/local/173830/eat-bulaga-segments-a755-20230615-lfrm"
+"https://www.pep.ph/news/local/173830/eat-bulaga-segments-a755-20230615-lfrm",
+"https://wikiwand.com/en/articles/Eat_Bulaga"
 ]
 },
 {
@@ -97,16 +120,16 @@
 "strip": [],
 "tiers": {
 "P": [
-"Eugene|Yusuke|Yusuke Urameshi",
+"Eugene|Yusuke|Yusuke Urameshi|Urameshi",
 "Vincent|Hiei",
-"Dennis|Kurama|Yoko Kurama",
+"Dennis|Kurama|Yoko Kurama|Shuichi|Shuichi Minamino|Shuichi Minamono",
 "Alfred|Kuwabara|Kazuma Kuwabara",
-"Taguro|Toguro|Younger Toguro|Otouto Toguro"
+"Taguro|Toguro|Younger Toguro|Otouto Toguro|Toguro Brothers|Taguro Brothers"
 ],
 "S": [
-"Genkai|Master Jeremiah|Jeremiah",
+"Genkai|Master Jeremiah|Jeremiah|Master Genkai",
 "Jenny|Keiko|Keiko Yukimura",
-"Charlene|Sharlene|Botan",
+"Charlene|Sharlene|Botan|Boton",
 "Jericho|Koenma",
 "Sensui|Shinobu Sensui",
 "Elder Toguro|Older Toguro|Ani Toguro",
@@ -114,7 +137,7 @@
 "Yukina|Mikaela"
 ],
 "R": [
-"Sakyo|Mr. Valdez",
+"Sakyo|Mr. Valdez|Valdez",
 "Suzaku|Lazarus",
 "Byakko|White Tiger",
 "Seiryu|Blue Dragon",
@@ -146,7 +169,12 @@
 "Hagiri|Kaname Hagiri|Sniper",
 "Dr. Kamiya|Kamiya",
 "Amanuma|Game Master",
-"Suzuki|Beautiful Suzuki"
+"Suzuki|Beautiful Suzuki",
+"Eikichi",
+"Shigure",
+"Kuroko Sanada|Kuroko",
+"Enki",
+"Takanaka|Mr. Takanaka"
 ],
 "K": [
 "Shiori|Shiori Minamino",
@@ -158,7 +186,14 @@
 "Yanagisawa|Copy",
 "Kido|Asato Kido",
 "Ruka",
-"Gama"
+"Gama",
+"Risho|Rishou",
+"Zeru",
+"Bakken",
+"Urashima|Ura Urashima",
+"Kuronue",
+"Kokou",
+"Natsume"
 ]
 },
 "close": {
@@ -179,26 +214,30 @@
 "strip": [],
 "tiers": {
 "P": [
-"Pepito Manaloto",
+"Pepito Manaloto|Pepito|Manaloto",
 "Home Along Da Riles|Home Along",
 "Okay Ka Fairy Ko|Okey Ka Fairy Ko|OKFK",
 "John en Marsha|John and Marsha",
-"Home Sweetie Home"
+"Home Sweetie Home|HSH|Home Sweetie Home Extra Sweet",
+"Daddy's Gurl|Daddys Girl"
 ],
 "S": [
 "Palibhasa Lalake",
 "Oki Doki Doc",
-"Iskul Bukol",
+"Iskul Bukol|Iskol Bukol|School Bukol",
 "Toda Max",
 "Daddy Di Do Du",
 "Ang Tanging Ina",
 "Vampire ang Daddy Ko",
 "Ober Da Bakod",
 "Kool Ka Lang",
-"Hay Bahay"
+"Hay Bahay",
+"Happy Together",
+"Jose and Maria's Bonggang Villa|Jose and Maria|Bonggang Villa",
+"Open 24/7"
 ],
 "R": [
-"Abangan ang Susunod na Kabanata",
+"Abangan ang Susunod na Kabanata|Abangan",
 "Chicks to Chicks",
 "Idol Ko si Kap",
 "Beh Bote Nga",
@@ -211,7 +250,11 @@
 "Daboy en Da Girl",
 "Whattamen",
 "All Together Now",
-"Bida si Mister Bida si Misis"
+"Bida si Mister Bida si Misis",
+"Oh My Dad",
+"Da Pers Family|Da Pers",
+"Everybody Hapi",
+"Hapi House"
 ],
 "D": [
 "Aalog-Alog",
@@ -229,7 +272,10 @@
 "Lagot Ka Isusumbong Kita|Lagot Ka",
 "Ful Haus",
 "Haybol Rambol",
-"Who's Your Daddy Now"
+"Who's Your Daddy Now",
+"My Darling Aswang",
+"Funny Ka Pare Ko",
+"Buddy en Sol"
 ],
 "K": [
 "Bora Sons of the Beach",
@@ -253,7 +299,10 @@
 },
 "src": [
 "https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_ABS-CBN",
-"https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_programs_aired_by_GMA_Network"
+"https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_programs_aired_by_GMA_Network",
+"https://en.wikipedia.org/wiki/Daddy%27s_Gurl",
+"https://www.wikipedia.org/wiki/Oh_My_Dad!",
+"https://mobileapps.wikiwand.com/en/Open_24/7_(TV_series)"
 ]
 },
 {
@@ -270,10 +319,10 @@
 "tiers": {
 "P": [
 "Batibot",
-"Sineskwela|Sine'skwela",
-"Goin' Bulilit",
+"Sineskwela|Sine'skwela|Sine Eskwela",
+"Goin' Bulilit|Going Bulilit",
 "Hiraya Manawari",
-"Math-Tinik|Math Tinik",
+"Math-Tinik|Math Tinik|Matinik",
 "Ang TV"
 ],
 "S": [
@@ -281,7 +330,7 @@
 "Wansapanataym",
 "Art Angel",
 "Epol Apple|Epol/Apple",
-"ATBP|Awit Titik at Bilang na Pambata",
+"ATBP|Awit Titik at Bilang na Pambata|Awit Titik at Bilang",
 "The Voice Kids",
 "Little Big Star",
 "Tropang Potchi"
@@ -291,13 +340,20 @@
 "5 and Up|Five and Up",
 "Jollitown|The Jollitown Kids Show",
 "Team Yey",
-"Daig Kayo ng Lola Ko",
+"Daig Kayo ng Lola Ko|Daig Kayo",
 "Star Circle Kid Quest",
 "StarStruck Kids",
 "Kulilits",
 "Batang Batibot",
 "Tawag ng Tanghalan Kids",
-"Your Face Sounds Familiar Kids"
+"Your Face Sounds Familiar Kids",
+"Kuwentong Pambata",
+"Alikabuk",
+"Karen's World",
+"Mga Kwento ni Lola Basyang|Lola Basyang",
+"Tropang Trumpo",
+"iBilib",
+"Ora Engkantada"
 ],
 "D": [
 "Koko Kwik Kwak",
@@ -307,7 +363,8 @@
 "Penpen de Sarapen",
 "Art Jam",
 "Wikaharian",
-"Little Big Shots"
+"Little Big Shots",
+"Promil I-Shine Talent Camp|I-Shine Talent Camp"
 ],
 "K": [
 "Kaluskos Musmos",
@@ -332,7 +389,8 @@
 "https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_ABS-CBN",
 "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_programs_aired_by_GMA_Network",
 "https://filipiknow.net/most-nostalgic-childrens-tv-shows-philippines/",
-"https://www.manillenials.com/10-favorite-90s-philippine-educational-tv-shows/"
+"https://www.manillenials.com/10-favorite-90s-philippine-educational-tv-shows/",
+"https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_Knowledge_Channel"
 ]
 },
 {
@@ -345,11 +403,11 @@
 "strip": [],
 "tiers": {
 "P": [
-"Angelica Panganiban|Angelica",
+"Angelica Panganiban|Angelica|Angge",
 "John Prats",
 "Pokwang",
-"Jayson Gainza",
-"Melai Cantiveros|Melai",
+"Jayson Gainza|Jason Gainza",
+"Melai Cantiveros|Melai|Melai Francisco",
 "Zanjoe Marudo|Zanjoe"
 ],
 "S": [
@@ -391,7 +449,7 @@
 "Princess Ryan",
 "AA Ponce|A.A. Ponce",
 "Rasheed Collado|Rasheed",
-"Le Chazz|LeChazz",
+"Le Chazz|LeChazz|Lechaz",
 "Shine Kuk",
 "Saicy Aguila"
 ]
@@ -416,8 +474,8 @@
 ],
 "tiers": {
 "P": [
-"Kevin Cosme|Kevin",
-"Azon|Aling Azon",
+"Kevin Cosme|Kevin|Kevin Kosme|Tatay Kevin",
+"Azon|Aling Azon|Azon Cosme|Nanay Azon",
 "Baldo Cosme|Baldo"
 ],
 "S": [
@@ -440,14 +498,14 @@
 "Hercules",
 "Paktol",
 "Trisha",
-"Boss Tino|Tino"
+"Boss Tino|Tino|Bos Tino"
 ],
 "D": [
 "Linggit",
 "Sheryl",
 "Nonie",
 "Tomas|Mang Tomas",
-"Pikong Madamba|Pikong",
+"Pikong Madamba|Pikong|Victor Madamba",
 "Ms. Sion|Sion",
 "Budoy",
 "Liwie",
@@ -492,32 +550,45 @@
 "strip": [],
 "tiers": {
 "P": [
-"Ballpen|Ball Pen|Pen",
+"Ballpen|Ball Pen|Pen|Bolpen|Gel Pen",
 "Pencil|Lapis|Mongol|Mongol Pencil",
 "Notebook|Kuwaderno",
-"Paper|Pad Paper|Papel",
+"Paper|Pad Paper|Papel|Yellow Paper",
 "Eraser|Pambura",
-"Ruler",
+"Ruler|Panukat",
 "Crayons|Crayola",
-"Sharpener|Pantasa",
-"Bag|School Bag|Backpack"
+"Sharpener|Pantasa|Pencil Sharpener",
+"Bag|School Bag|Backpack|Knapsack",
+"Book|Books|Libro|Textbook",
+"Cutter"
 ],
 "S": [
-"Scissors|Gunting",
-"Glue|Elmer's Glue",
+"Scissors|Gunting|Scissor",
+"Glue|Elmer's Glue|Glue Stick|Pandikit",
 "Paste",
 "Pencil Case",
-"Coloring Book",
+"Coloring Book|Coloring Materials",
 "Colored Pencils|Color Pencil",
 "Intermediate Paper|One Whole|Yellow Pad",
 "Plastic Cover|Book Cover",
-"Highlighter",
-"Correction Tape",
-"Calculator",
+"Highlighter|Stabilo",
+"Correction Tape|Correction Pen",
+"Calculator|Scientific Calculator",
 "Marker|Pentel Pen",
 "Folder",
 "Lunch Box|Baon",
-"Water Jug|Tumbler|Water Bottle"
+"Water Jug|Tumbler|Water Bottle",
+"Clear Book",
+"Binder|Ring Binder",
+"Sketch Pad|Drawing Book|Sketchbook|Drawing Pad",
+"Chalk|Tisa",
+"Handkerchief|Panyo",
+"Umbrella|Payong",
+"Tissue|Tissue Paper",
+"Laptop",
+"Tablet",
+"Cellphone|Phone",
+"Colored Paper"
 ],
 "R": [
 "Manila Paper",
@@ -537,7 +608,30 @@
 "Envelope|Brown Envelope",
 "Composition Notebook|Theme Book",
 "Oslo Paper|Bond Paper",
-"Sticky Notes|Post-it"
+"Sticky Notes|Post-it",
+"Plastic Envelope|Expanding Envelope|Expandable Envelope",
+"Clipboard",
+"Notepad|Memo Pad",
+"Whiteboard Marker",
+"Mechanical Pencil|Technical Pen",
+"Pencil Lead|Lead",
+"Poster Paint|Poster Color|Acrylic Paint|Paint",
+"Palette",
+"Dictionary",
+"Flash Drive|USB",
+"Earphones|Headphones",
+"Wet Wipes|Wipes",
+"Face Mask",
+"Bimpo|Towel|Face Towel",
+"Rag|Basahan|Trapo",
+"Floor Wax",
+"Dustpan|Pandakot",
+"Soap|Sabon",
+"Yarn|Sinulid",
+"Styrofoam",
+"Cardboard|Karton",
+"Felt Paper",
+"Lanyard|ID Lace"
 ],
 "D": [
 "Oil Pastel|Craypas",
@@ -590,12 +684,12 @@
 ],
 "tiers": {
 "P": [
-"Teks|Texts",
+"Teks|Texts|Text|Tex",
 "Pogs|Pog",
 "Tamiya|Mini 4WD|Tamiya Mini 4WD",
-"Holen|Marbles|Jolens",
+"Holen|Marbles|Jolens|Jolen|Marble",
 "Brick Game|Tetris",
-"Tamagotchi"
+"Tamagotchi|Digital Pet|Virtual Pet"
 ],
 "S": [
 "Yoyo|Yo-yo",
@@ -604,10 +698,19 @@
 "Game Boy|Gameboy",
 "Barbie|Barbie Doll",
 "Lego",
-"Family Computer|Famicom",
+"Family Computer|Famicom|Family Com",
 "Voltes V",
 "Water Gun",
-"Paper Dolls|Paper Doll"
+"Paper Dolls|Paper Doll",
+"PlayStation|PS1",
+"Manika|Doll",
+"Toy Car|Kotse-kotsehan",
+"Action Figures|Action Figure",
+"Teddy Bear|Stuffed Toy",
+"Basketball Cards|NBA Cards",
+"Remote Control Car|RC Car",
+"Tirador|Slingshot",
+"Bike|Bicycle|Bisikleta"
 ],
 "R": [
 "Beyblade",
@@ -618,19 +721,31 @@
 "Hot Wheels",
 "Jackstone|Jackstones|Jack Stones",
 "Sipa",
-"Rubber Bands|Goma",
+"Rubber Bands|Goma|Lastiko",
 "Slinky",
 "Stickers|Sticker Album",
 "Kite|Saranggola",
 "Lutu-lutuan|Cooking Set",
-"Robot"
+"Robot",
+"Super Nintendo|SNES",
+"Toy Soldiers|Army Men",
+"Plastic Balloon|Plastik Balloon",
+"Bubbles|Bubble Maker",
+"Clay|Play-Doh",
+"Digivice|Digimon",
+"Power Rangers",
+"Rollerblades",
+"Scooter",
+"Sky Dancer|Sky Dancers",
+"Walkman",
+"Pager|Beeper"
 ],
 "D": [
 "He-Man|Masters of the Universe",
 "She-Ra|Princess of Power",
 "Gobots",
 "Gundam|Gunpla",
-"Pellet Gun|Baril-barilan",
+"Pellet Gun|Baril-barilan|BB Gun|Airsoft",
 "Magic the Gathering",
 "Pokemon",
 "Yu-Gi-Oh",
@@ -638,7 +753,12 @@
 "Nintendo|NES",
 "Sega",
 "Walkie Talkie",
-"Slam Book|Slumbook"
+"Slam Book|Slumbook",
+"Kaleidoscope",
+"Magic 8 Ball",
+"Toy Phone",
+"Sailor Moon Wand",
+"Discman"
 ],
 "K": [
 "Legend of the Five Rings",

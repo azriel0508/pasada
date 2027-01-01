@@ -79,7 +79,10 @@
 "Adhara",
 "Bathala",
 "Imok",
-"Nuno"
+"Nuno",
+"Gargan",
+"Ec'naad",
+"Harahen"
 ],
 "D": [
 "Butil",
@@ -110,7 +113,15 @@
 "Aera",
 "Aure",
 "Rosing",
-"Lakan"
+"Lakan",
+"Kapre",
+"Caleb Salvador|Caleb",
+"Celebes",
+"Erenea",
+"Mantal Isman|Mantal",
+"Amarro",
+"Rael",
+"Pagaspas"
 ],
 "K": [
 "Hafte Lanzu|Lanzu",
@@ -153,7 +164,16 @@
 "Emil Salvador|Emilio Salvador",
 "Cami Salvador|Camille Salvador",
 "Marge",
-"Gigi"
+"Gigi",
+"Elias",
+"Sera",
+"Enuo",
+"Blanco",
+"Jessica",
+"Salome",
+"Kyle",
+"Louie",
+"Lip-aya"
 ]
 },
 "close": {
@@ -163,7 +183,8 @@
 "src": [
 "https://en.wikipedia.org/wiki/List_of_Encantadia_(2016_TV_series)_characters",
 "https://en.wikipedia.org/wiki/Encantadia_(2005_TV_series)",
-"https://www.wikiwand.com/en/articles/Encantadia_Chronicles:_Sang'gre"
+"https://www.wikiwand.com/en/articles/Encantadia_Chronicles:_Sang'gre",
+"https://en.wikipedia.org/wiki/Sang'gre_(TV_series)"
 ]
 },
 {
@@ -183,8 +204,8 @@
 "Gabriel|Gabriel Montenegro",
 "Vultra|Violeta|Veronica",
 "Rasmus",
-"Pagaspas|Gas|Paggy",
-"Lawiswis|Wis"
+"Pagaspas|Gas|Paggy|Bogart",
+"Lawiswis|Wis|Emily"
 ],
 "S": [
 "Bagwis",
@@ -193,7 +214,7 @@
 "Daragit",
 "Panabon",
 "Aviona",
-"Almiro",
+"Almiro|Rodrigo Manalastas",
 "Kuwak|Makisig",
 "Tuka",
 "Lourdes",
@@ -227,7 +248,8 @@
 "Estrea",
 "Linang",
 "Lumbas",
-"Florona"
+"Florona",
+"Rodrigo"
 ],
 "D": [
 "Pamela",
@@ -243,7 +265,11 @@
 "Dionisio",
 "Consuelo Manalastas|Elo",
 "Uwak-ak|Wak",
-"Tagaktak|Tak"
+"Tagaktak|Tak",
+"Antonio",
+"Pirena",
+"Lira",
+"Simeon"
 ],
 "K": [
 "Banoy",
@@ -263,7 +289,18 @@
 "Lazcano",
 "Musmos",
 "Sakmal",
-"Hampas"
+"Hampas",
+"Ronnie",
+"Sandro",
+"Tisay",
+"Diosdado",
+"Amang",
+"Marga",
+"Patty",
+"Riya",
+"Adora",
+"Shiela",
+"Belinda"
 ]
 },
 "close": {
@@ -431,7 +468,8 @@
 "Voltes V": "That's the robot, not a character."
 },
 "src": [
-"https://en.wikipedia.org/wiki/Voltes_V_Legacy"
+"https://en.wikipedia.org/wiki/Voltes_V_Legacy",
+"https://wikiwand.com/en/articles/Voltes_V_Legacy"
 ]
 },
 {
@@ -455,26 +493,26 @@
 ],
 "tiers": {
 "P": [
-"Maria Clara|Clarita",
-"Klay|Maria Clara Infantes",
-"Crisostomo Ibarra|Ibarra|Juan Crisostomo Ibarra",
+"Maria Clara|Clarita|Maria Clara delos Santos",
+"Klay|Maria Clara Infantes|Klay Infantes",
+"Crisostomo Ibarra|Ibarra|Juan Crisostomo Ibarra|Crisostomo|Juan Crisostomo",
 "Simoun",
 "Fidel|Fidel de los Reyes",
-"Damaso|Padre Damaso Verdolagas",
+"Damaso|Padre Damaso Verdolagas|Father Damaso|Fray Damaso",
 "Sisa",
 "Elias",
 "Basilio"
 ],
 "S": [
-"Salvi|Bernardo Salvi",
+"Salvi|Bernardo Salvi|Father Salvi|Fray Salvi",
 "Tiago|Kapitan Tiago|Santiago de los Santos",
 "Isabel",
 "Juli|Juliana de Dios|Huli",
 "Isagani",
-"Tales|Kabesang Tales|Telesforo de Dios",
+"Tales|Kabesang Tales|Telesforo de Dios|Matanglawin",
 "Paulita Gomez|Paulita",
 "Victorina|Victorina de Espadana",
-"Tasio|Pilosopo Tasio|Anastasio",
+"Tasio|Pilosopo Tasio|Anastasio|Tandang Tasio",
 "Crispin",
 "Sibyla",
 "Tiburcio|Tiburcio de Espadana",
@@ -498,7 +536,7 @@
 "Camorra",
 "Custodio|Custodio de Salazar",
 "Irene",
-"Alferez|El Alferez",
+"Alferez|El Alferez|Alperes",
 "Victoria",
 "Andeng",
 "Pablito"
@@ -549,19 +587,20 @@
 "tiers": {
 "P": [
 "Lolong|Rolando Candelaria",
-"Dona Banson|Donatella Banson|Dona",
+"Dona Banson|Donatella Banson|Dona|Donatella",
 "Armando Banson|Armando",
 "Elsie Dominguez|Elsie",
 "Martin Candelaria|Martin Banson|Martin",
-"Bella Melendez|Isabella Melendez|Bella"
+"Bella Melendez|Isabella Melendez|Bella",
+"Dakila"
 ],
 "S": [
 "Karina Marabe|Karina",
-"Narsing Candelaria|Narsing",
-"Isabel",
+"Narsing Candelaria|Narsing|Narciso Candelaria|Narciso",
+"Isabel|Isabelita|Isabelita Candelaria",
 "Bokyo|Victoriano dela Cruz",
 "Lucas Morales|Lucas",
-"Abet Dominguez|Abet",
+"Abet Dominguez|Abet|Alberto Dominguez",
 "Marco Mendrano|Marco",
 "Dolores Baticusin|Dolores",
 "Ines Candelaria|Ines",
@@ -605,7 +644,10 @@
 "Tigreal",
 "Grasya",
 "Manuel Magtalas",
-"Pacquito Magtalas"
+"Pacquito Magtalas",
+"Victor",
+"Luciano",
+"Reyes"
 ],
 "K": [
 "Roxie",
@@ -624,7 +666,9 @@
 },
 "close": {},
 "src": [
-"https://en.wikipedia.org/wiki/Lolong_(TV_series)"
+"https://en.wikipedia.org/wiki/Lolong_(TV_series)",
+"https://wiki.riteme.site/wiki/Lolong_(TV_series)",
+"https://www.gmanetwork.com/entertainment/tv/lolong/77477/lolong-gagamit-ng-22-foot-animatronic-at-cgi-crocodile-na-nagngangalang-dakila/story"
 ]
 },
 {
@@ -747,7 +791,7 @@
 "Teresita Borromeo|Teresita|Morena",
 "Hiroshi Tanaka|Hiroshi",
 "Eduardo dela Cruz|Eduardo",
-"Yuta Saitoh|Yuta|Saitoh"
+"Yuta Saitoh|Yuta|Saitoh|Col Yuta Saitoh|Colonel Saitoh|Colonel Yuta Saitoh"
 ],
 "S": [
 "Julio Borromeo|Julio",
@@ -798,7 +842,8 @@
 },
 "close": {},
 "src": [
-"https://en.wikipedia.org/wiki/Pulang_Araw"
+"https://en.wikipedia.org/wiki/Pulang_Araw",
+"https://www.tvmaze.com/characters/1276714/pulang-araw-col-yuta-saitoh"
 ]
 }
 ]
