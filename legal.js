@@ -4,6 +4,8 @@
   "use strict";
   var URL_LEGAL = "legal.html", URL_GUIDE = "how-to-play/";
   var YEAR = "2026", OWNER = "PasikLabs";
+  /* the title calls Pasada "the Filipino Krillion", so the home screen must always show this line */
+  var NOTE = "Not made by, connected with, or endorsed by Krillion.";
 
   function css() {
     if (document.getElementById("lgcss")) return;
@@ -55,6 +57,13 @@
         ga.addEventListener("click", function (e) { e.stopPropagation(); });
         line.appendChild(document.createTextNode(" \u00b7 "));
         line.appendChild(ga);
+        /* phones show it after the copyright; wide screens have no copyright text, so it follows the links */
+        var svg = line.ownerSVGElement, copy = null;
+        if (svg) svg.querySelectorAll("text").forEach(function (x) { if (x.textContent.indexOf("\u00a9") > -1) copy = x; });
+        if (copy) {
+          copy.removeAttribute("letter-spacing");
+          copy.appendChild(document.createTextNode(" \u00b7 " + NOTE));
+        } else line.appendChild(document.createTextNode(" \u00b7 " + NOTE));
         return;
       }
       var a = document.createElement("a");
@@ -71,6 +80,7 @@
       g.addEventListener("click", function (e) { e.stopPropagation(); });
       line.appendChild(document.createTextNode(" · "));
       line.appendChild(g);
+      line.appendChild(document.createTextNode(" \u00b7 " + NOTE));
     });
   }
 
