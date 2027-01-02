@@ -59,7 +59,7 @@ function hub(){
  ${MK_OPEN?`<div class="jslot big"><button type="button" class="jarbtn" data-go="magkano" aria-label="Open Magkano?">${jarSVG(true,190,"₱")}</button>
   <div class="jcard"><div class="jct">MAGKANO?</div><p>${esc(GAMES.magkano.d)}</p><button type="button" class="btn" data-go="magkano">${mkd?`See today's prices · ${mkd.t} of 700`:"Guess today's 7 prices"}</button><button type="button" class="btn alt jmore" data-go="mahal">Which costs more?</button></div></div>`:""}
  ${ANO_OPEN?`<div class="jslot big"><button type="button" class="jarbtn" data-go="ano" aria-label="Open Ano Ako?">${jarSVG(true,190,"!")}</button>
-  <div class="jcard"><div class="jct">ANO AKO?</div><p>Something Filipino is hiding behind the curtain. Name it from its shadow before the curtain opens.</p><button type="button" class="btn" data-go="ano">Play today's 5</button></div></div>`:""}
+  <div class="jcard"><div class="jct">ANO AKO?</div><p>Name the Filipino thing from its shadow.</p><button type="button" class="btn" data-go="ano">Play</button></div></div>`:""}
  ${SOON.filter(k=>!(MK_OPEN&&k==="magkano")).map((k,i)=>`<div class="jslot"><div class="jarwrap">${jarSVG(false,110)}</div><div class="jtag" style="--r:${[-1.5,1,-1,1.5][i]}deg"><div class="jtn"><b>${GAMES[k].n}</b><span class="soonb">SOON</span></div><p>${esc(curly(GAMES[k].d))}</p></div></div>`).join("")}
 </div></div>`;
   main.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>{snd("jar");location.hash=b.dataset.go;}));
@@ -360,61 +360,55 @@ const anIds=k=>{const d=PP_ANO.days,n=dnum(k)-dnum(AN_EPOCH);return d[((n%d.leng
 function anDay(k){S.ano=S.ano||{};return S.ano[k]=S.ano[k]||{ids:anIds(k).slice(),p:[],t:0,c:0,x:[]};}
 const anPts=D=>Math.max(AN_MIN,AN_MAX-Math.floor(Math.min(D.t,AN_SECS)/AN_SECS*12)*5-20*(D.c+D.x.length));
 const anPic=(it,c)=>`<svg class="${c}" viewBox="0 0 300 260" aria-hidden="true">${it[3]}</svg>`;
-const anDot=v=>v>=80?100:v>=60?80:v>=40?50:20;
-const anBar=right=>`<div class="tvbar mkbar"><button type="button" class="lnk" data-home>← Store</button><h1 class="tvtitle">ANO AKO?</h1><span class="mkright">${right}</span></div>`;
-const AN_CUR=`<svg viewBox="0 0 100 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H100V194Q90 202 80 194T60 194T40 194T20 194T0 194Z" fill="#C8281F"/><path d="M12 0V196M32 0V196M52 0V196M72 0V196M92 0V196" stroke="#A31D16" stroke-width="7"/><path d="M4 0V194M24 0V194M44 0V194M64 0V194M84 0V194" stroke="#DB4A40" stroke-width="3"/></svg>`;
+const anDot=v=>v>=80?100:v>=60?80:v>=40?50:v?20:0;
+const AN_CUR='<svg viewBox="0 0 100 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H100V196H0Z" fill="#2B4A94"/><path d="M14 0V196M39 0V196M64 0V196M89 0V196" stroke="#243F80" stroke-width="9"/></svg>';
+/* the window: awning on top, the cloth, and a counter that holds one candy per item */
+const anWin=(inside,dots,label)=>`<div class="anwin"><div class="awn" aria-hidden="true"></div>${inside}<div class="ancount" id="dots" role="img" aria-label="${label}">${dots}</div></div>`;
+const anBar=right=>`<div class="anbar"><button type="button" class="lnk" data-home>← Store</button><h1>ANO AKO?</h1><b id="pts">${right}</b></div>`;
 function ano(){
   clearT();document.title="Ano Ako? Guess the Filipino thing · Para Po!";
   const k=anKey(),D=anDay(k),n=D.ids.length,i=D.p.length;
   if(i>=n)return anResults(k);
-  const id=D.ids[i],it=PP_ANO.items[id];
+  const it=PP_ANO.items[D.ids[i]];
   const names=shuffle([[it[1],it[2],1],...it[6].map(w=>PP_ANO.items[w]?[PP_ANO.items[w][1],PP_ANO.items[w][2]]:w.split("|"))],rng(dnum(k)*31+i));
   const dots=()=>D.ids.map((_,j)=>mkDot(j<D.p.length?anDot(D.p[j]):undefined,j===i&&D.p.length===i)).join("");
-  main.innerHTML=`<div class="awn" aria-hidden="true"></div><div class="tv mkw an">${anBar(esc(fmt(k)))}
-<div class="candies mkdots" id="dots" role="img" aria-label="Item ${i+1} of ${n}">${dots()}</div>
-<div class="mkgrid angrid"><div class="anstage" id="stage" role="img" aria-label="A shadow behind a curtain">${anPic(it,"anpic")}<div class="ancur l">${AN_CUR}</div><div class="ancur r">${AN_CUR}</div><div class="anrod"></div></div>
-<div class="mkside anside"><div class="anhead"><h2>What am I?</h2><b class="anpts" id="pts" aria-live="off"></b></div>
-<div class="anclues" id="clues" aria-live="polite"></div>
-<div id="play"><div class="anopts">${names.map((w,j)=>`<button type="button" class="anopt" data-j="${j}"><b>${esc(w[0])}</b>${w[0].toLowerCase()===w[1].toLowerCase()?"":`<small>${esc(w[1])}</small>`}</button>`).join("")}</div>
-<button type="button" class="help anclue" id="clue"><b></b></button></div>
-<div id="res" aria-live="polite"></div></div></div></div><div class="counter2" aria-hidden="true"></div>`;
+  main.innerHTML=`<div class="an">${anBar("")}
+${anWin(`<div class="anstage" id="stage" role="img" aria-label="A shadow behind a cloth">${anPic(it,"anpic")}<div class="ancur l">${AN_CUR}</div><div class="ancur r">${AN_CUR}</div></div>`,dots(),`Item ${i+1} of ${n}`)}
+<div class="anslot" id="slot" aria-live="polite"></div>
+<div class="anopts" id="opts">${names.map((w,j)=>`<button type="button" class="anopt" data-j="${j}"><b>${esc(w[0])}</b>${w[1]?`<small>${esc(w[1])}</small>`:""}</button>`).join("")}</div>
+<div class="anend" id="end" hidden><button type="button" class="tvnext" id="nx">${i===n-1?"Score":"Next"}</button></div></div>`;
   wireHome();awnDraw();
-  const stage=$("#stage"),B=[...main.querySelectorAll(".anopt")],cb=$("#clue");let last=performance.now(),over=false;
-  const paint=()=>{stage.style.setProperty("--o",Math.min(1,D.t/AN_SECS).toFixed(4));$("#pts").textContent=anPts(D)+" points";};
-  const clues=()=>{$("#clues").innerHTML=it[4].slice(0,D.c).map(c=>`<p>${esc(c)}</p>`).join("");cb.hidden=D.c>=it[4].length;cb.firstElementChild.textContent=`${D.c?"Another clue":"Give me a clue"} (20 points)`;};
+  const stage=$("#stage"),slot=$("#slot"),B=[...main.querySelectorAll(".anopt")];let last=performance.now(),over=false,ticks=0;
+  const paint=()=>{stage.style.setProperty("--o",Math.min(1,D.t/AN_SECS).toFixed(4));$("#pts").textContent=anPts(D);$("#pts").setAttribute("aria-label",anPts(D)+" points");};
+  const clue=()=>{slot.innerHTML=D.c?`<p>${esc(it[4])}</p>`:`<button type="button" class="lnk" id="clue" aria-label="Clue, costs 20 points">Clue −20</button>`;const c=$("#clue");if(c)c.addEventListener("click",()=>{D.c=1;snd("bulong");clue();paint();save();});};
   const miss=()=>B.forEach(b=>{if(D.x.includes(names[+b.dataset.j][0])){b.disabled=true;b.classList.add("out");}});
-  miss();clues();paint();
-  let ticks=0;
+  miss();clue();paint();
   timers.push(setInterval(()=>{const now=performance.now(),dt=Math.min(.5,(now-last)/1000);last=now;if(over||document.hidden||D.t>=AN_SECS)return;D.t=Math.min(AN_SECS,D.t+dt);paint();if(++ticks%5===0)save();},200));
-  cb.addEventListener("click",()=>{if(over||D.c>=it[4].length)return;D.c++;snd("bulong");clues();paint();save();});
   B.forEach(b=>b.addEventListener("click",()=>{
     if(over||b.disabled)return;const w=names[+b.dataset.j];
     if(!w[2]&&D.x.length<2){D.x.push(w[0]);save();snd("wrong");miss();paint();return;}
     over=true;clearT();
-    const pts=w[2]?anPts(D):0,ok=!!w[2],end=i===n-1;D.p.push(pts);D.t=0;D.c=0;D.x=[];
+    const ok=!!w[2],pts=ok?anPts(D):0,end=i===n-1;D.p.push(pts);D.t=0;D.c=0;D.x=[];
     if(end){D.s=D.p.reduce((a,x)=>a+x,0);if(k===today)played();S.best.ano=Math.max(S.best.ano||0,D.s);}
     save();snd(ok?"right":"wrong");
-    stage.classList.add("lit");stage.setAttribute("aria-label",`${it[1]}, ${it[2]}`);$("#dots").innerHTML=dots();
-    main.querySelector(".mkw").classList.add("done");$("#play").hidden=true;$("#clues").hidden=true;main.querySelector(".anhead").hidden=true;
-    $("#res").innerHTML=`<div class="mkverdict"><b class="v${ok?100:0}">${ok?(pts>=80?"Ang bilis!":"Tama!"):"Sayang!"}</b><span>${ok?"I am":"I was"}</span></div><div class="anname">${esc(it[1])}${it[1].toLowerCase()===it[2].toLowerCase()?"":`<small>${esc(it[2])}</small>`}</div><p class="anfact">${nice(it[5])}</p>
-<div class="mkrow"><button type="button" class="tvnext mkgo" id="nx">${end?"See my score":"Next one"}</button><b class="mkpts">+${pts} points</b></div>`;
+    stage.classList.add("lit");stage.setAttribute("aria-label",it[1]);$("#dots").innerHTML=dots();
+    $("#pts").textContent="+"+pts;$("#pts").className=ok?"ok":"no";
+    slot.innerHTML=`<h2 class="${ok?"ok":"no"}">${esc(it[1])}</h2>${it[2]?`<p>${esc(it[2])}</p>`:""}`;slot.classList.add("shown");
+    $("#opts").hidden=true;$("#end").hidden=false;
     const nx=$("#nx");nx.focus({preventScroll:true});nx.addEventListener("click",()=>{if(!end)snd("next");ano();if(end){snd(D.s>=400?"top":D.s>=200?"mid":"low");}scrollTo(0,0);});
   }));
 }
 function anResults(k){
-  const D=S.ano[k],t=D.s,max=D.ids.length*100,sq={100:"🟩",80:"🟨",50:"🟧",20:"🟥"},d=v=>v?anDot(v):0;
-  const share=`Ano Ako? · ${fmt(k)}\n${D.p.map(v=>v?sq[anDot(v)]:"⬜").join("")}  ${t}/${max}\nplaypasada.com/parapo.html#ano`;
-  const line=t>=max*.8?"Nothing gets past you!":t>=max*.55?"Sharp eyes.":t>=max*.3?"Not bad at all.":"Those curtains were tricky.";
-  main.innerHTML=`<div class="awn" aria-hidden="true"></div><div class="tv mkw">${anBar(esc(fmt(k)))}
-<div class="qsign rsign"><div class="qmeta"><span>TODAY'S ${D.ids.length} THINGS</span><span class="candies" role="img" aria-label="${D.p.join(", ")} points">${D.p.map(v=>mkDot(d(v))).join("")}</span></div>
-<div class="rscore">${t} <small>OF</small> ${max}</div><div class="rline">${line}</div></div>
-<div class="rbtns"><button type="button" class="tvnext" id="share">Copy result</button>${LAB?`<button type="button" class="help" id="again"><b>Play again (lab)</b></button><button type="button" class="help" id="nday"><b>Next day's set (lab)</b></button>`:""}</div>
-<div class="tvmsg" id="msg" aria-live="polite"></div>
-<ol class="rev3 mklist">${D.ids.map((id,j)=>{const it=PP_ANO.items[id];return it?`<li class="${D.p[j]?"ok":"no"}">${anPic(it,"anth")}<div class="rbody"><div class="ra"><b>${esc(it[1])}</b></div><div class="rt">${esc(it[2])}</div></div><span class="mkp">${mkDot(d(D.p[j]))}<b>${D.p[j]}</b></span></li>`:"";}).join("")}</ol>
-<p class="tvhint mkfoot">Five new things arrive at midnight.</p></div><div class="counter2" aria-hidden="true"></div>`;
+  const D=S.ano[k],t=D.s,max=D.ids.length*100,sq={100:"🟩",80:"🟨",50:"🟧",20:"🟥",0:"⬜"};
+  const share=`Ano Ako? · ${fmt(k)}\n${D.p.map(v=>sq[anDot(v)]).join("")}  ${t}/${max}\nplaypasada.com/parapo.html#ano`;
+  main.innerHTML=`<div class="an anres">${anBar("")}
+${anWin(`<div class="anscore"><strong>${t}</strong><span>of ${max}</span></div>`,D.p.map(v=>mkDot(anDot(v))).join(""),"Your five results")}
+<ul class="anshelf">${D.ids.map((id,j)=>{const it=PP_ANO.items[id];return it?`<li>${anPic(it,"anth")}<b>${esc(it[1])}</b><span class="${D.p[j]?"ok":"no"}">${D.p[j]}</span></li>`:"";}).join("")}</ul>
+<div class="anend"><button type="button" class="tvnext" id="share">Copy result</button></div><div class="tvmsg" id="msg" aria-live="polite"></div>
+${LAB?'<div class="anlab">Lab: <button type="button" class="lnk" id="again">play again</button><button type="button" class="lnk" id="nday">next set</button></div>':""}</div>`;
   wireHome();awnDraw();
   if(LAB){$("#again").addEventListener("click",()=>{delete S.ano[k];save();ano();scrollTo(0,0);});$("#nday").addEventListener("click",()=>{anOff++;ano();scrollTo(0,0);});}
-  $("#share").addEventListener("click",()=>{(navigator.clipboard?navigator.clipboard.writeText(share):Promise.reject()).then(()=>{$("#msg").textContent="Copied. Paste it in your group chat!";},()=>{$("#msg").textContent=share;});});
+  $("#share").addEventListener("click",()=>{(navigator.clipboard?navigator.clipboard.writeText(share):Promise.reject()).then(()=>{$("#share").textContent="Copied";},()=>{$("#msg").textContent=share;});});
 }
 
 /* ---------- Sukli Rush ---------- */
