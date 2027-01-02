@@ -53,11 +53,13 @@ function hub(){
   clearT();document.title="Para Po! Filipino minigames and daily trivia by Pasada";
   const t=S.trivia||{},td=t[today],mkd=S.mk&&S.mk[today]&&S.mk[today].t!==undefined?S.mk[today]:null;
   main.innerHTML=`<div class="jstore"><div class="jhead"><div><h1 class="jt">PARA PO!</h1><div class="js">SARI-SARI STOP · PICK A JAR</div></div><div class="jnote">${MK_OPEN?"Bagong dating: Magkano?":"Bawal ang utang ngayon. Trivia lang muna."}</div></div>
-<div class="jshelf${MK_OPEN?" two":""}">
+<div class="jshelf${ANO_OPEN?" two three":MK_OPEN?" two":""}">
  <div class="jslot big"><button type="button" class="jarbtn" data-go="tanong" aria-label="Open Filipino Trivia">${jarSVG(true,190,MK_OPEN?"?":"")}</button>
   <div class="jcard"><div class="jct">FILIPINO TRIVIA</div><p>${esc(GAMES.tanong.d)}</p><div class="chips"><span class="c1">3 easy</span><span class="c2">3 medium</span><span class="c3">1 hard</span></div><button type="button" class="btn" data-go="tanong">${td?`See today's answers · ${td.right} of 7`:"Open the jar"}</button></div></div>
  ${MK_OPEN?`<div class="jslot big"><button type="button" class="jarbtn" data-go="magkano" aria-label="Open Magkano?">${jarSVG(true,190,"₱")}</button>
   <div class="jcard"><div class="jct">MAGKANO?</div><p>${esc(GAMES.magkano.d)}</p><button type="button" class="btn" data-go="magkano">${mkd?`See today's prices · ${mkd.t} of 700`:"Guess today's 7 prices"}</button><button type="button" class="btn alt jmore" data-go="mahal">Which costs more?</button></div></div>`:""}
+ ${ANO_OPEN?`<div class="jslot big"><button type="button" class="jarbtn" data-go="ano" aria-label="Open Ano Ako?">${jarSVG(true,190,"!")}</button>
+  <div class="jcard"><div class="jct">ANO AKO?</div><p>Something Filipino is hiding behind the curtain. Name it from its shadow before the curtain opens.</p><button type="button" class="btn" data-go="ano">Play today's 5</button></div></div>`:""}
  ${SOON.filter(k=>!(MK_OPEN&&k==="magkano")).map((k,i)=>`<div class="jslot"><div class="jarwrap">${jarSVG(false,110)}</div><div class="jtag" style="--r:${[-1.5,1,-1,1.5][i]}deg"><div class="jtn"><b>${GAMES[k].n}</b><span class="soonb">SOON</span></div><p>${esc(curly(GAMES[k].d))}</p></div></div>`).join("")}
 </div></div>`;
   main.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>{snd("jar");location.hash=b.dataset.go;}));
@@ -347,6 +349,74 @@ function mahal(){
   ask();
 }
 
+/* ---------- Ano Ako? A shadow behind a curtain that slides open: the sooner you name it, the more it scores.
+   Lab only: needs parapo/ano.js, which parapo.html does not load yet. ---------- */
+const ANO_OPEN=LAB&&!!window.PP_ANO;
+const AN_EPOCH="2027-01-02",AN_SECS=20,AN_MAX=100,AN_MIN=10; /* 100 points fall to 40 over 20 s; a clue or a miss costs 20 more */
+let anOff=0;
+const anKey=()=>LAB?keyOf(dnum(today)+anOff):today;
+const anIds=k=>{const d=PP_ANO.days,n=dnum(k)-dnum(AN_EPOCH);return d[((n%d.length)+d.length)%d.length];};
+/* the item in play is saved too (time, clues, misses), so a reload can't win back points */
+function anDay(k){S.ano=S.ano||{};return S.ano[k]=S.ano[k]||{ids:anIds(k).slice(),p:[],t:0,c:0,x:[]};}
+const anPts=D=>Math.max(AN_MIN,AN_MAX-Math.floor(Math.min(D.t,AN_SECS)/AN_SECS*12)*5-20*(D.c+D.x.length));
+const anPic=(it,c)=>`<svg class="${c}" viewBox="0 0 300 260" aria-hidden="true">${it[3]}</svg>`;
+const anDot=v=>v>=80?100:v>=60?80:v>=40?50:20;
+const anBar=right=>`<div class="tvbar mkbar"><button type="button" class="lnk" data-home>← Store</button><h1 class="tvtitle">ANO AKO?</h1><span class="mkright">${right}</span></div>`;
+const AN_CUR=`<svg viewBox="0 0 100 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H100V194Q90 202 80 194T60 194T40 194T20 194T0 194Z" fill="#C8281F"/><path d="M12 0V196M32 0V196M52 0V196M72 0V196M92 0V196" stroke="#A31D16" stroke-width="7"/><path d="M4 0V194M24 0V194M44 0V194M64 0V194M84 0V194" stroke="#DB4A40" stroke-width="3"/></svg>`;
+function ano(){
+  clearT();document.title="Ano Ako? Guess the Filipino thing · Para Po!";
+  const k=anKey(),D=anDay(k),n=D.ids.length,i=D.p.length;
+  if(i>=n)return anResults(k);
+  const id=D.ids[i],it=PP_ANO.items[id];
+  const names=shuffle([[it[1],it[2],1],...it[6].map(w=>PP_ANO.items[w]?[PP_ANO.items[w][1],PP_ANO.items[w][2]]:w.split("|"))],rng(dnum(k)*31+i));
+  const dots=()=>D.ids.map((_,j)=>mkDot(j<D.p.length?anDot(D.p[j]):undefined,j===i&&D.p.length===i)).join("");
+  main.innerHTML=`<div class="awn" aria-hidden="true"></div><div class="tv mkw an">${anBar(esc(fmt(k)))}
+<div class="candies mkdots" id="dots" role="img" aria-label="Item ${i+1} of ${n}">${dots()}</div>
+<div class="mkgrid angrid"><div class="anstage" id="stage" role="img" aria-label="A shadow behind a curtain">${anPic(it,"anpic")}<div class="ancur l">${AN_CUR}</div><div class="ancur r">${AN_CUR}</div><div class="anrod"></div></div>
+<div class="mkside anside"><div class="anhead"><h2>What am I?</h2><b class="anpts" id="pts" aria-live="off"></b></div>
+<div class="anclues" id="clues" aria-live="polite"></div>
+<div id="play"><div class="anopts">${names.map((w,j)=>`<button type="button" class="anopt" data-j="${j}"><b>${esc(w[0])}</b>${w[0].toLowerCase()===w[1].toLowerCase()?"":`<small>${esc(w[1])}</small>`}</button>`).join("")}</div>
+<button type="button" class="help anclue" id="clue"><b></b></button></div>
+<div id="res" aria-live="polite"></div></div></div></div><div class="counter2" aria-hidden="true"></div>`;
+  wireHome();awnDraw();
+  const stage=$("#stage"),B=[...main.querySelectorAll(".anopt")],cb=$("#clue");let last=performance.now(),over=false;
+  const paint=()=>{stage.style.setProperty("--o",Math.min(1,D.t/AN_SECS).toFixed(4));$("#pts").textContent=anPts(D)+" points";};
+  const clues=()=>{$("#clues").innerHTML=it[4].slice(0,D.c).map(c=>`<p>${esc(c)}</p>`).join("");cb.hidden=D.c>=it[4].length;cb.firstElementChild.textContent=`${D.c?"Another clue":"Give me a clue"} (20 points)`;};
+  const miss=()=>B.forEach(b=>{if(D.x.includes(names[+b.dataset.j][0])){b.disabled=true;b.classList.add("out");}});
+  miss();clues();paint();
+  let ticks=0;
+  timers.push(setInterval(()=>{const now=performance.now(),dt=Math.min(.5,(now-last)/1000);last=now;if(over||document.hidden||D.t>=AN_SECS)return;D.t=Math.min(AN_SECS,D.t+dt);paint();if(++ticks%5===0)save();},200));
+  cb.addEventListener("click",()=>{if(over||D.c>=it[4].length)return;D.c++;snd("bulong");clues();paint();save();});
+  B.forEach(b=>b.addEventListener("click",()=>{
+    if(over||b.disabled)return;const w=names[+b.dataset.j];
+    if(!w[2]&&D.x.length<2){D.x.push(w[0]);save();snd("wrong");miss();paint();return;}
+    over=true;clearT();
+    const pts=w[2]?anPts(D):0,ok=!!w[2],end=i===n-1;D.p.push(pts);D.t=0;D.c=0;D.x=[];
+    if(end){D.s=D.p.reduce((a,x)=>a+x,0);if(k===today)played();S.best.ano=Math.max(S.best.ano||0,D.s);}
+    save();snd(ok?"right":"wrong");
+    stage.classList.add("lit");stage.setAttribute("aria-label",`${it[1]}, ${it[2]}`);$("#dots").innerHTML=dots();
+    main.querySelector(".mkw").classList.add("done");$("#play").hidden=true;$("#clues").hidden=true;main.querySelector(".anhead").hidden=true;
+    $("#res").innerHTML=`<div class="mkverdict"><b class="v${ok?100:0}">${ok?(pts>=80?"Ang bilis!":"Tama!"):"Sayang!"}</b><span>${ok?"I am":"I was"}</span></div><div class="anname">${esc(it[1])}${it[1].toLowerCase()===it[2].toLowerCase()?"":`<small>${esc(it[2])}</small>`}</div><p class="anfact">${nice(it[5])}</p>
+<div class="mkrow"><button type="button" class="tvnext mkgo" id="nx">${end?"See my score":"Next one"}</button><b class="mkpts">+${pts} points</b></div>`;
+    const nx=$("#nx");nx.focus({preventScroll:true});nx.addEventListener("click",()=>{if(!end)snd("next");ano();if(end){snd(D.s>=400?"top":D.s>=200?"mid":"low");}scrollTo(0,0);});
+  }));
+}
+function anResults(k){
+  const D=S.ano[k],t=D.s,max=D.ids.length*100,sq={100:"🟩",80:"🟨",50:"🟧",20:"🟥"},d=v=>v?anDot(v):0;
+  const share=`Ano Ako? · ${fmt(k)}\n${D.p.map(v=>v?sq[anDot(v)]:"⬜").join("")}  ${t}/${max}\nplaypasada.com/parapo.html#ano`;
+  const line=t>=max*.8?"Nothing gets past you!":t>=max*.55?"Sharp eyes.":t>=max*.3?"Not bad at all.":"Those curtains were tricky.";
+  main.innerHTML=`<div class="awn" aria-hidden="true"></div><div class="tv mkw">${anBar(esc(fmt(k)))}
+<div class="qsign rsign"><div class="qmeta"><span>TODAY'S ${D.ids.length} THINGS</span><span class="candies" role="img" aria-label="${D.p.join(", ")} points">${D.p.map(v=>mkDot(d(v))).join("")}</span></div>
+<div class="rscore">${t} <small>OF</small> ${max}</div><div class="rline">${line}</div></div>
+<div class="rbtns"><button type="button" class="tvnext" id="share">Copy result</button>${LAB?`<button type="button" class="help" id="again"><b>Play again (lab)</b></button><button type="button" class="help" id="nday"><b>Next day's set (lab)</b></button>`:""}</div>
+<div class="tvmsg" id="msg" aria-live="polite"></div>
+<ol class="rev3 mklist">${D.ids.map((id,j)=>{const it=PP_ANO.items[id];return it?`<li class="${D.p[j]?"ok":"no"}">${anPic(it,"anth")}<div class="rbody"><div class="ra"><b>${esc(it[1])}</b></div><div class="rt">${esc(it[2])}</div></div><span class="mkp">${mkDot(d(D.p[j]))}<b>${D.p[j]}</b></span></li>`:"";}).join("")}</ol>
+<p class="tvhint mkfoot">Five new things arrive at midnight.</p></div><div class="counter2" aria-hidden="true"></div>`;
+  wireHome();awnDraw();
+  if(LAB){$("#again").addEventListener("click",()=>{delete S.ano[k];save();ano();scrollTo(0,0);});$("#nday").addEventListener("click",()=>{anOff++;ano();scrollTo(0,0);});}
+  $("#share").addEventListener("click",()=>{(navigator.clipboard?navigator.clipboard.writeText(share):Promise.reject()).then(()=>{$("#msg").textContent="Copied. Paste it in your group chat!";},()=>{$("#msg").textContent=share;});});
+}
+
 /* ---------- Sukli Rush ---------- */
 function sukli(){
   clearT();document.title="Sukli Rush · Para Po!";
@@ -387,7 +457,7 @@ const MAINT=false; /* 2026-12-11: live with Filipino Trivia; other games show as
 function route(){
   const h=location.hash.slice(1);window.scrollTo(0,0);
   if(MAINT){clearT();main.innerHTML=`<div class="game" style="padding-top:40px"><div class="reveal"><div class="kick">UNDER MAINTENANCE</div><div class="w">Para Po!</div><p style="line-height:1.5">The minigames are being reworked with new games and a new look. Check back soon.</p></div><a class="btn" style="display:inline-flex;align-items:center;text-decoration:none" href="./">Back to the windshield</a></div>`;return;}
-  if(h==="tanong")tanongMenu();else if(h==="magkano"&&MK_OPEN)magkano();else if(h==="mahal"&&MK_OPEN)mahal();else hub(); /* Trivia is open; Magkano? opens with MK_OPEN */
+  if(h==="tanong")tanongMenu();else if(h==="magkano"&&MK_OPEN)magkano();else if(h==="mahal"&&MK_OPEN)mahal();else if(h==="ano"&&ANO_OPEN)ano();else hub(); /* Trivia is open; Magkano? opens with MK_OPEN */
 }
 window.addEventListener("hashchange",route);route();sndBar();
 /* arriving from the jeep door: the sunlight (painted before load by sun.js) fades and the store appears */
