@@ -46,15 +46,12 @@ main{flex:1;display:flex;flex-direction:column;width:100%}
 
 /* playing */
 .play{flex:1;display:flex;flex-direction:column}
-.stage{position:relative;height:clamp(210px,38vh,340px);overflow:hidden;border-bottom:2px solid var(--ink);flex:none}
+.stage{position:relative;height:clamp(210px,38vh,340px);overflow:hidden;flex:none}
 .stage svg{display:block;position:absolute;inset:0}
 .nm{font-family:Archivo,sans-serif;font-weight:600;fill:var(--ink)}.lb.now .nm{font-weight:800;fill:var(--hot)}
 .cs circle{fill:var(--coin);stroke:#2A1D14;stroke-width:1}.cs circle.no{fill:none;stroke-opacity:.4}.cs text{font:600 11px Archivo,sans-serif;fill:var(--soft)}
 .lb.out{opacity:.45}.pp.out{visibility:hidden}
-/* everyone watches the fare */
-.face{transition:transform .2s ease-out}.lt .face{transform:translateX(-4px)}.rt .face{transform:translateX(4px)}.hand{visibility:hidden}.now .hand{visibility:visible}
-.k-shapes .pp *{fill:#7E8DA3;stroke:none}.k-shapes .pp :is(.face,text),.k-shapes .pp .hand{display:none}.k-shapes .pp.now *{fill:#2A1D14}
-.card rect{fill:#FFFDF6}.card text{font-family:Bungee,sans-serif;fill:#2C4A8E}.card.now rect{fill:#C8281F}.card.now text{fill:#F2CF4A}
+.pp{fill:#CDB98C;transition:fill .15s}.pp.now{fill:var(--blue)}.seat{stroke:var(--ink);stroke-width:2}
 .peso{position:absolute;left:0;top:0;width:var(--c,40px);height:var(--c,40px);margin:calc(var(--c,40px)/-2) 0 0 calc(var(--c,40px)/-2);border-radius:50%;display:grid;place-items:center;background:var(--coin);border:2px solid #2A1D14;color:#2A1D14;font:800 calc(var(--c,40px)*.5)/1 Archivo,sans-serif;pointer-events:none}
 .peso::before{content:"";position:absolute;inset:2px;border:1px solid rgb(42 29 20/.45);border-radius:50%}
 .peso.lost{background:#FFFDF6;opacity:.75}
@@ -76,10 +73,10 @@ main{flex:1;display:flex;flex-direction:column;width:100%}
 
 /* phones: the basics only, and everything above the keyboard while typing */
 @media(max-width:760px){
-  .top{padding:4px 12px}.stage{height:clamp(150px,25dvh,200px)}
+  .top{padding:4px 12px}.stage{height:clamp(136px,19dvh,160px)}
   .desk{width:calc(100% - 24px);padding-top:10px;align-content:start}
   .playing .foot,.playing .name,.playing #mute{display:none}
   .kb .q p{color:var(--signsoft);display:none}.kb .top{padding:0 12px}.kb .stage{height:112px}.kb .desk{gap:6px;padding:6px 0}.kb .q{padding:8px 12px}.kb .q h1{font-size:clamp(17px,4.9vw,20px)}.kb .who{font-size:16px}
   .kb .said{flex-wrap:nowrap;justify-content:flex-start;max-width:100%}.kb .said span{white-space:nowrap}
 }
-@media(prefers-reduced-motion:reduce){.shake{animation:none}.face{transition:none}}
+@media(prefers-reduced-motion:reduce){.shake{animation:none}.pp{transition:none}}

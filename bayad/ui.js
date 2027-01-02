@@ -85,7 +85,7 @@
     const st=$("#stage");if(!st)return;const w=st.clientWidth,h=st.clientHeight,key=[w,h,look,v.players.map(p=>p.name)].join();
     if(key!==sized||!$("#art").firstChild){sized=key;const d=BPL.all[look].draw(w,h,v.players);seats=d.seats;$("#art").innerHTML=`<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg">${d.svg}</svg>`;$("#peso").style.setProperty("--c",Math.round(d.coin)+"px");}
     const has=v.phase==="pop"?v.pop.who:v.holder;
-    main.querySelectorAll(".pp,.lb").forEach(e=>{const i=+e.dataset.i;e.classList.toggle("now",i===has);e.classList.toggle("lt",i>has);e.classList.toggle("rt",i<has);e.classList.toggle("out",v.players[i].out);});
+    main.querySelectorAll(".pp,.lb").forEach(e=>{const i=+e.dataset.i;e.classList.toggle("now",i===has);e.classList.toggle("out",v.players[i].out);});
     main.querySelectorAll(".cs").forEach(e=>{const p=v.players[+e.dataset.i],x=+e.dataset.x,y=+e.dataset.y,n=Math.max(R.coins,p.coins);
       e.innerHTML=p.out?`<text x="${x}" y="${y+4}" text-anchor="middle">Got off</text>`:v.mode==="trip"?`<text x="${x}" y="${y+4}" text-anchor="middle">${p.lost} lost</text>`:Array.from({length:n},(_,k)=>`<circle class="${k<p.coins?"":"no"}" cx="${x+(k-(n-1)/2)*11}" cy="${y}" r="4"/>`).join("");});
     const s=seats[has],c=$("#peso");if(s)c.style.transform=`translate(${s.x}px,${s.y}px)`;c.classList.toggle("lost",v.phase==="pop");
